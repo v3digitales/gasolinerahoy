@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GasolineraHoy.es — Gasolineras Baratas en Tiempo Real</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #090d16; --card: #111827; --card-2: #1f2937;
+      --border: rgba(255,255,255,0.08); --text: #f8fafc; --muted: #94a3b8;
+      --accent: #f97316; --accent-2: #38bdf8; --green: #22c55e; --red: #ef4444;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { max-width: 100%; overflow-x: hidden; background: var(--bg); color: var(--text); font-family: 'Plus Jakarta Sans', system-ui, sans-serif; }
+    body { padding-bottom: 84px; min-height: 100vh; }
+    header {
+      position: sticky; top: 0; z-index: 50; background: rgba(9, 13, 22, 0.92); backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border); padding: 12px 20px; display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    }
+    .logo { font-size: 1.2rem; font-weight: 800; }
+    .logo span { color: var(--accent); }
+    .btn-pro {
+      background: linear-gradient(135deg, #f97316, #ea580c); color: #fff; text-decoration: none;
+      padding: 10px 16px; border-radius: 10px; font-weight: 700; font-size: 0.85rem; min-height: 44px;
+      display: inline-flex; align-items: center; gap: 6px;
+    }
+    main { max-width: 960px; margin: 0 auto; padding: 20px 16px; }
+    .hero { background: linear-gradient(135deg, rgba(249,115,22,0.14), rgba(56,189,248,0.1)); border: 1px solid var(--border); border-radius: 18px; padding: 20px; margin-bottom: 20px; }
+    .hero h1 { font-size: 1.55rem; font-weight: 800; margin-bottom: 6px; }
+    .hero p { color: var(--muted); font-size: 0.95rem; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 20px; margin-bottom: 16px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+    label { display: block; font-size: 0.82rem; color: var(--muted); margin-bottom: 4px; font-weight: 600; }
+    .input, select, textarea {
+      width: 100%; background: #0f172a; border: 1px solid var(--border); color: var(--text);
+      padding: 10px 12px; border-radius: 10px; font-size: 0.95rem; min-height: 44px;
+    }
+    .btn {
+      background: var(--accent); color: #fff; border: none; border-radius: 10px; padding: 12px 18px;
+      font-weight: 700; cursor: pointer; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; gap: 6px; text-decoration: none;
+    }
+    .btn-sec { background: var(--card-2); color: var(--text); border: 1px solid var(--border); }
+    .result-box { background: #0f172a; border: 1px solid var(--border); border-radius: 14px; padding: 16px; margin-top: 14px; }
+    .mobile-bar {
+      display: none; position: fixed; bottom: 0; left: 0; right: 0; z-index: 60;
+      background: rgba(17, 24, 39, 0.96); backdrop-filter: blur(12px);
+      border-top: 1px solid var(--border); padding: 6px 8px; justify-content: space-around;
+    }
+    .m-btn { background: none; border: none; color: var(--muted); display: flex; flex-direction: column; align-items: center; gap: 2px; font-size: 0.72rem; font-weight: 600; min-height: 44px; cursor: pointer; }
+    .m-btn.active { color: var(--accent); }
+    footer { text-align: center; padding: 20px; color: var(--muted); font-size: 0.82rem; }
+    footer a { color: var(--accent-2); cursor: pointer; margin: 0 8px; text-decoration: underline; }
+    .modal-bg { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.75); z-index: 100; align-items: center; justify-content: center; padding: 16px; }
+    .modal-bg.open { display: flex; }
+    .modal { background: var(--card); border: 1px solid var(--border); border-radius: 16px; max-width: 520px; width: 100%; padding: 20px; }
+    @media (max-width: 720px) { .mobile-bar { display: flex; } }
+  </style>
+  <meta name="description" content="GasolineraHoy.es — Gasolineras Baratas en Tiempo Real — Herramienta y portal web optimizado para España." />
+  <link rel="canonical" href="https://gasolinerahoy.pages.dev/" />
+  <meta property="og:title" content="GasolineraHoy.es — Gasolineras Baratas en Tiempo Real" />
+  <meta property="og:description" content="GasolineraHoy.es — Gasolineras Baratas en Tiempo Real — Herramienta y portal web optimizado para España." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_ES" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="GasolineraHoy.es — Gasolineras Baratas en Tiempo Real" />
+  <meta name="twitter:description" content="GasolineraHoy.es — Gasolineras Baratas en Tiempo Real — Herramienta y portal web optimizado para España." />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "GasolineraHoy.es — Gasolineras Baratas en Tiempo Real", "url": "https://gasolinerahoy.pages.dev", "description": "GasolineraHoy.es — Gasolineras Baratas en Tiempo Real — Herramienta y portal web optimizado para España.", "inLanguage": "es-ES"}</script>
+</head>
+<body>
+  <header>
+    <div class="logo">⛽ Gasolinera<span>Hoy</span></div>
+    <a class="btn-pro" href="#" onclick="return false;"  rel="noopener">Próximamente</a>
+  </header>
+  <main>
+    <div class="hero">
+      <h1>Buscador de Gasolineras Baratas en España</h1>
+      <p>Datos oficiales en tiempo real del Ministerio (MITECO). Filtra por provincia, municipio o código postal.</p>
+    </div>
+    
+        <div class="card">
+          <div class="grid-2">
+            <div><label>Provincia / Municipio / CP</label><input class="input" id="gQuery" placeholder="Ej: Madrid, 28001, Sevilla..." value="Madrid"></div>
+            <div><label>Combustible</label><select id="gFuel"><option value="Precio Gasolina 95 E5">Gasolina 95 E5</option><option value="Precio Gasoleo A">Diésel (Gasóleo A)</option></select></div>
+          </div>
+          <button class="btn" style="margin-top:12px;" onclick="buscarGas()">🔍 Buscar más baratas</button>
+          <div id="gRes" class="result-box">Pulsa buscar para consultar precios oficiales MITECO...</div>
+        </div>
+  </main>
+  <nav class="mobile-bar">
+    <button class="m-btn active" onclick="window.scrollTo({top:0,behavior:'smooth'})"><span>🏠</span>Inicio</button>
+    <button class="m-btn" onclick="document.querySelector('.card')?.scrollIntoView({behavior:'smooth'})"><span>🛠️</span>Herramienta</button>
+    <button class="m-btn" onclick="document.querySelector('footer')?.scrollIntoView({behavior:'smooth'})"><span>📄</span>Legal</button>
+    <button class="m-btn" disabled style="opacity:0.65;cursor:not-allowed;"><span>👑</span>Próximamente</button>
+  </nav>
+  <footer>
+    © 2026 GasolineraHoy.es ·
+    <a onclick="openLegal('Aviso Legal')">Aviso Legal</a>
+    <a onclick="openLegal('Privacidad')">Privacidad</a>
+    <a onclick="openLegal('Cookies')">Cookies</a>
+  </footer>
+  <div class="modal-bg" id="legalModal" onclick="if(event.target===this)this.classList.remove('open')">
+    <div class="modal">
+      <h3 id="legalTitle" style="margin-bottom:8px;"></h3>
+      <p id="legalBody" style="color:var(--muted);font-size:0.9rem;line-height:1.5;"></p>
+      <button class="btn" style="margin-top:14px;" onclick="document.getElementById('legalModal').classList.remove('open')">Cerrar</button>
+    </div>
+  </div>
+  <script>
+    function openLegal(t){
+      document.getElementById('legalTitle').textContent=t;
+      document.getElementById('legalBody').textContent=t+': Herramienta informativa gratuita. No recopilamos datos personales ni usamos cookies publicitarias.';
+      document.getElementById('legalModal').classList.add('open');
+    }
+    
+        async function buscarGas(){
+          const q = document.getElementById('gQuery').value.trim().toLowerCase();
+          const fuel = document.getElementById('gFuel').value;
+          const out = document.getElementById('gRes');
+          out.innerHTML = 'Consultando API oficial MITECO...';
+          try {
+            const r = await fetch('https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/');
+            const data = await r.json();
+            const list = (data.ListaEESSPrecio || []).filter(e => {
+              const txt = (e.Provincia + ' ' + e.Municipio + ' ' + e['C.P.']).toLowerCase();
+              return (!q || txt.includes(q)) && e[fuel];
+            }).sort((a,b) => parseFloat(a[fuel].replace(',','.')) - parseFloat(b[fuel].replace(',','.'))).slice(0, 8);
+            if(!list.length){ out.innerHTML = 'No se encontraron gasolineras con ese filtro.'; return; }
+            out.innerHTML = list.map(e => `<div style="padding:10px 0;border-bottom:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">
+              <div><b>${e['Rótulo'] || 'Estación'}</b> · ${e['Dirección']}<br><small style="color:var(--muted)">${e.Municipio} (${e['C.P.']})</small></div>
+              <div style="display:flex;align-items:center;gap:10px;"><span style="font-size:1.15rem;font-weight:800;color:var(--green)">${e[fuel]} €/L</span>
+              <a class="btn btn-sec" target="_blank" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(e['Dirección'] + ' ' + e.Municipio)}">📍 Maps</a></div>
+            </div>`).join('');
+          } catch(err) {
+            out.innerHTML = 'Error al conectar con MITECO. Inténtalo de nuevo en unos segundos.';
+          }
+        }
+  </script>
+</body>
+</html>

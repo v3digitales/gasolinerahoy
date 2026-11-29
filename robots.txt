@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gasolinerahoy.pages.dev/sitemap.xml
