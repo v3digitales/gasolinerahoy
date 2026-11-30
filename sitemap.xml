@@ -41,8 +41,8 @@
   <url><loc>https://v3digitales.github.io/gasolinerahoy/provincia/huesca.html</loc><lastmod>2026-11-30</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://v3digitales.github.io/gasolinerahoy/provincia/cuenca.html</loc><lastmod>2026-11-30</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://v3digitales.github.io/gasolinerahoy/provincia/salamanca.html</loc><lastmod>2026-11-30</lastmod><changefreq>hourly</changefreq></url>
-  <url><loc>https://v3digitales.github.io/gasolinerahoy/provincia/guadalajara.html</loc><lastmod>2026-11-30</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://v3digitales.github.io/gasolinerahoy/provincia/ourense.html</loc><lastmod>2026-11-30</lastmod><changefreq>hourly</changefreq></url>
+  <url><loc>https://v3digitales.github.io/gasolinerahoy/provincia/guadalajara.html</loc><lastmod>2026-11-30</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://v3digitales.github.io/gasolinerahoy/provincia/zamora.html</loc><lastmod>2026-11-30</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://v3digitales.github.io/gasolinerahoy/provincia/rioja-la.html</loc><lastmod>2026-11-30</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://v3digitales.github.io/gasolinerahoy/provincia/segovia.html</loc><lastmod>2026-11-30</lastmod><changefreq>hourly</changefreq></url>
@@ -179,6 +179,7 @@
   <url><loc>https://v3digitales.github.io/gasolinerahoy/municipio/benalmadena.html</loc><lastmod>2026-11-30</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://v3digitales.github.io/gasolinerahoy/municipio/mijas.html</loc><lastmod>2026-11-30</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://v3digitales.github.io/gasolinerahoy/municipio/mazarron.html</loc><lastmod>2026-11-30</lastmod><changefreq>hourly</changefreq></url>
+  <url><loc>https://v3digitales.github.io/gasolinerahoy/municipio/san-javier.html</loc><lastmod>2026-11-30</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://v3digitales.github.io/gasolinerahoy/municipio/adeje.html</loc><lastmod>2026-11-30</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://v3digitales.github.io/gasolinerahoy/municipio/alzira.html</loc><lastmod>2026-11-30</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://v3digitales.github.io/gasolinerahoy/municipio/almendralejo.html</loc><lastmod>2026-11-30</lastmod><changefreq>hourly</changefreq></url>
@@ -190,7 +191,6 @@
   <url><loc>https://v3digitales.github.io/gasolinerahoy/municipio/albolote.html</loc><lastmod>2026-11-30</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://v3digitales.github.io/gasolinerahoy/municipio/torremolinos.html</loc><lastmod>2026-11-30</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://v3digitales.github.io/gasolinerahoy/municipio/alcantarilla.html</loc><lastmod>2026-11-30</lastmod><changefreq>hourly</changefreq></url>
-  <url><loc>https://v3digitales.github.io/gasolinerahoy/municipio/san-javier.html</loc><lastmod>2026-11-30</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://v3digitales.github.io/gasolinerahoy/municipio/ourense.html</loc><lastmod>2026-11-30</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://v3digitales.github.io/gasolinerahoy/municipio/realejos-los.html</loc><lastmod>2026-11-30</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://v3digitales.github.io/gasolinerahoy/municipio/segovia.html</loc><lastmod>2026-11-30</lastmod><changefreq>hourly</changefreq></url>
@@ -287,6 +287,7 @@
   <url><loc>https://v3digitales.github.io/gasolinerahoy/municipio/llanera.html</loc><lastmod>2026-11-30</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://v3digitales.github.io/gasolinerahoy/municipio/valdes.html</loc><lastmod>2026-11-30</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://v3digitales.github.io/gasolinerahoy/municipio/mahon.html</loc><lastmod>2026-11-30</lastmod><changefreq>hourly</changefreq></url>
+  <url><loc>https://v3digitales.github.io/gasolinerahoy/municipio/castellar-del-valles.html</loc><lastmod>2026-11-30</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://v3digitales.github.io/gasolinerahoy/municipio/sant-boi-de-llobregat.html</loc><lastmod>2026-11-30</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://v3digitales.github.io/gasolinerahoy/municipio/sant-cugat-del-valles.html</loc><lastmod>2026-11-30</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://v3digitales.github.io/gasolinerahoy/municipio/miranda-de-ebro.html</loc><lastmod>2026-11-30</lastmod><changefreq>hourly</changefreq></url>
@@ -300,5 +301,4 @@
   <url><loc>https://v3digitales.github.io/gasolinerahoy/municipio/huetor-tajar.html</loc><lastmod>2026-11-30</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://v3digitales.github.io/gasolinerahoy/municipio/villaquilambre.html</loc><lastmod>2026-11-30</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://v3digitales.github.io/gasolinerahoy/municipio/galapagar.html</loc><lastmod>2026-11-30</lastmod><changefreq>hourly</changefreq></url>
-  <url><loc>https://v3digitales.github.io/gasolinerahoy/municipio/humanes-de-madrid.html</loc><lastmod>2026-11-30</lastmod><changefreq>hourly</changefreq></url>
 </urlset>
