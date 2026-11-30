@@ -1,141 +1,395 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-ES">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>GasolineraHoy.es — Gasolineras Baratas en Tiempo Real</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gasolineras más baratas en España hoy · Precios en tiempo real</title>
+  <meta name="description" content="Buscador de gasolineras baratas en España con datos oficiales del Ministerio. Gasolina 95, Gasóleo A, 98 y GLP por municipio y provincia.">
+  <link rel="canonical" href="https://v3digitales.github.io/gasolinerahoy/">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Gasolineras más baratas en España hoy · Precios en tiempo real">
+  <meta property="og:description" content="Buscador de gasolineras baratas en España con datos oficiales del Ministerio. Gasolina 95, Gasóleo A, 98 y GLP por municipio y provincia.">
+  <meta property="og:url" content="https://v3digitales.github.io/gasolinerahoy/">
+  <meta property="og:site_name" content="GasolineraHoy España">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --bg: #090d16; --card: #111827; --card-2: #1f2937;
-      --border: rgba(255,255,255,0.08); --text: #f8fafc; --muted: #94a3b8;
-      --accent: #f97316; --accent-2: #38bdf8; --green: #22c55e; --red: #ef4444;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html, body { max-width: 100%; overflow-x: hidden; background: var(--bg); color: var(--text); font-family: 'Plus Jakarta Sans', system-ui, sans-serif; }
-    body { padding-bottom: 84px; min-height: 100vh; }
-    header {
-      position: sticky; top: 0; z-index: 50; background: rgba(9, 13, 22, 0.92); backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--border); padding: 12px 20px; display: flex; align-items: center; justify-content: space-between; gap: 12px;
-    }
-    .logo { font-size: 1.2rem; font-weight: 800; }
-    .logo span { color: var(--accent); }
-    .btn-pro {
-      background: linear-gradient(135deg, #f97316, #ea580c); color: #fff; text-decoration: none;
-      padding: 10px 16px; border-radius: 10px; font-weight: 700; font-size: 0.85rem; min-height: 44px;
-      display: inline-flex; align-items: center; gap: 6px;
-    }
-    main { max-width: 960px; margin: 0 auto; padding: 20px 16px; }
-    .hero { background: linear-gradient(135deg, rgba(249,115,22,0.14), rgba(56,189,248,0.1)); border: 1px solid var(--border); border-radius: 18px; padding: 20px; margin-bottom: 20px; }
-    .hero h1 { font-size: 1.55rem; font-weight: 800; margin-bottom: 6px; }
-    .hero p { color: var(--muted); font-size: 0.95rem; }
-    .card { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 20px; margin-bottom: 16px; }
-    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
-    label { display: block; font-size: 0.82rem; color: var(--muted); margin-bottom: 4px; font-weight: 600; }
-    .input, select, textarea {
-      width: 100%; background: #0f172a; border: 1px solid var(--border); color: var(--text);
-      padding: 10px 12px; border-radius: 10px; font-size: 0.95rem; min-height: 44px;
-    }
-    .btn {
-      background: var(--accent); color: #fff; border: none; border-radius: 10px; padding: 12px 18px;
-      font-weight: 700; cursor: pointer; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; gap: 6px; text-decoration: none;
-    }
-    .btn-sec { background: var(--card-2); color: var(--text); border: 1px solid var(--border); }
-    .result-box { background: #0f172a; border: 1px solid var(--border); border-radius: 14px; padding: 16px; margin-top: 14px; }
-    .mobile-bar {
-      display: none; position: fixed; bottom: 0; left: 0; right: 0; z-index: 60;
-      background: rgba(17, 24, 39, 0.96); backdrop-filter: blur(12px);
-      border-top: 1px solid var(--border); padding: 6px 8px; justify-content: space-around;
-    }
-    .m-btn { background: none; border: none; color: var(--muted); display: flex; flex-direction: column; align-items: center; gap: 2px; font-size: 0.72rem; font-weight: 600; min-height: 44px; cursor: pointer; }
-    .m-btn.active { color: var(--accent); }
-    footer { text-align: center; padding: 20px; color: var(--muted); font-size: 0.82rem; }
-    footer a { color: var(--accent-2); cursor: pointer; margin: 0 8px; text-decoration: underline; }
-    .modal-bg { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.75); z-index: 100; align-items: center; justify-content: center; padding: 16px; }
-    .modal-bg.open { display: flex; }
-    .modal { background: var(--card); border: 1px solid var(--border); border-radius: 16px; max-width: 520px; width: 100%; padding: 20px; }
-    @media (max-width: 720px) { .mobile-bar { display: flex; } }
-  </style>
-  <meta name="description" content="GasolineraHoy.es — Gasolineras Baratas en Tiempo Real — Herramienta y portal web optimizado para España." />
-  <link rel="canonical" href="https://gasolinerahoy.pages.dev/" />
-  <meta property="og:title" content="GasolineraHoy.es — Gasolineras Baratas en Tiempo Real" />
-  <meta property="og:description" content="GasolineraHoy.es — Gasolineras Baratas en Tiempo Real — Herramienta y portal web optimizado para España." />
-  <meta property="og:type" content="website" />
-  <meta property="og:locale" content="es_ES" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="GasolineraHoy.es — Gasolineras Baratas en Tiempo Real" />
-  <meta name="twitter:description" content="GasolineraHoy.es — Gasolineras Baratas en Tiempo Real — Herramienta y portal web optimizado para España." />
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "GasolineraHoy.es — Gasolineras Baratas en Tiempo Real", "url": "https://gasolinerahoy.pages.dev", "description": "GasolineraHoy.es — Gasolineras Baratas en Tiempo Real — Herramienta y portal web optimizado para España.", "inLanguage": "es-ES"}</script>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "GasolineraHoy España", "url": "https://v3digitales.github.io/gasolinerahoy/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "inLanguage": "es-ES"}</script>
+
 </head>
 <body>
-  <header>
-    <div class="logo">⛽ Gasolinera<span>Hoy</span></div>
-    <a class="btn-pro" href="#" onclick="return false;"  rel="noopener">Próximamente</a>
-  </header>
-  <main>
-    <div class="hero">
-      <h1>Buscador de Gasolineras Baratas en España</h1>
-      <p>Datos oficiales en tiempo real del Ministerio (MITECO). Filtra por provincia, municipio o código postal.</p>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="index.html"><span class="brand-dot"></span> GasolineraHoy</a>
+    <nav class="nav" aria-label="Navegación principal">
+      <a href="index.html#buscador">Buscador</a>
+      <a href="index.html#ranking">Ranking nacional</a>
+      <a href="index.html#provincias">50 Provincias</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <section class="hero" id="buscador">
+    <h1>Gasolineras más baratas en España hoy</h1>
+    <p class="lead">Precios oficiales del Ministerio para la Transición Ecológica actualizados (30/11/2026 5:42:37). Busca tu municipio o código postal y calcula el ahorro por depósito.</p>
+    <div id="media-ref" data-g95="1.491" data-gasoleo="1.723" data-g98="1.688" data-glp="1.135"></div>
+  <div class="fuel-tabs" role="tablist" aria-label="Seleccionar carburante">
+    <button type="button" class="fuel-btn active" data-fuel="g95">Gasolina 95 E5</button>
+    <button type="button" class="fuel-btn" data-fuel="gasoleo">Gasóleo A</button>
+    <button type="button" class="fuel-btn" data-fuel="g98">Gasolina 98 E5</button>
+    <button type="button" class="fuel-btn" data-fuel="glp">GLP (Autogás)</button>
+  </div>
+  <div class="controls-panel" style="grid-template-columns: 2fr 1fr;">
+    <div class="ctrl">
+      <label for="search-muni">Buscar municipio o código postal</label>
+      <input id="search-muni" type="search" placeholder="Ej: Madrid, Navalcarnero, 28600, Valencia...">
     </div>
-    
-        <div class="card">
-          <div class="grid-2">
-            <div><label>Provincia / Municipio / CP</label><input class="input" id="gQuery" placeholder="Ej: Madrid, 28001, Sevilla..." value="Madrid"></div>
-            <div><label>Combustible</label><select id="gFuel"><option value="Precio Gasolina 95 E5">Gasolina 95 E5</option><option value="Precio Gasoleo A">Diésel (Gasóleo A)</option></select></div>
-          </div>
-          <button class="btn" style="margin-top:12px;" onclick="buscarGas()">🔍 Buscar más baratas</button>
-          <div id="gRes" class="result-box">Pulsa buscar para consultar precios oficiales MITECO...</div>
-        </div>
-  </main>
-  <nav class="mobile-bar">
-    <button class="m-btn active" onclick="window.scrollTo({top:0,behavior:'smooth'})"><span>🏠</span>Inicio</button>
-    <button class="m-btn" onclick="document.querySelector('.card')?.scrollIntoView({behavior:'smooth'})"><span>🛠️</span>Herramienta</button>
-    <button class="m-btn" onclick="document.querySelector('footer')?.scrollIntoView({behavior:'smooth'})"><span>📄</span>Legal</button>
-    <button class="m-btn" disabled style="opacity:0.65;cursor:not-allowed;"><span>👑</span>Próximamente</button>
-  </nav>
-  <footer>
-    © 2026 GasolineraHoy.es ·
-    <a onclick="openLegal('Aviso Legal')">Aviso Legal</a>
-    <a onclick="openLegal('Privacidad')">Privacidad</a>
-    <a onclick="openLegal('Cookies')">Cookies</a>
-  </footer>
-  <div class="modal-bg" id="legalModal" onclick="if(event.target===this)this.classList.remove('open')">
-    <div class="modal">
-      <h3 id="legalTitle" style="margin-bottom:8px;"></h3>
-      <p id="legalBody" style="color:var(--muted);font-size:0.9rem;line-height:1.5;"></p>
-      <button class="btn" style="margin-top:14px;" onclick="document.getElementById('legalModal').classList.remove('open')">Cerrar</button>
+    <div class="ctrl">
+      <label for="calc-litros">Tamaño de depósito (litros)</label>
+      <input id="calc-litros" type="number" min="10" max="150" value="50">
     </div>
   </div>
-  <script>
-    function openLegal(t){
-      document.getElementById('legalTitle').textContent=t;
-      document.getElementById('legalBody').textContent=t+': Herramienta informativa gratuita. No recopilamos datos personales ni usamos cookies publicitarias.';
-      document.getElementById('legalModal').classList.add('open');
-    }
-    
-        async function buscarGas(){
-          const q = document.getElementById('gQuery').value.trim().toLowerCase();
-          const fuel = document.getElementById('gFuel').value;
-          const out = document.getElementById('gRes');
-          out.innerHTML = 'Consultando API oficial MITECO...';
-          try {
-            const r = await fetch('https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/');
-            const data = await r.json();
-            const list = (data.ListaEESSPrecio || []).filter(e => {
-              const txt = (e.Provincia + ' ' + e.Municipio + ' ' + e['C.P.']).toLowerCase();
-              return (!q || txt.includes(q)) && e[fuel];
-            }).sort((a,b) => parseFloat(a[fuel].replace(',','.')) - parseFloat(b[fuel].replace(',','.'))).slice(0, 8);
-            if(!list.length){ out.innerHTML = 'No se encontraron gasolineras con ese filtro.'; return; }
-            out.innerHTML = list.map(e => `<div style="padding:10px 0;border-bottom:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">
-              <div><b>${e['Rótulo'] || 'Estación'}</b> · ${e['Dirección']}<br><small style="color:var(--muted)">${e.Municipio} (${e['C.P.']})</small></div>
-              <div style="display:flex;align-items:center;gap:10px;"><span style="font-size:1.15rem;font-weight:800;color:var(--green)">${e[fuel]} €/L</span>
-              <a class="btn btn-sec" target="_blank" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(e['Dirección'] + ' ' + e.Municipio)}">📍 Maps</a></div>
-            </div>`).join('');
-          } catch(err) {
-            out.innerHTML = 'Error al conectar con MITECO. Inténtalo de nuevo en unos segundos.';
-          }
-        }
-  </script>
-</body>
-</html>
+    <div id="search-results-box" class="search-results"></div>
+    <div class="kpi-strip">
+      <div class="kpi"><div class="lbl">Media nacional</div><div class="val mono" id="kpi-media-val">1,491 €/L</div></div>
+      <div class="kpi"><div class="lbl">Estaciones analizadas</div><div class="val mono">11372</div></div>
+      <div class="kpi"><div class="lbl">Provincias cubiertas</div><div class="val mono">50</div></div>
+      <div class="kpi"><div class="lbl">Municipios indexados</div><div class="val mono">250</div></div>
+    </div>
+  </section>
+
+  <section id="ranking" style="margin-top:24px;">
+    <h2>Ranking nacional · Estaciones más baratas</h2>
+    <div class="stations-list"><article class="station-card" data-g95="1.150" data-gasoleo="1.479" data-g98="1.238" data-glp="0.000">
+  <div>
+    <div class="station-brand">CANARY OIL, S.L.</div>
+    <div class="station-addr">Calle Subida Al Mayorazgo, 7 · 38010 Santa Cruz De Tenerife (Santa Cruz De Tenerife)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,150</strong></span>
+      <span>Diésel: <strong class="mono">1,479</strong></span>
+      <span>98: <strong class="mono">1,238</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,150 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,341 €/L · Ahorras 17,05 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=28.445306,-16.282361" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-g95="1.169" data-gasoleo="1.399" data-g98="1.299" data-glp="0.000">
+  <div>
+    <div class="station-brand">TAMOIL</div>
+    <div class="station-addr">Avenida Fabregada, 55 · 08901 Hospitalet De Llobregat (L&#x27;) (Barcelona)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,169</strong></span>
+      <span>Diésel: <strong class="mono">1,399</strong></span>
+      <span>98: <strong class="mono">1,299</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,169 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,322 €/L · Ahorras 16,10 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.358306,2.107944" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-g95="1.169" data-gasoleo="1.399" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">PLENERGY</div>
+    <div class="station-addr">Avenida Castellon, 30 · 12500 Vinaròs (Castellón / Castelló)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,169</strong></span>
+      <span>Diésel: <strong class="mono">1,399</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,169 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,322 €/L · Ahorras 16,10 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.463250,0.464083" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-g95="1.169" data-gasoleo="1.399" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">PLENERGY</div>
+    <div class="station-addr">Avenida Zaragoza, S/N · 31500 Tudela (Navarra)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,169</strong></span>
+      <span>Diésel: <strong class="mono">1,399</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,169 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,322 €/L · Ahorras 16,10 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=42.047111,-1.594472" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-g95="1.169" data-gasoleo="1.399" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">PETROPRIX</div>
+    <div class="station-addr">Calle Canal De Tauste, 290 · 31500 Tudela (Navarra)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,169</strong></span>
+      <span>Diésel: <strong class="mono">1,399</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,169 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,322 €/L · Ahorras 16,10 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=42.040639,-1.590028" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-g95="1.172" data-gasoleo="1.405" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">BONAREA</div>
+    <div class="station-addr">Calle Canal De Mañeru, 332 · 31500 Tudela (Navarra)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,172</strong></span>
+      <span>Diésel: <strong class="mono">1,405</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,172 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,319 €/L · Ahorras 15,95 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=42.039139,-1.589083" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-g95="1.175" data-gasoleo="1.409" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">PLENERGY</div>
+    <div class="station-addr">Carretera Del Mig Km. 36 · 08907 Hospitalet De Llobregat (L&#x27;) (Barcelona)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,175</strong></span>
+      <span>Diésel: <strong class="mono">1,409</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,175 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,316 €/L · Ahorras 15,80 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.358444,2.112944" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-g95="1.175" data-gasoleo="1.409" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">PLENERGY</div>
+    <div class="station-addr">Avenida De Carrilet, 269 · 08907 Hospitalet De Llobregat (L&#x27;) (Barcelona)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,175</strong></span>
+      <span>Diésel: <strong class="mono">1,409</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,175 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,316 €/L · Ahorras 15,80 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.358972,2.106000" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-g95="1.176" data-gasoleo="1.409" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">BONAREA</div>
+    <div class="station-addr">Calle Estiu, 18,20 · 08918 Badalona (Barcelona)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,176</strong></span>
+      <span>Diésel: <strong class="mono">1,409</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,176 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,315 €/L · Ahorras 15,75 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.430306,2.227389" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-g95="1.176" data-gasoleo="1.409" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">AYAFUEL</div>
+    <div class="station-addr">Avenida Ferrocarriles Catalanes, 240 · 08940 Cornellà De Llobregat (Barcelona)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,176</strong></span>
+      <span>Diésel: <strong class="mono">1,409</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,176 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,315 €/L · Ahorras 15,75 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.353778,2.092889" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-g95="1.176" data-gasoleo="1.409" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">AYAFUEL</div>
+    <div class="station-addr">Calle Tirso De Molina, 9 · 08940 Cornellà De Llobregat (Barcelona)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,176</strong></span>
+      <span>Diésel: <strong class="mono">1,409</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,176 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,315 €/L · Ahorras 15,75 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.350778,2.081500" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-g95="1.176" data-gasoleo="1.409" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">BONAREA</div>
+    <div class="station-addr">Calle Cr. Del Mig, 146 · 08907 Hospitalet De Llobregat (L&#x27;) (Barcelona)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,176</strong></span>
+      <span>Diésel: <strong class="mono">1,409</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,176 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,315 €/L · Ahorras 15,75 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.354139,2.103556" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-g95="1.177" data-gasoleo="1.409" data-g98="1.324" data-glp="0.000">
+  <div>
+    <div class="station-brand">BONAREA</div>
+    <div class="station-addr">Avenida Bertran I Güell, 17,19 · 08850 Gavà (Barcelona)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,177</strong></span>
+      <span>Diésel: <strong class="mono">1,409</strong></span>
+      <span>98: <strong class="mono">1,324</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,177 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,314 €/L · Ahorras 15,70 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.300000,2.009000" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-g95="1.177" data-gasoleo="1.410" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">BONAREA</div>
+    <div class="station-addr">Poligono Ind. La Pedrosa, S/N · 08783 Masquefa (Barcelona)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,177</strong></span>
+      <span>Diésel: <strong class="mono">1,410</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,177 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,314 €/L · Ahorras 15,70 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.499528,1.822000" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-g95="1.177" data-gasoleo="1.410" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">NIEVES</div>
+    <div class="station-addr">Calle Vapor Cremat Del, 13 · 08640 Olesa De Montserrat (Barcelona)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,177</strong></span>
+      <span>Diésel: <strong class="mono">1,410</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,177 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,314 €/L · Ahorras 15,70 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.545472,1.882222" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-g95="1.177" data-gasoleo="1.410" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">NIEVES</div>
+    <div class="station-addr">Avinguda Francesc Macia Esq. Ctra. Martorell - Illa 2, S/N · 08640 Olesa De Montserrat (Barcelona)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,177</strong></span>
+      <span>Diésel: <strong class="mono">1,410</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,177 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,314 €/L · Ahorras 15,70 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.541444,1.900222" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-g95="1.177" data-gasoleo="1.410" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">BONAREA</div>
+    <div class="station-addr">Calle Can Gurri, S/N · 08150 Parets Del Vallès (Barcelona)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,177</strong></span>
+      <span>Diésel: <strong class="mono">1,410</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,177 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,314 €/L · Ahorras 15,70 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.567917,2.243417" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-g95="1.177" data-gasoleo="1.410" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">BONAREA</div>
+    <div class="station-addr">Carretera Bv-2005 Km. 4,7 · 08629 Torrelles De Llobregat (Barcelona)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,177</strong></span>
+      <span>Diésel: <strong class="mono">1,410</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,177 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,314 €/L · Ahorras 15,70 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.365500,1.985083" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-g95="1.177" data-gasoleo="1.409" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">PLENERGY</div>
+    <div class="station-addr">Carrer Pla Del Viver, 4 · 08720 Vilafranca Del Penedès (Barcelona)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,177</strong></span>
+      <span>Diésel: <strong class="mono">1,409</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,177 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,314 €/L · Ahorras 15,70 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.335806,1.683056" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-g95="1.177" data-gasoleo="1.409" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">PLENERGY</div>
+    <div class="station-addr">Carrer Pau 2-Pous D&#x27;En Rossell, S/N · 08720 Vilafranca Del Penedès (Barcelona)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,177</strong></span>
+      <span>Diésel: <strong class="mono">1,409</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,177 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,314 €/L · Ahorras 15,70 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.350500,1.687972" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article></div>
+  </section>
+
+  <section id="provincias" style="margin-top:36px;">
+    <h2>Precios por provincia (50 provincias)</h2>
+    <div class="search-results"><a class="muni-link" href="provincia/madrid.html"><span>Madrid</span><span class="mono" style="color:var(--cheap);">866 est.</span></a><a class="muni-link" href="provincia/barcelona.html"><span>Barcelona</span><span class="mono" style="color:var(--cheap);">785 est.</span></a><a class="muni-link" href="provincia/valencia-valencia.html"><span>Valencia / València</span><span class="mono" style="color:var(--cheap);">642 est.</span></a><a class="muni-link" href="provincia/alicante.html"><span>Alicante</span><span class="mono" style="color:var(--cheap);">478 est.</span></a><a class="muni-link" href="provincia/murcia.html"><span>Murcia</span><span class="mono" style="color:var(--cheap);">464 est.</span></a><a class="muni-link" href="provincia/sevilla.html"><span>Sevilla</span><span class="mono" style="color:var(--cheap);">438 est.</span></a><a class="muni-link" href="provincia/malaga.html"><span>Málaga</span><span class="mono" style="color:var(--cheap);">312 est.</span></a><a class="muni-link" href="provincia/cadiz.html"><span>Cádiz</span><span class="mono" style="color:var(--cheap);">292 est.</span></a><a class="muni-link" href="provincia/coruna-a.html"><span>Coruña (A)</span><span class="mono" style="color:var(--cheap);">288 est.</span></a><a class="muni-link" href="provincia/granada.html"><span>Granada</span><span class="mono" style="color:var(--cheap);">286 est.</span></a><a class="muni-link" href="provincia/badajoz.html"><span>Badajoz</span><span class="mono" style="color:var(--cheap);">281 est.</span></a><a class="muni-link" href="provincia/girona.html"><span>Girona</span><span class="mono" style="color:var(--cheap);">272 est.</span></a><a class="muni-link" href="provincia/palmas-las.html"><span>Palmas (Las)</span><span class="mono" style="color:var(--cheap);">255 est.</span></a><a class="muni-link" href="provincia/navarra.html"><span>Navarra</span><span class="mono" style="color:var(--cheap);">244 est.</span></a><a class="muni-link" href="provincia/santa-cruz-de-tenerife.html"><span>Santa Cruz De Tenerife</span><span class="mono" style="color:var(--cheap);">243 est.</span></a><a class="muni-link" href="provincia/toledo.html"><span>Toledo</span><span class="mono" style="color:var(--cheap);">242 est.</span></a><a class="muni-link" href="provincia/asturias.html"><span>Asturias</span><span class="mono" style="color:var(--cheap);">241 est.</span></a><a class="muni-link" href="provincia/zaragoza.html"><span>Zaragoza</span><span class="mono" style="color:var(--cheap);">233 est.</span></a><a class="muni-link" href="provincia/almeria.html"><span>Almería</span><span class="mono" style="color:var(--cheap);">229 est.</span></a><a class="muni-link" href="provincia/pontevedra.html"><span>Pontevedra</span><span class="mono" style="color:var(--cheap);">228 est.</span></a><a class="muni-link" href="provincia/tarragona.html"><span>Tarragona</span><span class="mono" style="color:var(--cheap);">228 est.</span></a><a class="muni-link" href="provincia/balears-illes.html"><span>Balears (Illes)</span><span class="mono" style="color:var(--cheap);">221 est.</span></a><a class="muni-link" href="provincia/ciudad-real.html"><span>Ciudad Real</span><span class="mono" style="color:var(--cheap);">215 est.</span></a><a class="muni-link" href="provincia/jaen.html"><span>Jaén</span><span class="mono" style="color:var(--cheap);">210 est.</span></a><a class="muni-link" href="provincia/cordoba.html"><span>Córdoba</span><span class="mono" style="color:var(--cheap);">209 est.</span></a><a class="muni-link" href="provincia/castellon-castello.html"><span>Castellón / Castelló</span><span class="mono" style="color:var(--cheap);">194 est.</span></a><a class="muni-link" href="provincia/lleida.html"><span>Lleida</span><span class="mono" style="color:var(--cheap);">180 est.</span></a><a class="muni-link" href="provincia/cantabria.html"><span>Cantabria</span><span class="mono" style="color:var(--cheap);">167 est.</span></a><a class="muni-link" href="provincia/leon.html"><span>León</span><span class="mono" style="color:var(--cheap);">165 est.</span></a><a class="muni-link" href="provincia/caceres.html"><span>Cáceres</span><span class="mono" style="color:var(--cheap);">155 est.</span></a><a class="muni-link" href="provincia/albacete.html"><span>Albacete</span><span class="mono" style="color:var(--cheap);">152 est.</span></a><a class="muni-link" href="provincia/valladolid.html"><span>Valladolid</span><span class="mono" style="color:var(--cheap);">151 est.</span></a><a class="muni-link" href="provincia/gipuzkoa.html"><span>Gipuzkoa</span><span class="mono" style="color:var(--cheap);">146 est.</span></a><a class="muni-link" href="provincia/huelva.html"><span>Huelva</span><span class="mono" style="color:var(--cheap);">143 est.</span></a><a class="muni-link" href="provincia/burgos.html"><span>Burgos</span><span class="mono" style="color:var(--cheap);">139 est.</span></a><a class="muni-link" href="provincia/bizkaia.html"><span>Bizkaia</span><span class="mono" style="color:var(--cheap);">130 est.</span></a><a class="muni-link" href="provincia/lugo.html"><span>Lugo</span><span class="mono" style="color:var(--cheap);">129 est.</span></a><a class="muni-link" href="provincia/huesca.html"><span>Huesca</span><span class="mono" style="color:var(--cheap);">122 est.</span></a><a class="muni-link" href="provincia/cuenca.html"><span>Cuenca</span><span class="mono" style="color:var(--cheap);">118 est.</span></a><a class="muni-link" href="provincia/salamanca.html"><span>Salamanca</span><span class="mono" style="color:var(--cheap);">109 est.</span></a><a class="muni-link" href="provincia/guadalajara.html"><span>Guadalajara</span><span class="mono" style="color:var(--cheap);">89 est.</span></a><a class="muni-link" href="provincia/ourense.html"><span>Ourense</span><span class="mono" style="color:var(--cheap);">89 est.</span></a><a class="muni-link" href="provincia/zamora.html"><span>Zamora</span><span class="mono" style="color:var(--cheap);">88 est.</span></a><a class="muni-link" href="provincia/rioja-la.html"><span>Rioja (La)</span><span class="mono" style="color:var(--cheap);">86 est.</span></a><a class="muni-link" href="provincia/segovia.html"><span>Segovia</span><span class="mono" style="color:var(--cheap);">76 est.</span></a><a class="muni-link" href="provincia/araba-alava.html"><span>Araba/Álava</span><span class="mono" style="color:var(--cheap);">73 est.</span></a><a class="muni-link" href="provincia/avila.html"><span>Ávila</span><span class="mono" style="color:var(--cheap);">72 est.</span></a><a class="muni-link" href="provincia/teruel.html"><span>Teruel</span><span class="mono" style="color:var(--cheap);">69 est.</span></a><a class="muni-link" href="provincia/palencia.html"><span>Palencia</span><span class="mono" style="color:var(--cheap);">67 est.</span></a><a class="muni-link" href="provincia/soria.html"><span>Soria</span><span class="mono" style="color:var(--cheap);">42 est.</span></a></div>
+  </section>
+</main>
+<footer><div class="wrap">GasolineraHoy España · Fuente oficial: Ministerio para la Transición Ecológica (30/11/2026 5:42:37).</div></footer>
+<script src="assets/app.js"></script>
+</body></html>
