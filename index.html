@@ -392,4 +392,42 @@
 </main>
 <footer><div class="wrap">GasolineraHoy España · Fuente oficial: Ministerio para la Transición Ecológica (01/12/2026 2:08:40).</div></footer>
 <script src="assets/app.js"></script>
+
+<!-- V3_LEGAL_START -->
+<div id="v3-legal-footer" style="margin:24px auto 12px;padding:12px 16px;max-width:1100px;font-size:12px;line-height:1.5;color:#94a3b8;border-top:1px solid rgba(148,163,184,0.2);text-align:center;">
+  <a href="#aviso" onclick="v3OpenLegal('aviso');return false;" style="color:#cbd5e1;text-decoration:underline;margin:0 6px;">Aviso Legal</a> ·
+  <a href="#privacidad" onclick="v3OpenLegal('privacidad');return false;" style="color:#cbd5e1;text-decoration:underline;margin:0 6px;">Política de Privacidad</a> ·
+  <a href="#cookies" onclick="v3OpenLegal('cookies');return false;" style="color:#cbd5e1;text-decoration:underline;margin:0 6px;">Política de Cookies</a> ·
+  <a href="#contacto" onclick="v3OpenLegal('contacto');return false;" style="color:#facc15;text-decoration:underline;margin:0 6px;">Contacto</a>
+</div>
+<div id="v3-legal-modal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.75);z-index:99999;align-items:center;justify-content:center;padding:16px;" onclick="if(event.target===this)this.style.display='none'">
+  <div style="background:#0f172a;border:1px solid #334155;border-radius:14px;max-width:500px;width:100%;padding:22px;color:#f8fafc;font-family:system-ui,sans-serif;max-height:85vh;overflow-y:auto;">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+      <strong id="v3-legal-title" style="font-size:16px;color:#facc15;">Información Legal</strong>
+      <button type="button" onclick="document.getElementById('v3-legal-modal').style.display='none'" style="background:none;border:none;color:#94a3b8;font-size:22px;cursor:pointer;">&times;</button>
+    </div>
+    <div id="v3-legal-body" style="font-size:13px;line-height:1.55;color:#cbd5e1;"></div>
+  </div>
+</div>
+<script>
+function v3OpenLegal(tab){
+  var m=document.getElementById('v3-legal-modal'),t=document.getElementById('v3-legal-title'),b=document.getElementById('v3-legal-body');
+  if(tab==='aviso'){
+    t.textContent='Aviso Legal — V3 Digitales';
+    b.innerHTML='<p>Titular: <strong>V3 Digitales</strong> (v3digitales@gmail.com). Este sitio web ofrece herramientas informativas y utilidades digitales gratuitas de carácter orientativo. No constituye asesoramiento jurídico, fiscal ni oficial.</p>';
+  }else if(tab==='privacidad'){
+    t.textContent='Política de Privacidad (RGPD)';
+    b.innerHTML='<p>Esta aplicación funciona íntegramente en tu navegador. No almacenamos ni vendemos datos personales en servidores propios. Para ejercer derechos de acceso, rectificación o supresión escribe a <strong>v3digitales@gmail.com</strong>.</p>';
+  }else if(tab==='cookies'){
+    t.textContent='Política de Cookies';
+    b.innerHTML='<p>Utilizamos únicamente cookies técnicas y almacenamiento local imprescindible para recordar tus preferencias, además de analítica anónima sin rastreo personal. Puedes desactivarlas desde tu navegador.</p>';
+  }else{
+    t.textContent='Contacto — V3 Digitales';
+    b.innerHTML='<p style="margin:0 0 10px;">Soporte, sugerencias o derechos RGPD: <strong>v3digitales@gmail.com</strong></p><form onsubmit="event.preventDefault();window.location.href=\'mailto:v3digitales@gmail.com?subject=\'+encodeURIComponent(this.asunto.value)+\'&body=\'+encodeURIComponent(this.msg.value);"><input name="asunto" required placeholder="Asunto" style="width:100%;box-sizing:border-box;padding:9px;margin-bottom:8px;border-radius:8px;border:1px solid #334155;background:#1e293b;color:#fff;"><textarea name="msg" required rows="3" placeholder="Tu mensaje..." style="width:100%;box-sizing:border-box;padding:9px;margin-bottom:10px;border-radius:8px;border:1px solid #334155;background:#1e293b;color:#fff;"></textarea><button type="submit" style="width:100%;padding:10px;border-radius:8px;border:none;background:#facc15;color:#0f172a;font-weight:700;cursor:pointer;">Enviar a v3digitales@gmail.com</button></form>';
+  }
+  m.style.display='flex';
+}
+</script>
+<!-- V3_LEGAL_END -->
+
 </body></html>
