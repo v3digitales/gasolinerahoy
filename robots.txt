@@ -1,6 +1,3 @@
 User-agent: *
 Allow: /
 Sitemap: https://v3digitales.github.io/gasolinerahoy/sitemap.xml
-Disallow: /.env
-Disallow: /.git/
-Disallow: /.dev/
