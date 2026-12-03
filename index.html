@@ -18,61 +18,155 @@
   <link rel="stylesheet" href="assets/style.css">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "GasolineraHoy España", "url": "https://v3digitales.github.io/gasolinerahoy/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "inLanguage": "es-ES"}</script>
 
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@700;800&display=swap" rel="stylesheet">
 </head>
 <body>
-<header class="topbar">
-  <div class="wrap topbar-inner">
-    <a class="brand" href="index.html"><span class="brand-dot"></span> GasolineraHoy</a>
-    <nav class="nav" aria-label="Navegación principal">
-      <a href="index.html#buscador">Buscador</a>
-      <a href="index.html#ranking">Ranking nacional</a>
-      <a href="index.html#provincias">50 Provincias</a>
-    </nav>
+<div id="grMapTooltip" class="gr-map-tooltip" hidden>Ir a gasolinera</div>
+<section class="gr-hero-wrap" aria-label="Comparador interactivo de gasolineras">
+  <div id="grMapBg" class="gr-map-bg">
+    <svg class="gr-map-svg" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs>
+        <pattern id="grParkDots" width="12" height="12" patternUnits="userSpaceOnUse">
+          <circle cx="3" cy="3" r="1.1" fill="#C4CEB2" />
+        </pattern>
+      </defs>
+      <rect width="1200" height="700" fill="#F4F0E8" />
+      <!-- Bloques de ciudad -->
+      <g fill="#EFE8DC">
+        <rect x="40" y="30" width="170" height="105" rx="10" />
+        <rect x="260" y="30" width="210" height="105" rx="10" />
+        <rect x="520" y="30" width="220" height="105" rx="10" />
+        <rect x="790" y="30" width="260" height="105" rx="10" />
+        <rect x="40" y="190" width="170" height="140" rx="10" />
+        <rect x="260" y="190" width="140" height="140" rx="10" />
+        <rect x="450" y="190" width="290" height="105" rx="10" />
+        <rect x="790" y="190" width="160" height="140" rx="10" />
+        <rect x="1000" y="190" width="160" height="140" rx="10" />
+        <rect x="40" y="385" width="210" height="145" rx="10" />
+        <rect x="300" y="385" width="220" height="145" rx="10" />
+        <rect x="570" y="385" width="210" height="145" rx="10" />
+        <rect x="830" y="385" width="240" height="145" rx="10" />
+      </g>
+      <!-- Parques -->
+      <rect x="260" y="190" width="140" height="140" rx="14" fill="#E1E6D3" />
+      <rect x="260" y="190" width="140" height="140" rx="14" fill="url(#grParkDots)" />
+      <rect x="830" y="385" width="240" height="145" rx="14" fill="#E1E6D3" />
+      <rect x="830" y="385" width="240" height="145" rx="14" fill="url(#grParkDots)" />
+      <!-- Río curvo -->
+      <path d="M -40 590 Q 320 510 640 600 T 1260 540" fill="none" stroke="#DCE5E9" stroke-width="58" stroke-linecap="round" />
+      <!-- Avenidas -->
+      <g stroke="#FFFFFF" stroke-linecap="round">
+        <line x1="0" y1="160" x2="1200" y2="160" stroke-width="22" />
+        <line x1="0" y1="355" x2="1200" y2="355" stroke-width="24" />
+        <line x1="0" y1="560" x2="1200" y2="560" stroke-width="18" />
+        <line x1="235" y1="0" x2="235" y2="700" stroke-width="20" />
+        <line x1="425" y1="0" x2="425" y2="700" stroke-width="18" />
+        <line x1="765" y1="0" x2="765" y2="700" stroke-width="22" />
+      </g>
+      <!-- Nombres de vías españolas -->
+      <g fill="#9CA3AF" font-family="Inter,sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">
+        <text x="110" y="164">GRAN VÍA</text>
+        <text x="530" y="359">PASEO DE LA CASTELLANA</text>
+        <text x="840" y="164">AV. DIAGONAL</text>
+        <text x="239" y="480" transform="rotate(-90 239 480)">M-30 SUR</text>
+        <text x="769" y="290" transform="rotate(-90 769 290)">AV. CONSTITUCIÓN</text>
+      </g>
+      <!-- Coches en movimiento (requestAnimationFrame) -->
+      <g id="grCarsLayer"></g>
+      <!-- Ruta punteada y banderín al hacer clic -->
+      <line id="grRouteLine" x1="600" y1="350" x2="600" y2="350" stroke="#F6B51E" stroke-width="4" stroke-dasharray="8 6" opacity="0" />
+      <g id="grFlagGroup" transform="translate(600,350)" opacity="0">
+        <circle cx="0" cy="0" r="6" fill="#F6B51E" stroke="#14161B" stroke-width="2" />
+        <rect x="8" y="-32" width="128" height="26" rx="13" fill="#FFFFFF" stroke="#14161B" stroke-width="1.4" />
+        <text id="grFlagText" x="72" y="-15" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="11" font-weight="700" fill="#14161B">1,336 €/L · 3 min</text>
+      </g>
+    </svg>
   </div>
-</header>
-<main class="wrap">
-  <section class="goride-hero" aria-label="Comparador interactivo de gasolineras">
-    <div>
-      <span class="goride-kicker">Datos oficiales MITECO · 11376 estaciones</span>
-      <h1 class="goride-title">Ahorra en cada repostaje,<br><span id="gorideRotate" class="goride-rotate">en tu ruta.</span></h1>
-      <p class="lead">Precios oficiales actualizados (02/12/2026 9:03:08). Pulsa en el mapa interactivo para localizar la estación más económica o busca tu municipio debajo.</p>
-      <div class="fuel-tabs" style="margin-top:16px;" role="tablist" aria-label="Selector rápido de carburante">
-        <button type="button" class="fuel-btn active" data-fuel="g95">Gasolina 95</button>
-        <button type="button" class="fuel-btn" data-fuel="gasoleo">Diésel A</button>
-        <button type="button" class="fuel-btn" data-fuel="glp">GLP</button>
-      </div>
-    </div>
-    <div class="goride-phone">
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;font-size:0.8rem;color:var(--muted);">
-        <strong style="color:var(--ink);">Radar de estaciones cercanas</strong>
-        <span id="ghRadarStatus" class="mono" style="color:var(--cheap);">Plenoil · 1,336 €/L (0,6 km)</span>
-      </div>
-      <div id="ghRadarMap" class="goride-map" title="Pulsa en cualquier punto del mapa">
-        <div id="ghUserDot" class="goride-user-dot" style="left:48%;top:54%;"></div>
-        <button type="button" class="goride-pin active" data-idx="0" style="left:28%;top:36%;">Plenoil · 1,336€</button>
-        <button type="button" class="goride-pin" data-idx="1" style="left:68%;top:28%;">Ballenoil · 1,356€</button>
-        <button type="button" class="goride-pin" data-idx="2" style="left:75%;top:72%;">Galp · 1,416€</button>
-        <button type="button" class="goride-pin" data-idx="3" style="left:22%;top:76%;">Repsol · 1,476€</button>
-        <button type="button" class="goride-pin" data-idx="4" style="left:52%;top:18%;">Cepsa · 1,496€</button>
-      </div>
-      <div class="goride-stations-row">
-        <button type="button" class="goride-station-pill active" data-idx="0" data-brand="Plenoil" data-price="1,336" data-dist="0,6 km">
-          <div style="font-size:0.76rem;font-weight:700;">Plenoil</div>
-          <div class="mono" style="color:var(--cheap);font-size:0.86rem;font-weight:700;">1,336 €/L</div>
-        </button>
-        <button type="button" class="goride-station-pill" data-idx="1" data-brand="Ballenoil" data-price="1,356" data-dist="1,1 km">
-          <div style="font-size:0.76rem;font-weight:700;">Ballenoil</div>
-          <div class="mono" style="color:var(--cheap);font-size:0.86rem;font-weight:700;">1,356 €/L</div>
-        </button>
-        <button type="button" class="goride-station-pill" data-idx="2" data-brand="Galp" data-price="1,416" data-dist="1,5 km">
-          <div style="font-size:0.76rem;font-weight:700;">Galp</div>
-          <div class="mono" style="color:var(--mid);font-size:0.86rem;font-weight:700;">1,416 €/L</div>
-        </button>
-      </div>
-      <button id="gorideCompareBtn" type="button" class="goride-cta">Mantén o pulsa para comparar →</button>
-    </div>
-  </section>
 
+  <div class="gr-nav-shell">
+    <header class="gr-nav-pill">
+      <a class="gr-logo" href="index.html">
+        <span class="gr-logo-badge">G</span>
+        <span>GasolineraHoy</span>
+      </a>
+      <nav class="gr-nav-links" aria-label="Navegación principal">
+        <a class="active" href="#buscador"><span class="gr-nav-dot"></span> Buscador</a>
+        <a href="#ranking">Ranking nacional</a>
+        <a href="#provincias">50 Provincias</a>
+      </nav>
+      <a class="gr-nav-btn" href="#buscador">Comparar ahora <span class="gr-arrow">→</span></a>
+    </header>
+  </div>
+
+  <div class="gr-grid">
+    <div>
+      <div class="gr-live-pill">
+        <span class="gr-pulse-dot"></span>
+        <span class="gr-live-tag">EN VIVO</span>
+        <span><strong id="grStationCount" data-target="11376">11376</strong> estaciones activas</span>
+      </div>
+      <h1 class="gr-h1">
+        Ahorra en cada repostaje,
+        <span id="grRotate" class="gr-h1-accent">en tu ruta.</span>
+      </h1>
+      <p class="gr-sub">Precios oficiales del Ministerio para la Transición Ecológica actualizados (02/12/2026 9:03:08). Haz clic en el mapa para trazar ruta o compara tu municipio abajo.</p>
+      <div class="gr-actions">
+        <a class="gr-btn-primary" href="#buscador">Buscar gasolinera barata <span>→</span></a>
+        <a class="gr-btn-secondary" href="#provincias">Ver 50 provincias</a>
+      </div>
+    </div>
+
+    <div class="gr-iphone" aria-label="Vista previa móvil del comparador">
+      <div class="gr-iphone-screen">
+        <div class="gr-status-bar">
+          <span>9:41</span>
+          <div class="gr-island"></div>
+          <span>5G</span>
+        </div>
+        <div class="gr-lens-window">
+          <svg class="gr-lens-svg" viewBox="0 0 400 260" aria-hidden="true">
+            <rect width="400" height="260" fill="#ECE6DA" />
+            <rect x="20" y="20" width="95" height="65" rx="8" fill="#E1D9C8" />
+            <rect x="140" y="20" width="110" height="65" rx="8" fill="#D7E4C4" />
+            <rect x="275" y="20" width="105" height="65" rx="8" fill="#E1D9C8" />
+            <path d="M -10 215 Q 160 170 410 210" fill="none" stroke="#C3D9E4" stroke-width="26" />
+            <line x1="0" y1="105" x2="400" y2="105" stroke="#FFFFFF" stroke-width="14" />
+            <line x1="125" y1="0" x2="125" y2="260" stroke="#FFFFFF" stroke-width="14" />
+            <line x1="262" y1="0" x2="262" y2="260" stroke="#FFFFFF" stroke-width="14" />
+            <line x1="125" y1="105" x2="262" y2="105" stroke="#F6B51E" stroke-width="4" stroke-dasharray="6 4" />
+          </svg>
+          <div id="grLensPin" class="gr-lens-pin">Plenoil · 1,336 €/L · 3 min</div>
+          <button type="button" class="gr-lens-chip active" data-brand="Plenoil" data-price="1,336" style="left:14%;top:22%;">Plenoil · 1,336€</button>
+          <button type="button" class="gr-lens-chip" data-brand="Ballenoil" data-price="1,356" style="right:10%;top:24%;">Ballenoil · 1,356€</button>
+          <button type="button" class="gr-lens-chip" data-brand="Repsol" data-price="1,476" style="left:12%;bottom:18%;">Repsol · 1,476€</button>
+          <button type="button" class="gr-lens-chip" data-brand="Cepsa" data-price="1,496" style="right:12%;bottom:20%;">Cepsa · 1,496€</button>
+        </div>
+        <div class="gr-sheet">
+          <div class="gr-fuel-cards">
+            <button type="button" class="gr-fuel-card active" data-fuel="g95">
+              <div class="fn">Gasolina 95</div>
+              <div class="fp mono">1,476 €</div>
+            </button>
+            <button type="button" class="gr-fuel-card" data-fuel="gasoleo">
+              <div class="fn">Diésel A</div>
+              <div class="fp mono">1,708 €</div>
+            </button>
+            <button type="button" class="gr-fuel-card" data-fuel="glp">
+              <div class="fn">GLP</div>
+              <div class="fp mono">1,132 €</div>
+            </button>
+          </div>
+          <button id="grHoldBtn" type="button" class="gr-hold-btn">
+            <span id="grHoldFill" class="gr-hold-fill"></span>
+            <span class="gr-hold-label">🚗 Mantén para buscar chollo</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<main class="wrap">
   <section class="hero" id="buscador">
     <h2>Buscador por municipio y calculadora de depósito</h2>
     <p class="lead">Media nacional Gasolina 95: <strong class="mono">1,476 €/L</strong> · Elige carburante, municipio o código postal y calcula el ahorro real.</p>
