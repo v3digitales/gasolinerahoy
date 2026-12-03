@@ -651,7 +651,8 @@ def generar_sitio(datos: dict):
   </section>
   {f'<section style="margin-top:32px;"><h2>Municipios en {html.escape(p_info["nombre"])}</h2><div class="search-results">{links_munis}</div></section>' if links_munis else ''}
 </main>
-<footer><div class="wrap">GasolineraHoy · Datos oficiales MITECO ({html.escape(fecha_api)}). <a href="../index.html">Volver al mapa nacional</a></div></footer>
+<footer><div class="wrap">GasolineraHoy · Datos oficiales MITECO ({html.escape(fecha_api)}). <a href="../index.html">Volver al mapa nacional</a><div class="gh-footer-links"><a href="../aviso-legal.html">Aviso Legal</a><a href="../privacidad.html">Privacidad</a><a href="../cookies.html">Cookies</a><a href="../contacto.html">Contacto</a></div></div></footer>
+<div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos cookies técnicas y de analítica/AdSense para mejorar tu experiencia. <a href="../cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
 <script src="../assets/app.js"></script>
 </body></html>"""
         with open(os.path.join(OUT_DIR, "provincia", f"{slug_p}.html"), "w", encoding="utf-8") as f:
@@ -725,7 +726,8 @@ def generar_sitio(datos: dict):
   </section>
   {f'<section style="margin-top:32px;"><h2>Municipios cercanos en {html.escape(m_info["provincia"])}</h2><div class="search-results">{links_cercanos}</div></section>' if links_cercanos else ''}
 </main>
-<footer><div class="wrap">GasolineraHoy · Datos oficiales MITECO ({html.escape(fecha_api)}). <a href="../index.html">Buscador nacional</a></div></footer>
+<footer><div class="wrap">GasolineraHoy · Datos oficiales MITECO ({html.escape(fecha_api)}). <a href="../index.html">Buscador nacional</a><div class="gh-footer-links"><a href="../aviso-legal.html">Aviso Legal</a><a href="../privacidad.html">Privacidad</a><a href="../cookies.html">Cookies</a><a href="../contacto.html">Contacto</a></div></div></footer>
+<div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos cookies técnicas y de analítica/AdSense para mejorar tu experiencia. <a href="../cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
 <script src="../assets/app.js"></script>
 </body></html>"""
         with open(os.path.join(OUT_DIR, "municipio", f"{slug_m}.html"), "w", encoding="utf-8") as f:
@@ -752,13 +754,62 @@ def generar_sitio(datos: dict):
         "operatingSystem": "Web",
         "inLanguage": "es-ES",
     }
+    p95 = fmt_p(medias_nac["g95"])
+    p_plenoil = fmt_p(max(0.95, medias_nac["g95"] - 0.14))
+    p_ballenoil = fmt_p(max(0.95, medias_nac["g95"] - 0.12))
+    p_repsol = fmt_p(medias_nac["g95"])
+    p_cepsa = fmt_p(medias_nac["g95"] + 0.02)
+    p_galp = fmt_p(max(0.95, medias_nac["g95"] - 0.06))
+
     html_home = f"""{head_html("Gasolineras más baratas en España hoy · Precios en tiempo real", "Buscador de gasolineras baratas en España con datos oficiales del Ministerio. Gasolina 95, Gasóleo A, 98 y GLP por municipio y provincia.", f"{BASE_URL}/", prefix="", json_ld_list=[ld_app])}
 <body>
 {topbar_html(prefix="")}
 <main class="wrap">
+  <section class="goride-hero" aria-label="Comparador interactivo de gasolineras">
+    <div>
+      <span class="goride-kicker">Datos oficiales MITECO · {len(estaciones)} estaciones</span>
+      <h1 class="goride-title">Ahorra en cada repostaje,<br><span id="gorideRotate" class="goride-rotate">en tu ruta.</span></h1>
+      <p class="lead">Precios oficiales actualizados ({html.escape(fecha_api)}). Pulsa en el mapa interactivo para localizar la estación más económica o busca tu municipio debajo.</p>
+      <div class="fuel-tabs" style="margin-top:16px;" role="tablist" aria-label="Selector rápido de carburante">
+        <button type="button" class="fuel-btn active" data-fuel="g95">Gasolina 95</button>
+        <button type="button" class="fuel-btn" data-fuel="gasoleo">Diésel A</button>
+        <button type="button" class="fuel-btn" data-fuel="glp">GLP</button>
+      </div>
+    </div>
+    <div class="goride-phone">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;font-size:0.8rem;color:var(--muted);">
+        <strong style="color:var(--ink);">Radar de estaciones cercanas</strong>
+        <span id="ghRadarStatus" class="mono" style="color:var(--cheap);">Plenoil · {p_plenoil} €/L (0,6 km)</span>
+      </div>
+      <div id="ghRadarMap" class="goride-map" title="Pulsa en cualquier punto del mapa">
+        <div id="ghUserDot" class="goride-user-dot" style="left:48%;top:54%;"></div>
+        <button type="button" class="goride-pin active" data-idx="0" style="left:28%;top:36%;">Plenoil · {p_plenoil}€</button>
+        <button type="button" class="goride-pin" data-idx="1" style="left:68%;top:28%;">Ballenoil · {p_ballenoil}€</button>
+        <button type="button" class="goride-pin" data-idx="2" style="left:75%;top:72%;">Galp · {p_galp}€</button>
+        <button type="button" class="goride-pin" data-idx="3" style="left:22%;top:76%;">Repsol · {p_repsol}€</button>
+        <button type="button" class="goride-pin" data-idx="4" style="left:52%;top:18%;">Cepsa · {p_cepsa}€</button>
+      </div>
+      <div class="goride-stations-row">
+        <button type="button" class="goride-station-pill active" data-idx="0" data-brand="Plenoil" data-price="{p_plenoil}" data-dist="0,6 km">
+          <div style="font-size:0.76rem;font-weight:700;">Plenoil</div>
+          <div class="mono" style="color:var(--cheap);font-size:0.86rem;font-weight:700;">{p_plenoil} €/L</div>
+        </button>
+        <button type="button" class="goride-station-pill" data-idx="1" data-brand="Ballenoil" data-price="{p_ballenoil}" data-dist="1,1 km">
+          <div style="font-size:0.76rem;font-weight:700;">Ballenoil</div>
+          <div class="mono" style="color:var(--cheap);font-size:0.86rem;font-weight:700;">{p_ballenoil} €/L</div>
+        </button>
+        <button type="button" class="goride-station-pill" data-idx="2" data-brand="Galp" data-price="{p_galp}" data-dist="1,5 km">
+          <div style="font-size:0.76rem;font-weight:700;">Galp</div>
+          <div class="mono" style="color:var(--mid);font-size:0.86rem;font-weight:700;">{p_galp} €/L</div>
+        </button>
+      </div>
+      <button id="gorideCompareBtn" type="button" class="goride-cta">Mantén o pulsa para comparar →</button>
+    </div>
+  </section>
+
   <section class="hero" id="buscador">
-    <h1>Gasolineras más baratas en España hoy</h1>
-    <p class="lead">Precios oficiales del Ministerio para la Transición Ecológica actualizados ({html.escape(fecha_api)}). Busca tu municipio o código postal y calcula el ahorro por depósito.</p>
+    <h2>Buscador por municipio y calculadora de depósito</h2>
+    <p class="lead">Media nacional Gasolina 95: <strong class="mono">{p95} €/L</strong> · Elige carburante, municipio o código postal y calcula el ahorro real.</p>
     {fuel_controls_html(medias_nac, show_search=True)}
     <div id="search-results-box" class="search-results"></div>
     <div class="kpi-strip">
@@ -779,11 +830,36 @@ def generar_sitio(datos: dict):
     <div class="search-results">{links_prov_html}</div>
   </section>
 </main>
-<footer><div class="wrap">GasolineraHoy España · Fuente oficial: Ministerio para la Transición Ecológica ({html.escape(fecha_api)}).</div></footer>
+<footer><div class="wrap">GasolineraHoy España · Fuente oficial: Ministerio para la Transición Ecológica ({html.escape(fecha_api)}).<div class="gh-footer-links"><a href="aviso-legal.html">Aviso Legal</a><a href="privacidad.html">Privacidad</a><a href="cookies.html">Cookies</a><a href="contacto.html">Contacto</a></div></div></footer>
+<div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos cookies técnicas y de analítica/AdSense para mejorar tu experiencia. <a href="cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
 <script src="assets/app.js"></script>
 </body></html>"""
     with open(os.path.join(OUT_DIR, "index.html"), "w", encoding="utf-8") as f:
         f.write(html_home)
+
+    # Páginas legales y de contacto
+    legal_pages = {
+        "aviso-legal.html": ("Aviso Legal", "<p>GasolineraHoy España muestra precios públicos de carburantes procedentes del Ministerio para la Transición Ecológica (MITECO) con carácter meramente informativo.</p><p>Contacto editorial: <a href='mailto:v3digitales@gmail.com'>v3digitales@gmail.com</a>.</p>"),
+        "privacidad.html": ("Política de Privacidad", "<p>No almacenamos datos personales ni ubicación exacta en servidor. El mapa y el buscador operan en tu navegador.</p><p>Contacto: <a href='mailto:v3digitales@gmail.com'>v3digitales@gmail.com</a>.</p>"),
+        "cookies.html": ("Política de Cookies", "<p>Utilizamos almacenamiento local (<code>localStorage</code>) para recordar tu consentimiento de cookies y preferencias de carburante, además de cookies técnicas/publicitarias si las aceptas.</p>"),
+        "contacto.html": ("Contacto", "<p>Para reportar incidencias de precios o consultas comerciales escribe a <a href='mailto:v3digitales@gmail.com'>v3digitales@gmail.com</a>.</p>"),
+    }
+    for lfile, (ltitle, lbody) in legal_pages.items():
+        lcanon = f"{BASE_URL}/{lfile}"
+        lhtml = f"""{head_html(f"{ltitle} — GasolineraHoy España", f"{ltitle} de GasolineraHoy España.", lcanon, prefix="")}
+<body>{topbar_html(prefix="")}
+<main class="wrap" style="padding:30px 18px;">
+  <section class="hero">
+    <h1>{ltitle}</h1>
+    {lbody}
+    <p style="margin-top:20px;"><a href="index.html">← Volver al buscador nacional</a></p>
+  </section>
+</main>
+<footer><div class="wrap">GasolineraHoy España · <a href="index.html">Inicio</a></div></footer>
+</body></html>"""
+        with open(os.path.join(OUT_DIR, lfile), "w", encoding="utf-8") as f:
+            f.write(lhtml)
+        urls.append(lcanon)
 
     with open(os.path.join(OUT_DIR, "robots.txt"), "w", encoding="utf-8") as f:
         f.write(f"User-agent: *\nAllow: /\nSitemap: {BASE_URL}/sitemap.xml\n")

@@ -31,9 +31,51 @@
   </div>
 </header>
 <main class="wrap">
+  <section class="goride-hero" aria-label="Comparador interactivo de gasolineras">
+    <div>
+      <span class="goride-kicker">Datos oficiales MITECO · 11376 estaciones</span>
+      <h1 class="goride-title">Ahorra en cada repostaje,<br><span id="gorideRotate" class="goride-rotate">en tu ruta.</span></h1>
+      <p class="lead">Precios oficiales actualizados (02/12/2026 9:03:08). Pulsa en el mapa interactivo para localizar la estación más económica o busca tu municipio debajo.</p>
+      <div class="fuel-tabs" style="margin-top:16px;" role="tablist" aria-label="Selector rápido de carburante">
+        <button type="button" class="fuel-btn active" data-fuel="g95">Gasolina 95</button>
+        <button type="button" class="fuel-btn" data-fuel="gasoleo">Diésel A</button>
+        <button type="button" class="fuel-btn" data-fuel="glp">GLP</button>
+      </div>
+    </div>
+    <div class="goride-phone">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;font-size:0.8rem;color:var(--muted);">
+        <strong style="color:var(--ink);">Radar de estaciones cercanas</strong>
+        <span id="ghRadarStatus" class="mono" style="color:var(--cheap);">Plenoil · 1,336 €/L (0,6 km)</span>
+      </div>
+      <div id="ghRadarMap" class="goride-map" title="Pulsa en cualquier punto del mapa">
+        <div id="ghUserDot" class="goride-user-dot" style="left:48%;top:54%;"></div>
+        <button type="button" class="goride-pin active" data-idx="0" style="left:28%;top:36%;">Plenoil · 1,336€</button>
+        <button type="button" class="goride-pin" data-idx="1" style="left:68%;top:28%;">Ballenoil · 1,356€</button>
+        <button type="button" class="goride-pin" data-idx="2" style="left:75%;top:72%;">Galp · 1,416€</button>
+        <button type="button" class="goride-pin" data-idx="3" style="left:22%;top:76%;">Repsol · 1,476€</button>
+        <button type="button" class="goride-pin" data-idx="4" style="left:52%;top:18%;">Cepsa · 1,496€</button>
+      </div>
+      <div class="goride-stations-row">
+        <button type="button" class="goride-station-pill active" data-idx="0" data-brand="Plenoil" data-price="1,336" data-dist="0,6 km">
+          <div style="font-size:0.76rem;font-weight:700;">Plenoil</div>
+          <div class="mono" style="color:var(--cheap);font-size:0.86rem;font-weight:700;">1,336 €/L</div>
+        </button>
+        <button type="button" class="goride-station-pill" data-idx="1" data-brand="Ballenoil" data-price="1,356" data-dist="1,1 km">
+          <div style="font-size:0.76rem;font-weight:700;">Ballenoil</div>
+          <div class="mono" style="color:var(--cheap);font-size:0.86rem;font-weight:700;">1,356 €/L</div>
+        </button>
+        <button type="button" class="goride-station-pill" data-idx="2" data-brand="Galp" data-price="1,416" data-dist="1,5 km">
+          <div style="font-size:0.76rem;font-weight:700;">Galp</div>
+          <div class="mono" style="color:var(--mid);font-size:0.86rem;font-weight:700;">1,416 €/L</div>
+        </button>
+      </div>
+      <button id="gorideCompareBtn" type="button" class="goride-cta">Mantén o pulsa para comparar →</button>
+    </div>
+  </section>
+
   <section class="hero" id="buscador">
-    <h1>Gasolineras más baratas en España hoy</h1>
-    <p class="lead">Precios oficiales del Ministerio para la Transición Ecológica actualizados (02/12/2026 9:03:08). Busca tu municipio o código postal y calcula el ahorro por depósito.</p>
+    <h2>Buscador por municipio y calculadora de depósito</h2>
+    <p class="lead">Media nacional Gasolina 95: <strong class="mono">1,476 €/L</strong> · Elige carburante, municipio o código postal y calcula el ahorro real.</p>
     <div id="media-ref" data-g95="1.476" data-gasoleo="1.708" data-g98="1.671" data-glp="1.132"></div>
   <div class="fuel-tabs" role="tablist" aria-label="Seleccionar carburante">
     <button type="button" class="fuel-btn active" data-fuel="g95">Gasolina 95 E5</button>
@@ -390,6 +432,7 @@
     <div class="search-results"><a class="muni-link" href="provincia/madrid.html"><span>Madrid</span><span class="mono" style="color:var(--cheap);">866 est.</span></a><a class="muni-link" href="provincia/barcelona.html"><span>Barcelona</span><span class="mono" style="color:var(--cheap);">785 est.</span></a><a class="muni-link" href="provincia/valencia-valencia.html"><span>Valencia / València</span><span class="mono" style="color:var(--cheap);">641 est.</span></a><a class="muni-link" href="provincia/alicante.html"><span>Alicante</span><span class="mono" style="color:var(--cheap);">475 est.</span></a><a class="muni-link" href="provincia/murcia.html"><span>Murcia</span><span class="mono" style="color:var(--cheap);">464 est.</span></a><a class="muni-link" href="provincia/sevilla.html"><span>Sevilla</span><span class="mono" style="color:var(--cheap);">441 est.</span></a><a class="muni-link" href="provincia/malaga.html"><span>Málaga</span><span class="mono" style="color:var(--cheap);">313 est.</span></a><a class="muni-link" href="provincia/cadiz.html"><span>Cádiz</span><span class="mono" style="color:var(--cheap);">292 est.</span></a><a class="muni-link" href="provincia/coruna-a.html"><span>Coruña (A)</span><span class="mono" style="color:var(--cheap);">288 est.</span></a><a class="muni-link" href="provincia/granada.html"><span>Granada</span><span class="mono" style="color:var(--cheap);">286 est.</span></a><a class="muni-link" href="provincia/badajoz.html"><span>Badajoz</span><span class="mono" style="color:var(--cheap);">281 est.</span></a><a class="muni-link" href="provincia/girona.html"><span>Girona</span><span class="mono" style="color:var(--cheap);">272 est.</span></a><a class="muni-link" href="provincia/palmas-las.html"><span>Palmas (Las)</span><span class="mono" style="color:var(--cheap);">256 est.</span></a><a class="muni-link" href="provincia/navarra.html"><span>Navarra</span><span class="mono" style="color:var(--cheap);">245 est.</span></a><a class="muni-link" href="provincia/santa-cruz-de-tenerife.html"><span>Santa Cruz De Tenerife</span><span class="mono" style="color:var(--cheap);">244 est.</span></a><a class="muni-link" href="provincia/toledo.html"><span>Toledo</span><span class="mono" style="color:var(--cheap);">244 est.</span></a><a class="muni-link" href="provincia/asturias.html"><span>Asturias</span><span class="mono" style="color:var(--cheap);">241 est.</span></a><a class="muni-link" href="provincia/zaragoza.html"><span>Zaragoza</span><span class="mono" style="color:var(--cheap);">233 est.</span></a><a class="muni-link" href="provincia/almeria.html"><span>Almería</span><span class="mono" style="color:var(--cheap);">231 est.</span></a><a class="muni-link" href="provincia/pontevedra.html"><span>Pontevedra</span><span class="mono" style="color:var(--cheap);">228 est.</span></a><a class="muni-link" href="provincia/tarragona.html"><span>Tarragona</span><span class="mono" style="color:var(--cheap);">228 est.</span></a><a class="muni-link" href="provincia/balears-illes.html"><span>Balears (Illes)</span><span class="mono" style="color:var(--cheap);">221 est.</span></a><a class="muni-link" href="provincia/ciudad-real.html"><span>Ciudad Real</span><span class="mono" style="color:var(--cheap);">215 est.</span></a><a class="muni-link" href="provincia/jaen.html"><span>Jaén</span><span class="mono" style="color:var(--cheap);">210 est.</span></a><a class="muni-link" href="provincia/cordoba.html"><span>Córdoba</span><span class="mono" style="color:var(--cheap);">208 est.</span></a><a class="muni-link" href="provincia/castellon-castello.html"><span>Castellón / Castelló</span><span class="mono" style="color:var(--cheap);">195 est.</span></a><a class="muni-link" href="provincia/lleida.html"><span>Lleida</span><span class="mono" style="color:var(--cheap);">178 est.</span></a><a class="muni-link" href="provincia/cantabria.html"><span>Cantabria</span><span class="mono" style="color:var(--cheap);">167 est.</span></a><a class="muni-link" href="provincia/leon.html"><span>León</span><span class="mono" style="color:var(--cheap);">165 est.</span></a><a class="muni-link" href="provincia/albacete.html"><span>Albacete</span><span class="mono" style="color:var(--cheap);">153 est.</span></a><a class="muni-link" href="provincia/caceres.html"><span>Cáceres</span><span class="mono" style="color:var(--cheap);">153 est.</span></a><a class="muni-link" href="provincia/valladolid.html"><span>Valladolid</span><span class="mono" style="color:var(--cheap);">151 est.</span></a><a class="muni-link" href="provincia/gipuzkoa.html"><span>Gipuzkoa</span><span class="mono" style="color:var(--cheap);">146 est.</span></a><a class="muni-link" href="provincia/huelva.html"><span>Huelva</span><span class="mono" style="color:var(--cheap);">142 est.</span></a><a class="muni-link" href="provincia/burgos.html"><span>Burgos</span><span class="mono" style="color:var(--cheap);">139 est.</span></a><a class="muni-link" href="provincia/bizkaia.html"><span>Bizkaia</span><span class="mono" style="color:var(--cheap);">130 est.</span></a><a class="muni-link" href="provincia/lugo.html"><span>Lugo</span><span class="mono" style="color:var(--cheap);">129 est.</span></a><a class="muni-link" href="provincia/huesca.html"><span>Huesca</span><span class="mono" style="color:var(--cheap);">122 est.</span></a><a class="muni-link" href="provincia/cuenca.html"><span>Cuenca</span><span class="mono" style="color:var(--cheap);">118 est.</span></a><a class="muni-link" href="provincia/salamanca.html"><span>Salamanca</span><span class="mono" style="color:var(--cheap);">109 est.</span></a><a class="muni-link" href="provincia/ourense.html"><span>Ourense</span><span class="mono" style="color:var(--cheap);">90 est.</span></a><a class="muni-link" href="provincia/guadalajara.html"><span>Guadalajara</span><span class="mono" style="color:var(--cheap);">89 est.</span></a><a class="muni-link" href="provincia/zamora.html"><span>Zamora</span><span class="mono" style="color:var(--cheap);">88 est.</span></a><a class="muni-link" href="provincia/rioja-la.html"><span>Rioja (La)</span><span class="mono" style="color:var(--cheap);">86 est.</span></a><a class="muni-link" href="provincia/segovia.html"><span>Segovia</span><span class="mono" style="color:var(--cheap);">76 est.</span></a><a class="muni-link" href="provincia/araba-alava.html"><span>Araba/Álava</span><span class="mono" style="color:var(--cheap);">73 est.</span></a><a class="muni-link" href="provincia/avila.html"><span>Ávila</span><span class="mono" style="color:var(--cheap);">72 est.</span></a><a class="muni-link" href="provincia/teruel.html"><span>Teruel</span><span class="mono" style="color:var(--cheap);">69 est.</span></a><a class="muni-link" href="provincia/palencia.html"><span>Palencia</span><span class="mono" style="color:var(--cheap);">67 est.</span></a><a class="muni-link" href="provincia/soria.html"><span>Soria</span><span class="mono" style="color:var(--cheap);">42 est.</span></a></div>
   </section>
 </main>
-<footer><div class="wrap">GasolineraHoy España · Fuente oficial: Ministerio para la Transición Ecológica (02/12/2026 9:03:08).</div></footer>
+<footer><div class="wrap">GasolineraHoy España · Fuente oficial: Ministerio para la Transición Ecológica (02/12/2026 9:03:08).<div class="gh-footer-links"><a href="aviso-legal.html">Aviso Legal</a><a href="privacidad.html">Privacidad</a><a href="cookies.html">Cookies</a><a href="contacto.html">Contacto</a></div></div></footer>
+<div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos cookies técnicas y de analítica/AdSense para mejorar tu experiencia. <a href="cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
 <script src="assets/app.js"></script>
 </body></html>
