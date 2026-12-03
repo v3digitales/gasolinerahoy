@@ -31,18 +31,19 @@ MUNICIPIOS_PRIORITARIOS = {
 }
 
 CSS_CARRETERA = """:root {
-  --bg: #0F172A;
-  --surface: #1E293B;
-  --surface-2: #263348;
-  --border: #334155;
-  --ink: #F8FAFC;
-  --muted: #94A3B8;
-  --cheap: #10B981;
-  --cheap-bg: rgba(16, 185, 129, 0.14);
-  --mid: #F59E0B;
-  --mid-bg: rgba(245, 158, 11, 0.14);
-  --high: #EF4444;
-  --high-bg: rgba(239, 68, 68, 0.14);
+  --bg: #F4F0E8;
+  --surface: #FFFFFF;
+  --surface-2: #F8F5EE;
+  --border: rgba(20, 22, 27, 0.08);
+  --ink: #14161B;
+  --muted: #6B6F77;
+  --accent: #F6B51E;
+  --cheap: #166534;
+  --cheap-bg: #DCFCE7;
+  --mid: #9A6700;
+  --mid-bg: #FDEFC8;
+  --high: #991B1B;
+  --high-bg: #FEE2E2;
 }
 *, *::before, *::after { box-sizing: border-box; }
 body {
@@ -54,67 +55,33 @@ body {
   overflow-x: hidden;
 }
 h1, h2, h3 {
-  font-family: 'Space Grotesk', 'Inter', sans-serif;
+  font-family: 'Inter Tight', 'Space Grotesk', 'Inter', sans-serif;
   letter-spacing: -0.02em;
   line-height: 1.18;
+  color: var(--ink);
 }
 .mono {
   font-family: 'JetBrains Mono', ui-monospace, monospace;
   font-variant-numeric: tabular-nums;
 }
-a { color: #38BDF8; text-decoration: none; }
+a { color: #14161B; text-decoration: none; }
 a:hover { text-decoration: underline; }
 .wrap { max-width: 1140px; margin: 0 auto; padding: 0 18px; }
 
-.topbar {
-  background: rgba(15, 23, 42, 0.95);
-  border-bottom: 1px solid var(--border);
-  position: sticky;
-  top: 0;
-  z-index: 40;
-  backdrop-filter: blur(8px);
-}
-.topbar-inner {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  min-height: 60px;
-  gap: 14px;
-  flex-wrap: wrap;
-}
-.brand {
-  font-family: 'Space Grotesk', sans-serif;
-  font-weight: 700;
-  font-size: 1.25rem;
-  color: var(--ink);
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-.brand-dot {
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
-  background: var(--cheap);
-  display: inline-block;
-}
-.nav { display: flex; gap: 18px; font-size: 0.9rem; }
-.nav a { color: var(--muted); }
-.nav a:hover { color: var(--ink); }
-
 .hero { padding: 30px 0 22px; border-bottom: 1px solid var(--border); }
-.hero h1 { font-size: clamp(1.75rem, 3.4vw, 2.55rem); margin: 0 0 10px; }
+.hero h1 { font-size: clamp(1.75rem, 3.4vw, 2.55rem); margin: 0 0 10px; color: var(--ink); }
 .hero p.lead { color: var(--muted); margin: 0; max-width: 70ch; }
 
 .controls-panel {
   margin-top: 20px;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 10px;
-  padding: 16px;
+  background: #FFFFFF;
+  border: 1px solid rgba(20, 22, 27, 0.08);
+  border-radius: 16px;
+  padding: 18px;
   display: grid;
   grid-template-columns: 1.5fr 1fr 1fr;
   gap: 12px;
+  box-shadow: 0 10px 28px -16px rgba(60, 45, 20, 0.25);
 }
 @media (max-width: 760px) {
   .controls-panel { grid-template-columns: 1fr; }
@@ -129,11 +96,15 @@ a:hover { text-decoration: underline; }
 .ctrl input, .ctrl select {
   width: 100%;
   padding: 10px 12px;
-  border-radius: 7px;
-  border: 1px solid var(--border);
-  background: var(--bg);
-  color: var(--ink);
+  border-radius: 10px;
+  border: 1.5px solid rgba(20, 22, 27, 0.18);
+  background: #FFFFFF;
+  color: #14161B;
   font-size: 0.95rem;
+}
+.ctrl input:focus, .ctrl select:focus {
+  outline: none;
+  border-color: #F6B51E;
 }
 
 .fuel-tabs {
@@ -143,19 +114,21 @@ a:hover { text-decoration: underline; }
   margin: 18px 0 14px;
 }
 .fuel-btn {
-  border: 1px solid var(--border);
-  background: var(--surface);
-  color: var(--muted);
-  padding: 8px 14px;
-  border-radius: 8px;
+  border: 1px solid rgba(20, 22, 27, 0.14);
+  background: #FFFFFF;
+  color: #14161B;
+  padding: 9px 15px;
+  border-radius: 10px;
   font-weight: 600;
   font-size: 0.88rem;
   cursor: pointer;
+  transition: background 0.18s ease, border-color 0.18s ease;
 }
 .fuel-btn.active {
-  background: var(--cheap);
-  color: #052E16;
-  border-color: var(--cheap);
+  background: #F6B51E;
+  color: #14161B;
+  font-weight: 700;
+  border-color: #14161B;
 }
 
 .kpi-strip {
@@ -168,62 +141,65 @@ a:hover { text-decoration: underline; }
   .kpi-strip { grid-template-columns: repeat(2, 1fr); }
 }
 .kpi {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 8px;
+  background: #FFFFFF;
+  border: 1px solid rgba(20, 22, 27, 0.08);
+  border-radius: 16px;
   padding: 14px;
+  box-shadow: 0 10px 28px -16px rgba(60, 45, 20, 0.25);
 }
 .kpi .lbl { font-size: 0.78rem; color: var(--muted); }
-.kpi .val { font-size: 1.45rem; font-weight: 700; margin-top: 3px; }
+.kpi .val { font-size: 1.45rem; font-weight: 700; margin-top: 3px; color: #14161B; }
 
 .stations-list {
   display: grid;
   gap: 12px;
 }
 .station-card {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 10px;
-  padding: 16px;
+  background: #FFFFFF;
+  border: 1px solid rgba(20, 22, 27, 0.08);
+  border-radius: 16px;
+  padding: 18px;
   display: grid;
   grid-template-columns: 1fr auto;
   gap: 14px;
   align-items: center;
+  box-shadow: 0 10px 28px -16px rgba(60, 45, 20, 0.25);
 }
 @media (max-width: 620px) {
   .station-card { grid-template-columns: 1fr; }
 }
-.station-brand { font-size: 1.08rem; font-weight: 700; }
+.station-brand { font-size: 1.08rem; font-weight: 700; color: #14161B; }
 .station-addr { font-size: 0.88rem; color: var(--muted); margin-top: 3px; }
 .station-meta { font-size: 0.8rem; color: var(--muted); margin-top: 6px; display: flex; gap: 12px; flex-wrap: wrap; }
 .price-box { text-align: right; }
 @media (max-width: 620px) {
   .price-box { text-align: left; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
 }
-.price-val { font-size: 1.65rem; font-weight: 700; }
+.price-val { font-size: 1.65rem; font-weight: 800; color: #14161B; }
 .badge {
   display: inline-block;
-  padding: 3px 9px;
+  padding: 4px 10px;
   border-radius: 999px;
   font-size: 0.78rem;
-  font-weight: 600;
+  font-weight: 700;
 }
-.badge-cheap { background: var(--cheap-bg); color: var(--cheap); }
-.badge-mid { background: var(--mid-bg); color: var(--mid); }
-.badge-high { background: var(--high-bg); color: var(--high); }
+.badge-cheap { background: #DCFCE7; color: #166534; }
+.badge-mid { background: #FDEFC8; color: #9A6700; }
+.badge-high { background: #FEE2E2; color: #991B1B; }
 
 .btn-maps {
   display: inline-block;
   margin-top: 8px;
-  padding: 6px 11px;
-  border-radius: 6px;
-  background: var(--surface-2);
-  border: 1px solid var(--border);
-  color: var(--ink);
+  padding: 8px 14px;
+  border-radius: 10px;
+  background: #14161B;
+  border: 1px solid #14161B;
+  color: #FFFFFF;
   font-size: 0.82rem;
-  font-weight: 600;
+  font-weight: 700;
+  transition: background 0.18s ease, color 0.18s ease;
 }
-.btn-maps:hover { border-color: #38BDF8; text-decoration: none; }
+.btn-maps:hover { background: #F6B51E; border-color: #F6B51E; color: #14161B; text-decoration: none; }
 
 .search-results {
   margin-top: 14px;
@@ -235,14 +211,15 @@ a:hover { text-decoration: underline; }
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 11px 14px;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 8px;
-  color: var(--ink);
+  padding: 12px 14px;
+  background: #FFFFFF;
+  border: 1px solid rgba(20, 22, 27, 0.08);
+  border-radius: 16px;
+  color: #14161B;
   font-size: 0.9rem;
+  box-shadow: 0 10px 28px -16px rgba(60, 45, 20, 0.25);
 }
-.muni-link:hover { border-color: var(--cheap); text-decoration: none; }
+.muni-link:hover { border-color: #F6B51E; text-decoration: none; }
 
 .breadcrumbs {
   font-size: 0.84rem;
@@ -254,12 +231,14 @@ a:hover { text-decoration: underline; }
 }
 footer {
   margin-top: 44px;
-  border-top: 1px solid var(--border);
-  padding: 24px 0 36px;
-  color: var(--muted);
+  background: #EFE8DC;
+  border-top: 1px solid rgba(20, 22, 27, 0.08);
+  padding: 26px 0 38px;
+  color: #6B6F77;
   font-size: 0.84rem;
   text-align: center;
 }
+footer a { color: #14161B; font-weight: 600; }
 .gh-footer-links {
   display: flex;
   gap: 16px;
@@ -951,22 +930,26 @@ def head_html(title: str, desc: str, canonical: str, prefix: str = "", json_ld_l
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="{prefix}assets/style.css?v=20261203v2">
+  <link rel="stylesheet" href="{prefix}assets/style.css?v=20261203v3">
   {ld_scripts}
 </head>"""
 
 
 def topbar_html(prefix: str = "") -> str:
-    return f"""<header class="topbar">
-  <div class="wrap topbar-inner">
-    <a class="brand" href="{prefix}index.html"><span class="brand-dot"></span> GasolineraHoy</a>
-    <nav class="nav" aria-label="Navegación principal">
-      <a href="{prefix}index.html#buscador">Buscador</a>
+    return f"""<div class="gr-nav-shell" style="padding:14px 18px 0;">
+  <header class="gr-nav-pill">
+    <a class="gr-logo" href="{prefix}index.html">
+      <span class="gr-logo-badge">G</span>
+      <span>GasolineraHoy</span>
+    </a>
+    <nav class="gr-nav-links" aria-label="Navegación principal">
+      <a class="active" href="{prefix}index.html#buscador"><span class="gr-nav-dot"></span> Buscador</a>
       <a href="{prefix}index.html#ranking">Ranking nacional</a>
       <a href="{prefix}index.html#provincias">50 Provincias</a>
     </nav>
-  </div>
-</header>"""
+    <a class="gr-nav-btn" href="{prefix}index.html#buscador">Comparar ahora <span class="gr-arrow">→</span></a>
+  </header>
+</div>"""
 
 
 def render_station_card(st: dict, media_ref: float) -> str:
@@ -1031,7 +1014,7 @@ def generar_sitio(datos: dict):
     lista_raw = datos.get("ListaEESSPrecio", [])
     fecha_api = datos.get("Fecha") or datetime.now().strftime("%d/%m/%Y %H:%M")
 
-    estaciones = []
+    estaciones_raw = []
     for row in lista_raw:
         prov = (row.get("Provincia") or "").strip().title()
         muni = (row.get("Municipio") or "").strip().title()
@@ -1043,7 +1026,7 @@ def generar_sitio(datos: dict):
         glp = parse_float(row.get("Precio Gases licuados del petróleo", ""))
         if not (g95 or gasoleo or g98 or glp):
             continue
-        estaciones.append({
+        estaciones_raw.append({
             "id": row.get("IDEESS", ""),
             "rotulo": (row.get("Rótulo") or "Estación de Servicio").strip(),
             "direccion": (row.get("Dirección") or "").strip().title(),
@@ -1060,6 +1043,20 @@ def generar_sitio(datos: dict):
             "g98": g98,
             "glp": glp,
         })
+
+    # Deduplicar estaciones repetidas (mismo rótulo + dirección + municipio), conservando la más barata
+    dedup: dict[tuple[str, str, str], dict] = {}
+    for st in estaciones_raw:
+        key = (slugify(st["rotulo"]), slugify(st["direccion"]), st["slug_muni"])
+        st_min = st["g95"] or st["gasoleo"] or st["g98"] or st["glp"] or 99.0
+        prev = dedup.get(key)
+        if prev is None:
+            dedup[key] = st
+        else:
+            prev_min = prev["g95"] or prev["gasoleo"] or prev["g98"] or prev["glp"] or 99.0
+            if st_min < prev_min:
+                dedup[key] = st
+    estaciones = list(dedup.values())
 
     def calcular_medias(sublista):
         res = {}
@@ -1183,7 +1180,7 @@ def generar_sitio(datos: dict):
 </main>
 <footer><div class="wrap">GasolineraHoy · Datos oficiales MITECO ({html.escape(fecha_api)}). <a href="../index.html">Volver al mapa nacional</a><div class="gh-footer-links" style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:10px;"><a href="../aviso-legal.html">Aviso Legal</a><a href="../privacidad.html">Privacidad</a><a href="../cookies.html">Cookies</a><a href="../contacto.html">Contacto</a></div></div></footer>
 <div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos cookies técnicas y de analítica/AdSense para mejorar tu experiencia. <a href="../cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
-<script src="../assets/app.js?v=20261203v2"></script>
+<script src="../assets/app.js?v=20261203v3"></script>
 </body></html>"""
         with open(os.path.join(OUT_DIR, "provincia", f"{slug_p}.html"), "w", encoding="utf-8") as f:
             f.write(html_p)
@@ -1258,7 +1255,7 @@ def generar_sitio(datos: dict):
 </main>
 <footer><div class="wrap">GasolineraHoy · Datos oficiales MITECO ({html.escape(fecha_api)}). <a href="../index.html">Buscador nacional</a><div class="gh-footer-links" style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:10px;"><a href="../aviso-legal.html">Aviso Legal</a><a href="../privacidad.html">Privacidad</a><a href="../cookies.html">Cookies</a><a href="../contacto.html">Contacto</a></div></div></footer>
 <div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos cookies técnicas y de analítica/AdSense para mejorar tu experiencia. <a href="../cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
-<script src="../assets/app.js?v=20261203v2"></script>
+<script src="../assets/app.js?v=20261203v3"></script>
 </body></html>"""
         with open(os.path.join(OUT_DIR, "municipio", f"{slug_m}.html"), "w", encoding="utf-8") as f:
             f.write(html_m)
@@ -1478,7 +1475,7 @@ def generar_sitio(datos: dict):
 </main>
 <footer><div class="wrap">GasolineraHoy España · Fuente oficial: Ministerio para la Transición Ecológica ({html.escape(fecha_api)}).<div class="gh-footer-links" style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:10px;"><a href="aviso-legal.html">Aviso Legal</a><a href="privacidad.html">Privacidad</a><a href="cookies.html">Cookies</a><a href="contacto.html">Contacto</a></div></div></footer>
 <div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos cookies técnicas y de analítica/AdSense para mejorar tu experiencia. <a href="cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
-<script src="assets/app.js?v=20261203v2"></script>
+<script src="assets/app.js?v=20261203v3"></script>
 </body></html>"""
     with open(os.path.join(OUT_DIR, "index.html"), "w", encoding="utf-8") as f:
         f.write(html_home)
