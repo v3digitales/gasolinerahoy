@@ -258,7 +258,377 @@ footer {
   padding: 24px 0 36px;
   color: var(--muted);
   font-size: 0.84rem;
+  text-align: center;
 }
+.gh-footer-links {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 10px;
+  font-size: 0.85rem;
+}
+.gh-cookie-banner {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: #0B1220;
+  border-top: 1px solid var(--border);
+  color: var(--ink);
+  padding: 14px 18px;
+  z-index: 9999;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 0.86rem;
+  box-shadow: 0 -6px 24px rgba(0, 0, 0, 0.45);
+}
+.gh-cookie-banner[hidden] { display: none !important; }
+@media (max-width: 768px) {
+  .gh-cookie-banner { flex-direction: column; align-items: stretch; }
+}
+
+/* === GoRide Hero, Floating Pill Navbar, Tilted SVG Map & iPhone Lens === */
+.gr-hero-wrap {
+  position: relative;
+  overflow: hidden;
+  min-height: 680px;
+  background: #F4F0E8;
+  color: #14161B;
+  padding: 24px 24px 56px;
+  border-bottom: 1px solid #E5DFD3;
+}
+.gr-map-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  overflow: hidden;
+  cursor: crosshair;
+}
+.gr-map-svg {
+  position: absolute;
+  inset: -16%;
+  width: 132%;
+  height: 132%;
+  transform: rotate(-12deg);
+  transform-origin: center;
+  display: block;
+}
+#grCarsLayer, #grRouteLine, #grFlagGroup { pointer-events: none; }
+.gr-map-tooltip {
+  position: fixed;
+  z-index: 60;
+  pointer-events: none;
+  background: #14161B;
+  color: #fff;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 999px;
+  box-shadow: 0 8px 20px rgba(20, 22, 27, 0.22);
+  transform: translate(12px, -32px);
+  white-space: nowrap;
+}
+.gr-map-tooltip[hidden] { display: none; }
+
+.gr-nav-shell {
+  position: relative;
+  z-index: 50;
+  max-width: 1200px;
+  margin: 0 auto 32px;
+}
+.gr-nav-pill {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  background: rgba(248, 245, 238, 0.88);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(20, 22, 27, 0.08);
+  border-radius: 16px;
+  padding: 12px 20px;
+  box-shadow: 0 10px 30px rgba(20, 22, 27, 0.06);
+}
+.gr-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-family: 'Inter Tight', 'Space Grotesk', sans-serif;
+  font-weight: 800;
+  font-size: 1.08rem;
+  color: #14161B;
+  text-decoration: none;
+}
+.gr-logo:hover { text-decoration: none; }
+.gr-logo-badge {
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  background: #F6B51E;
+  color: #14161B;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 900;
+  font-size: 0.98rem;
+}
+.gr-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+.gr-nav-links a {
+  color: #6B6F77;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.gr-nav-links a.active,
+.gr-nav-links a:hover { color: #14161B; text-decoration: none; }
+.gr-nav-dot { width: 6px; height: 6px; border-radius: 50%; background: #F6B51E; display: inline-block; }
+.gr-nav-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #14161B;
+  color: #fff;
+  padding: 10px 16px;
+  border-radius: 12px;
+  font-size: 0.86rem;
+  font-weight: 700;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+.gr-nav-btn .gr-arrow { color: #F6B51E; transition: color 0.2s ease, transform 0.2s ease; }
+.gr-nav-btn:hover { background: #F6B51E; color: #14161B; text-decoration: none; }
+.gr-nav-btn:hover .gr-arrow { color: #14161B; transform: translateX(2px); }
+@media (max-width: 768px) {
+  .gr-nav-links { display: none; }
+}
+
+.gr-grid {
+  position: relative;
+  z-index: 2;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 40px;
+  align-items: center;
+}
+@media (max-width: 900px) {
+  .gr-grid { grid-template-columns: 1fr; gap: 28px; }
+}
+.gr-live-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #FFFFFF;
+  border: 1px solid rgba(20, 22, 27, 0.08);
+  border-radius: 999px;
+  padding: 6px 14px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #14161B;
+  box-shadow: 0 4px 14px rgba(20, 22, 27, 0.05);
+  margin-bottom: 18px;
+}
+.gr-live-tag {
+  background: #FDEFC8;
+  color: #9A6700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+}
+.gr-pulse-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #F6B51E;
+  animation: grPulse 1.6s infinite;
+}
+@keyframes grPulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(246, 181, 30, 0.65); }
+  50% { box-shadow: 0 0 0 6px rgba(246, 181, 30, 0); }
+}
+.gr-h1 {
+  font-family: 'Inter Tight', 'Inter', sans-serif;
+  font-weight: 800;
+  font-size: clamp(2.4rem, 4.5vw, 4.2rem);
+  line-height: 1.04;
+  letter-spacing: -0.03em;
+  color: #14161B;
+  margin: 0 0 16px;
+}
+.gr-h1-accent {
+  display: block;
+  color: #F6B51E;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+.gr-h1-accent.is-fading { opacity: 0; transform: translateY(6px); }
+.gr-sub {
+  color: #6B6F77;
+  font-size: 1.05rem;
+  line-height: 1.55;
+  max-width: 52ch;
+  margin: 0 0 24px;
+}
+.gr-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.gr-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: #14161B;
+  color: #fff;
+  padding: 14px 22px;
+  border-radius: 14px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 10px 24px rgba(20, 22, 27, 0.16);
+  transition: transform 0.18s ease, background 0.2s ease, color 0.2s ease;
+}
+.gr-btn-primary span { color: #F6B51E; }
+.gr-btn-primary:hover { background: #F6B51E; color: #14161B; transform: translateY(-1px); text-decoration: none; }
+.gr-btn-primary:hover span { color: #14161B; }
+.gr-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #FFFFFF;
+  color: #14161B;
+  border: 1px solid rgba(20, 22, 27, 0.14);
+  padding: 14px 20px;
+  border-radius: 14px;
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+.gr-btn-secondary:hover { background: #F8F5EE; text-decoration: none; }
+
+.gr-phone {
+  width: 310px;
+  max-width: 100%;
+  margin: 0 auto;
+  background: #14161B;
+  border-radius: 42px;
+  padding: 10px;
+  box-shadow: 0 30px 60px rgba(20, 22, 27, 0.28), 0 0 0 1px rgba(255, 255, 255, 0.12) inset;
+}
+.gr-iphone-screen {
+  background: #ECE6DA;
+  border-radius: 34px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 540px;
+  position: relative;
+}
+.gr-status-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 18px 6px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: #14161B;
+  position: relative;
+  z-index: 4;
+}
+.gr-island { width: 82px; height: 22px; background: #14161B; border-radius: 999px; }
+.gr-lens-window { position: relative; flex: 1; min-height: 280px; overflow: hidden; background: #ECE6DA; }
+.gr-lens-svg { width: 145%; height: 145%; transform: translate(-12%, -12%) rotate(-8deg); display: block; }
+.gr-lens-pin {
+  position: absolute;
+  left: 50%;
+  top: 48%;
+  transform: translate(-50%, -50%);
+  background: #F6B51E;
+  color: #14161B;
+  font-weight: 800;
+  font-size: 0.75rem;
+  padding: 6px 11px;
+  border-radius: 999px;
+  box-shadow: 0 8px 18px rgba(20, 22, 27, 0.22);
+  border: 2px solid #fff;
+  white-space: nowrap;
+}
+.gr-lens-chip {
+  position: absolute;
+  background: #FFFFFF;
+  color: #14161B;
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 5px 9px;
+  border-radius: 999px;
+  box-shadow: 0 4px 12px rgba(20, 22, 27, 0.14);
+  border: 1px solid rgba(20, 22, 27, 0.08);
+  cursor: pointer;
+}
+.gr-lens-chip.active { background: #14161B; color: #F6B51E; }
+.gr-sheet {
+  background: #FFFFFF;
+  border-radius: 22px 22px 0 0;
+  padding: 16px;
+  position: relative;
+  z-index: 5;
+  box-shadow: 0 -8px 24px rgba(20, 22, 27, 0.08);
+}
+.gr-fuel-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.gr-fuel-card {
+  background: #F8F5EE;
+  border: 1.5px solid #E6E0D4;
+  border-radius: 12px;
+  padding: 8px 4px;
+  text-align: center;
+  cursor: pointer;
+  color: #14161B;
+  transition: border-color 0.18s ease, background 0.18s ease;
+}
+.gr-fuel-card.active { background: #FDEFC8; border-color: #F6B51E; }
+.gr-fuel-card .fn { font-size: 0.7rem; font-weight: 700; color: #6B6F77; }
+.gr-fuel-card .fp { font-size: 0.84rem; font-weight: 800; margin-top: 2px; }
+.gr-hold-btn {
+  position: relative;
+  width: 100%;
+  height: 46px;
+  border-radius: 12px;
+  border: none;
+  background: #14161B;
+  color: #FFFFFF;
+  font-weight: 600;
+  font-size: 0.88rem;
+  overflow: hidden;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.gr-hold-fill {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 0%;
+  background: #F6B51E;
+  transition: width 0.08s linear;
+}
+.gr-hold-label { position: relative; z-index: 2; display: inline-flex; align-items: center; gap: 8px; }
+.gr-hold-btn.filled .gr-hold-label { color: #14161B; }
 """
 
 JS_GASOLINA = """(function () {
@@ -376,6 +746,166 @@ JS_GASOLINA = """(function () {
 
   actualizarTarjetas();
 })();
+
+(function () {
+  var phrases = ['en tu ruta.', 'hoy mismo.', 'sin dar rodeos.', 'al mejor precio.'];
+  var rotEl = document.getElementById('grRotate');
+  if (rotEl) {
+    var pIdx = 0;
+    setInterval(function () {
+      rotEl.classList.add('is-fading');
+      setTimeout(function () {
+        pIdx = (pIdx + 1) % phrases.length;
+        rotEl.textContent = phrases[pIdx];
+        rotEl.classList.remove('is-fading');
+      }, 250);
+    }, 2600);
+  }
+
+  var cntEl = document.getElementById('grStationCount');
+  if (cntEl && cntEl.dataset.target) {
+    var target = parseInt(cntEl.dataset.target, 10) || 11376;
+    var cur = Math.max(0, target - 420);
+    var step = Math.ceil((target - cur) / 22);
+    var tmr = setInterval(function () {
+      cur = Math.min(target, cur + step);
+      cntEl.textContent = cur.toLocaleString('es-ES');
+      if (cur >= target) clearInterval(tmr);
+    }, 28);
+  }
+
+  var carsLayer = document.getElementById('grCarsLayer');
+  if (carsLayer) {
+    var paths = [
+      [{ x: 80, y: 160 }, { x: 420, y: 160 }, { x: 420, y: 420 }, { x: 80, y: 420 }],
+      [{ x: 240, y: 80 }, { x: 760, y: 80 }, { x: 760, y: 310 }, { x: 240, y: 310 }],
+      [{ x: 580, y: 120 }, { x: 1080, y: 120 }, { x: 1080, y: 520 }, { x: 580, y: 520 }],
+      [{ x: 140, y: 280 }, { x: 920, y: 280 }, { x: 920, y: 560 }, { x: 140, y: 560 }]
+    ];
+    var colors = ['#14161B', '#F6B51E', '#334155', '#FFFFFF', '#0F766E', '#14161B'];
+    var cars = [];
+    for (var i = 0; i < 12; i++) {
+      var rect = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
+      rect.setAttribute('width', '14');
+      rect.setAttribute('height', '8');
+      rect.setAttribute('rx', '3');
+      rect.setAttribute('fill', colors[i % colors.length]);
+      rect.setAttribute('stroke', '#14161B');
+      rect.setAttribute('stroke-width', '0.8');
+      carsLayer.appendChild(rect);
+      cars.push({ el: rect, path: paths[i % paths.length], seg: i % 4, t: (i * 0.23) % 1, speed: 0.0022 + (i % 3) * 0.0008 });
+    }
+    function tickCars() {
+      for (var j = 0; j < cars.length; j++) {
+        var c = cars[j];
+        c.t += c.speed;
+        if (c.t >= 1) { c.t -= 1; c.seg = (c.seg + 1) % c.path.length; }
+        var a = c.path[c.seg];
+        var b = c.path[(c.seg + 1) % c.path.length];
+        var x = a.x + (b.x - a.x) * c.t;
+        var y = a.y + (b.y - a.y) * c.t;
+        var ang = Math.atan2(b.y - a.y, b.x - a.x) * (180 / Math.PI);
+        c.el.setAttribute('transform', 'translate(' + x.toFixed(1) + ',' + y.toFixed(1) + ') rotate(' + ang.toFixed(0) + ')');
+      }
+      requestAnimationFrame(tickCars);
+    }
+    requestAnimationFrame(tickCars);
+  }
+
+  var mapBg = document.getElementById('grMapBg');
+  var tooltip = document.getElementById('grMapTooltip');
+  var routeLine = document.getElementById('grRouteLine');
+  var flagGroup = document.getElementById('grFlagGroup');
+  var flagText = document.getElementById('grFlagText');
+  var streets = ['Gran Vía', 'Paseo de la Castellana', 'Av. Diagonal', 'M-30 Sur', 'Av. Constitución'];
+  if (mapBg && tooltip) {
+    mapBg.addEventListener('mousemove', function (e) {
+      tooltip.hidden = false;
+      tooltip.style.left = e.clientX + 'px';
+      tooltip.style.top = e.clientY + 'px';
+      tooltip.textContent = 'Ir a gasolinera en ' + streets[Math.floor((e.clientX + e.clientY) / 170) % streets.length];
+    });
+    mapBg.addEventListener('mouseleave', function () { tooltip.hidden = true; });
+    mapBg.addEventListener('click', function (e) {
+      if (!routeLine || !flagGroup || !flagText) return;
+      var svg = mapBg.querySelector('svg');
+      if (!svg) return;
+      var rect = svg.getBoundingClientRect();
+      var x = ((e.clientX - rect.left) / rect.width) * 1200;
+      var y = ((e.clientY - rect.top) / rect.height) * 700;
+      routeLine.setAttribute('x1', '600'); routeLine.setAttribute('y1', '350');
+      routeLine.setAttribute('x2', x.toFixed(0)); routeLine.setAttribute('y2', y.toFixed(0));
+      routeLine.setAttribute('opacity', '1');
+      flagGroup.setAttribute('transform', 'translate(' + x.toFixed(0) + ',' + y.toFixed(0) + ')');
+      flagGroup.setAttribute('opacity', '1');
+      var activeFuel = document.querySelector('.gr-fuel-card.active');
+      var priceStr = activeFuel ? activeFuel.querySelector('.fp').textContent : '1,336 €/L';
+      var mins = 2 + (Math.round(Math.abs(x - 600) + Math.abs(y - 350)) % 5);
+      flagText.textContent = priceStr + ' · ' + mins + ' min';
+    });
+  }
+
+  var fuelCards = document.querySelectorAll('.gr-fuel-card');
+  var lensPin = document.getElementById('grLensPin');
+  var lensChips = document.querySelectorAll('.gr-lens-chip');
+  fuelCards.forEach(function (card) {
+    card.addEventListener('click', function () {
+      fuelCards.forEach(function (c) { c.classList.remove('active'); });
+      card.classList.add('active');
+      var targetBtn = document.querySelector('.fuel-tabs .fuel-btn[data-fuel="' + card.dataset.fuel + '"]');
+      if (targetBtn) targetBtn.click();
+      if (lensPin) lensPin.textContent = 'Mejor ' + card.querySelector('.fn').textContent + ' · ' + card.querySelector('.fp').textContent;
+    });
+  });
+  lensChips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      lensChips.forEach(function (c) { c.classList.remove('active'); });
+      chip.classList.add('active');
+      if (lensPin) lensPin.textContent = chip.dataset.brand + ' · ' + chip.dataset.price + ' €/L';
+    });
+  });
+
+  var holdBtn = document.getElementById('grHoldBtn');
+  var holdFill = document.getElementById('grHoldFill');
+  if (holdBtn && holdFill) {
+    var holdTimer = null;
+    var pct = 0;
+    function completeSearch() {
+      clearInterval(holdTimer);
+      holdFill.style.width = '100%';
+      holdBtn.classList.add('filled');
+      var input = document.getElementById('search-muni');
+      if (input) {
+        input.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        setTimeout(function () { input.focus(); pct = 0; holdFill.style.width = '0%'; holdBtn.classList.remove('filled'); }, 650);
+      }
+    }
+    function startHold() {
+      clearInterval(holdTimer);
+      holdTimer = setInterval(function () {
+        pct += 14;
+        holdFill.style.width = Math.min(100, pct) + '%';
+        if (pct >= 100) completeSearch();
+      }, 45);
+    }
+    holdBtn.addEventListener('mousedown', startHold);
+    holdBtn.addEventListener('touchstart', startHold, { passive: true });
+    holdBtn.addEventListener('click', function () { if (pct < 100) completeSearch(); });
+    window.addEventListener('mouseup', function () {
+      if (pct > 0 && pct < 100) { clearInterval(holdTimer); pct = 0; holdFill.style.width = '0%'; }
+    });
+  }
+
+  if (!localStorage.getItem('gh_cookie_consent')) {
+    var cb = document.getElementById('ghCookieBanner');
+    if (cb) cb.hidden = false;
+  }
+  window.setGhCookie = function (val) {
+    localStorage.setItem('gh_cookie_consent', val);
+    var cb = document.getElementById('ghCookieBanner');
+    if (cb) cb.hidden = true;
+  };
+})();
 """
 
 
@@ -421,7 +951,7 @@ def head_html(title: str, desc: str, canonical: str, prefix: str = "", json_ld_l
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="{prefix}assets/style.css">
+  <link rel="stylesheet" href="{prefix}assets/style.css?v=20261203v2">
   {ld_scripts}
 </head>"""
 
@@ -651,9 +1181,9 @@ def generar_sitio(datos: dict):
   </section>
   {f'<section style="margin-top:32px;"><h2>Municipios en {html.escape(p_info["nombre"])}</h2><div class="search-results">{links_munis}</div></section>' if links_munis else ''}
 </main>
-<footer><div class="wrap">GasolineraHoy · Datos oficiales MITECO ({html.escape(fecha_api)}). <a href="../index.html">Volver al mapa nacional</a><div class="gh-footer-links"><a href="../aviso-legal.html">Aviso Legal</a><a href="../privacidad.html">Privacidad</a><a href="../cookies.html">Cookies</a><a href="../contacto.html">Contacto</a></div></div></footer>
+<footer><div class="wrap">GasolineraHoy · Datos oficiales MITECO ({html.escape(fecha_api)}). <a href="../index.html">Volver al mapa nacional</a><div class="gh-footer-links" style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:10px;"><a href="../aviso-legal.html">Aviso Legal</a><a href="../privacidad.html">Privacidad</a><a href="../cookies.html">Cookies</a><a href="../contacto.html">Contacto</a></div></div></footer>
 <div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos cookies técnicas y de analítica/AdSense para mejorar tu experiencia. <a href="../cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
-<script src="../assets/app.js"></script>
+<script src="../assets/app.js?v=20261203v2"></script>
 </body></html>"""
         with open(os.path.join(OUT_DIR, "provincia", f"{slug_p}.html"), "w", encoding="utf-8") as f:
             f.write(html_p)
@@ -726,9 +1256,9 @@ def generar_sitio(datos: dict):
   </section>
   {f'<section style="margin-top:32px;"><h2>Municipios cercanos en {html.escape(m_info["provincia"])}</h2><div class="search-results">{links_cercanos}</div></section>' if links_cercanos else ''}
 </main>
-<footer><div class="wrap">GasolineraHoy · Datos oficiales MITECO ({html.escape(fecha_api)}). <a href="../index.html">Buscador nacional</a><div class="gh-footer-links"><a href="../aviso-legal.html">Aviso Legal</a><a href="../privacidad.html">Privacidad</a><a href="../cookies.html">Cookies</a><a href="../contacto.html">Contacto</a></div></div></footer>
+<footer><div class="wrap">GasolineraHoy · Datos oficiales MITECO ({html.escape(fecha_api)}). <a href="../index.html">Buscador nacional</a><div class="gh-footer-links" style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:10px;"><a href="../aviso-legal.html">Aviso Legal</a><a href="../privacidad.html">Privacidad</a><a href="../cookies.html">Cookies</a><a href="../contacto.html">Contacto</a></div></div></footer>
 <div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos cookies técnicas y de analítica/AdSense para mejorar tu experiencia. <a href="../cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
-<script src="../assets/app.js"></script>
+<script src="../assets/app.js?v=20261203v2"></script>
 </body></html>"""
         with open(os.path.join(OUT_DIR, "municipio", f"{slug_m}.html"), "w", encoding="utf-8") as f:
             f.write(html_m)
@@ -946,9 +1476,9 @@ def generar_sitio(datos: dict):
     <div class="search-results">{links_prov_html}</div>
   </section>
 </main>
-<footer><div class="wrap">GasolineraHoy España · Fuente oficial: Ministerio para la Transición Ecológica ({html.escape(fecha_api)}).<div class="gh-footer-links"><a href="aviso-legal.html">Aviso Legal</a><a href="privacidad.html">Privacidad</a><a href="cookies.html">Cookies</a><a href="contacto.html">Contacto</a></div></div></footer>
+<footer><div class="wrap">GasolineraHoy España · Fuente oficial: Ministerio para la Transición Ecológica ({html.escape(fecha_api)}).<div class="gh-footer-links" style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:10px;"><a href="aviso-legal.html">Aviso Legal</a><a href="privacidad.html">Privacidad</a><a href="cookies.html">Cookies</a><a href="contacto.html">Contacto</a></div></div></footer>
 <div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos cookies técnicas y de analítica/AdSense para mejorar tu experiencia. <a href="cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
-<script src="assets/app.js"></script>
+<script src="assets/app.js?v=20261203v2"></script>
 </body></html>"""
     with open(os.path.join(OUT_DIR, "index.html"), "w", encoding="utf-8") as f:
         f.write(html_home)
