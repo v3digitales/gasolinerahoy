@@ -7,7 +7,7 @@ import re
 import unicodedata
 from datetime import datetime
 
-BASE_URL = "https://v3digitales.github.io/gasolinerahoy"
+BASE_URL = "https://gasolinashoy.com"
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 OUT_DIR = os.environ.get("GASOLINERAHOY_OUT") or os.path.join(BASE_DIR, "dist")
 
