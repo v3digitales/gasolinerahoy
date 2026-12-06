@@ -1,3 +1,1 @@
-# GasolineraHoy (gasolinashoy.com) - Google AdSense ads.txt
-# Sustituye pub-0000000000000000 por tu ID de editor real de Google AdSense (ca-pub-XXXXXXXXXXXXXXXX)
-google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+google.com, pub-5933333162299846, DIRECT, f08c47fec0942fa0

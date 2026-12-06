@@ -1360,6 +1360,7 @@ def head_html(title: str, desc: str, canonical: str, prefix: str = "", json_ld_l
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{prefix}assets/style.css?v={ASSET_VER}">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5933333162299846" crossorigin="anonymous"></script>
   {ld_scripts}
 </head>"""
 
@@ -2257,18 +2258,8 @@ def generar_sitio(datos: dict):
         urls.append(lcanon)
 
     ads_txt_path = os.path.join(OUT_DIR, "ads.txt")
-    should_write_ads = not os.path.exists(ads_txt_path)
-    if not should_write_ads:
-        with open(ads_txt_path, "r", encoding="utf-8") as f:
-            if "pub-0000000000000000" in f.read():
-                should_write_ads = True
-    if should_write_ads:
-        with open(ads_txt_path, "w", encoding="utf-8") as f:
-            f.write(
-                "# GasolineraHoy (gasolinashoy.com) - Google AdSense ads.txt\n"
-                "# Sustituye pub-0000000000000000 por tu ID de editor real de Google AdSense (ca-pub-XXXXXXXXXXXXXXXX)\n"
-                "google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0\n"
-            )
+    with open(ads_txt_path, "w", encoding="utf-8") as f:
+        f.write("google.com, pub-5933333162299846, DIRECT, f08c47fec0942fa0\n")
 
     with open(os.path.join(OUT_DIR, "robots.txt"), "w", encoding="utf-8") as f:
         f.write(f"User-agent: *\nAllow: /\nSitemap: {BASE_URL}/sitemap.xml\n")
