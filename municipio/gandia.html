@@ -4,20 +4,20 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Gasolineras baratas en Gandia (Valencia / València) hoy</title>
-  <meta name="description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Gandia. Direcciones, horarios, comparativa provincial y ruta en Google Maps.">
+  <meta name="description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Gandia. Direcciones, horarios, comparativa provincial y ruta directa GPS.">
   <link rel="canonical" href="https://gasolinashoy.com/municipio/gandia.html">
   <meta property="og:locale" content="es_ES">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Gasolineras baratas en Gandia (Valencia / València) hoy">
-  <meta property="og:description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Gandia. Direcciones, horarios, comparativa provincial y ruta en Google Maps.">
+  <meta property="og:description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Gandia. Direcciones, horarios, comparativa provincial y ruta directa GPS.">
   <meta property="og:url" content="https://gasolinashoy.com/municipio/gandia.html">
   <meta property="og:site_name" content="GasolineraHoy España">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/style.css?v=20261203v3">
+  <link rel="stylesheet" href="../assets/style.css?v=20261206v1">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://gasolinashoy.com/"}, {"@type": "ListItem", "position": 2, "name": "Valencia / València", "item": "https://gasolinashoy.com/provincia/valencia-valencia.html"}, {"@type": "ListItem", "position": 3, "name": "Gandia", "item": "https://gasolinashoy.com/municipio/gandia.html"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuál es la gasolinera más barata en Gandia hoy?", "acceptedAnswer": {"@type": "Answer", "text": "Según el último boletín oficial (02/12/2026 9:03:08), la estación más económica de Gandia es SAFOROIL en Avenida Benieto De, 3."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuál es la gasolinera más barata en Gandia hoy?", "acceptedAnswer": {"@type": "Answer", "text": "Según el boletín oficial del MITERD (06/12/2026 7:37:29), la estación más barata de Gandia es BALLENOIL, ubicada en Avenida Alacant, 111 (Gandia), con Gasolina 95 E5 a 1,309 €/L y horario L-D: 24H."}}, {"@type": "Question", "name": "¿Cuánto se ahorra al llenar un depósito de 50 litros en Gandia frente a la media nacional?", "acceptedAnswer": {"@type": "Answer", "text": "Repostando Gasolina 95 E5 en la estación más económica de Gandia (1,309 €/L frente a la media nacional de 1,464 €/L), ahorras 7,75 € en un depósito de 50 litros. Entre la estación más barata y la más cara de la zona (1,549 €/L) la diferencia alcanza 12,00 €."}}, {"@type": "Question", "name": "¿Cuántas gasolineras 24 horas hay en Gandia?", "acceptedAnswer": {"@type": "Answer", "text": "En Gandia hay 10 estaciones de servicio abiertas 24 horas de un total de 17 gasolineras activas. La opción 24h más económica es BALLENOIL (Avenida Alacant, 111) a 1,309 €/L en Gasolina 95 E5."}}]}</script>
 
 </head>
 <body>
@@ -39,13 +39,14 @@
   <nav class="breadcrumbs"><a href="../index.html">España</a> / <a href="../provincia/valencia-valencia.html">Valencia / València</a> / <span>Gandia</span></nav>
   <section class="hero" style="padding-top:12px;">
     <h1>Gasolineras más baratas en Gandia</h1>
-    <p class="lead">Comparativa en tiempo real frente a la media de Valencia / València (02/12/2026 9:03:08).</p>
-    <div id="media-ref" data-g95="1.458" data-gasoleo="1.670" data-g98="1.702" data-glp="1.088"></div>
+    <p class="lead">Comparativa en tiempo real frente a la media de Valencia / València (06/12/2026 7:37:29).</p>
+    <div id="media-ref" data-g95="1.446" data-gasoleo="1.653" data-g98="1.694" data-glp="1.086"></div>
   <div class="fuel-tabs" role="tablist" aria-label="Seleccionar carburante">
     <button type="button" class="fuel-btn active" data-fuel="g95">Gasolina 95 E5</button>
     <button type="button" class="fuel-btn" data-fuel="gasoleo">Gasóleo A</button>
     <button type="button" class="fuel-btn" data-fuel="g98">Gasolina 98 E5</button>
     <button type="button" class="fuel-btn" data-fuel="glp">GLP (Autogás)</button>
+    <button type="button" id="filter-24h" class="filter-24h-btn" aria-pressed="false">🕒 Solo 24h</button>
   </div>
   <div class="controls-panel" style="grid-template-columns: 1fr; max-width:340px;">
     
@@ -55,291 +56,318 @@
     </div>
   </div>
     <div class="kpi-strip">
-      <div class="kpi"><div class="lbl">Media Valencia / València</div><div class="val mono" id="kpi-media-val">1,458 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media Valencia / València</div><div class="val mono" id="kpi-media-val">1,446 €/L</div></div>
       <div class="kpi"><div class="lbl">Estaciones en Gandia</div><div class="val mono">17</div></div>
-      <div class="kpi"><div class="lbl">Media nacional 95</div><div class="val mono">1,475 €/L</div></div>
-      <div class="kpi"><div class="lbl">Media nacional Diésel</div><div class="val mono">1,707 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media nacional 95</div><div class="val mono">1,464 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media nacional Diésel</div><div class="val mono">1,693 €/L</div></div>
     </div>
   </section>
   <section style="margin-top:20px;">
     <h2>Estaciones ordenadas por precio</h2>
-    <div class="stations-list"><article class="station-card" data-g95="1.329" data-gasoleo="1.569" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">SAFOROIL</div>
-    <div class="station-addr">Avenida Benieto De, 3 · 46700 Gandia (Valencia / València)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,329</strong></span>
-      <span>Diésel: <strong class="mono">1,569</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,329 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,129 €/L · Ahorras 6,45 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.959028,-0.174056" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.329" data-gasoleo="1.569" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">PLENERGY</div>
-    <div class="station-addr">Calle Tetuan, S/N · 46700 Gandia (Valencia / València)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,329</strong></span>
-      <span>Diésel: <strong class="mono">1,569</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,329 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,129 €/L · Ahorras 6,45 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.960667,-0.177556" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.329" data-gasoleo="1.569" data-g98="0.000" data-glp="0.000">
+    <div class="stations-list"><article class="station-card" data-ideess="15884" data-24h="1" data-g95="1.309" data-gasoleo="1.559" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">BALLENOIL</div>
     <div class="station-addr">Avenida Alacant, 111 · 46700 Gandia (Valencia / València)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,329</strong></span>
-      <span>Diésel: <strong class="mono">1,569</strong></span>
+      <span>95: <strong class="mono">1,309</strong></span>
+      <span>Diésel: <strong class="mono">1,559</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,329 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,129 €/L · Ahorras 6,45 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.963056,-0.172528" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,309 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,137 €/L · Ahorras 6,85 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.963056,-0.172528" data-apple-href="https://maps.apple.com/?daddr=38.963056,-0.172528&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.329" data-gasoleo="1.569" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">PLENERGY</div>
-    <div class="station-addr">Camino Vell De Daimus, 12 · 46700 Gandia (Valencia / València)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,329</strong></span>
-      <span>Diésel: <strong class="mono">1,569</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,329 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,129 €/L · Ahorras 6,45 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.969750,-0.169333" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.329" data-gasoleo="1.569" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">BALLENOIL</div>
-    <div class="station-addr">Camino Vell De Daimus, 1 · 46730 Gandia (Valencia / València)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,329</strong></span>
-      <span>Diésel: <strong class="mono">1,569</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,329 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,129 €/L · Ahorras 6,45 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.965778,-0.174278" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.339" data-gasoleo="1.589" data-g98="0.000" data-glp="1.089">
+</article><article class="station-card" data-ideess="13078" data-24h="1" data-g95="1.309" data-gasoleo="1.559" data-g98="0.000" data-glp="1.089">
   <div>
     <div class="station-brand">GASOLWIN</div>
     <div class="station-addr">Avenida Alacant, 126 · 46700 Gandia (Valencia / València)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,339</strong></span>
-      <span>Diésel: <strong class="mono">1,589</strong></span>
+      <span>95: <strong class="mono">1,309</strong></span>
+      <span>Diésel: <strong class="mono">1,559</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,339 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,119 €/L · Ahorras 5,95 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.962278,-0.173056" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,309 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,137 €/L · Ahorras 6,85 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.962278,-0.173056" data-apple-href="https://maps.apple.com/?daddr=38.962278,-0.173056&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.384" data-gasoleo="1.633" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="4119" data-24h="1" data-g95="1.309" data-gasoleo="1.559" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">PLENERGY</div>
+    <div class="station-addr">Calle Tetuan, S/N · 46700 Gandia (Valencia / València)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,309</strong></span>
+      <span>Diésel: <strong class="mono">1,559</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,309 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,137 €/L · Ahorras 6,85 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.960667,-0.177556" data-apple-href="https://maps.apple.com/?daddr=38.960667,-0.177556&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="14234" data-24h="1" data-g95="1.309" data-gasoleo="1.559" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">SAFOROIL</div>
+    <div class="station-addr">Avenida Benieto De, 3 · 46700 Gandia (Valencia / València)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,309</strong></span>
+      <span>Diésel: <strong class="mono">1,559</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,309 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,137 €/L · Ahorras 6,85 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.959028,-0.174056" data-apple-href="https://maps.apple.com/?daddr=38.959028,-0.174056&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="12798" data-24h="1" data-g95="1.309" data-gasoleo="1.559" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">PLENERGY</div>
+    <div class="station-addr">Camino Vell De Daimus, 12 · 46700 Gandia (Valencia / València)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,309</strong></span>
+      <span>Diésel: <strong class="mono">1,559</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,309 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,137 €/L · Ahorras 6,85 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.969750,-0.169333" data-apple-href="https://maps.apple.com/?daddr=38.969750,-0.169333&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="12738" data-24h="1" data-g95="1.309" data-gasoleo="1.559" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">BALLENOIL</div>
+    <div class="station-addr">Camino Vell De Daimus, 1 · 46730 Gandia (Valencia / València)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,309</strong></span>
+      <span>Diésel: <strong class="mono">1,559</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,309 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,137 €/L · Ahorras 6,85 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.965778,-0.174278" data-apple-href="https://maps.apple.com/?daddr=38.965778,-0.174278&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="14121" data-24h="1" data-g95="1.333" data-gasoleo="1.588" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">VCC GANDIA</div>
     <div class="station-addr">Avenida De Les Platjetes, 1 · 46700 Gandia (Valencia / València)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,384</strong></span>
-      <span>Diésel: <strong class="mono">1,633</strong></span>
+      <span>95: <strong class="mono">1,333</strong></span>
+      <span>Diésel: <strong class="mono">1,588</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,384 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,074 €/L · Ahorras 3,70 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.984000,-0.164278" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,333 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,113 €/L · Ahorras 5,65 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.984000,-0.164278" data-apple-href="https://maps.apple.com/?daddr=38.984000,-0.164278&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.459" data-gasoleo="1.729" data-g98="1.689" data-glp="0.000">
-  <div>
-    <div class="station-brand">CARREFOUR</div>
-    <div class="station-addr">Carretera De Daimuz S/N Km. · 46700 Gandia (Valencia / València)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,459</strong></span>
-      <span>Diésel: <strong class="mono">1,729</strong></span>
-      <span>98: <strong class="mono">1,689</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,459 €/L</div>
-    <div><span class="badge badge-mid diff-badge">+0,001 €/L vs media</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.970611,-0.169250" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.494" data-gasoleo="1.720" data-g98="1.629" data-glp="0.000">
+</article><article class="station-card" data-ideess="3911" data-24h="0" data-g95="1.489" data-gasoleo="1.714" data-g98="1.624" data-glp="0.000">
   <div>
     <div class="station-brand">CEPSA</div>
     <div class="station-addr">Ctra. De Alicante, 109 (N-332 Km 221,6) · 46700 Gandia (Valencia / València)</div>
     <div class="station-meta">
       <span>Horario: L-D: 06:00-22:00</span>
-      <span>95: <strong class="mono">1,494</strong></span>
-      <span>Diésel: <strong class="mono">1,720</strong></span>
-      <span>98: <strong class="mono">1,629</strong></span>
+      <span>95: <strong class="mono">1,489</strong></span>
+      <span>Diésel: <strong class="mono">1,714</strong></span>
+      <span>98: <strong class="mono">1,624</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,494 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,036 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.964167,-0.173972" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,489 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,043 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.964167,-0.173972" data-apple-href="https://maps.apple.com/?daddr=38.964167,-0.173972&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.534" data-gasoleo="1.754" data-g98="1.669" data-glp="0.000">
+</article><article class="station-card" data-ideess="3773" data-24h="1" data-g95="1.499" data-gasoleo="1.729" data-g98="1.689" data-glp="0.000">
   <div>
-    <div class="station-brand">CEPSA</div>
-    <div class="station-addr">Avenida Alcodar, Sn · 46700 Gandia (Valencia / València)</div>
+    <div class="station-brand">CARREFOUR</div>
+    <div class="station-addr">Carretera De Daimuz S/N Km. · 46700 Gandia (Valencia / València)</div>
     <div class="station-meta">
-      <span>Horario: L-D: 06:00-22:00</span>
-      <span>95: <strong class="mono">1,534</strong></span>
-      <span>Diésel: <strong class="mono">1,754</strong></span>
-      <span>98: <strong class="mono">1,669</strong></span>
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,499</strong></span>
+      <span>Diésel: <strong class="mono">1,729</strong></span>
+      <span>98: <strong class="mono">1,689</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,534 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,076 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.983611,-0.185583" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,499 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,053 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.970611,-0.169250" data-apple-href="https://maps.apple.com/?daddr=38.970611,-0.169250&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.549" data-gasoleo="1.735" data-g98="1.709" data-glp="0.000">
+</article><article class="station-card" data-ideess="4046" data-24h="0" data-g95="1.525" data-gasoleo="1.715" data-g98="1.685" data-glp="0.000">
   <div>
     <div class="station-brand">REPSOL</div>
     <div class="station-addr">Avenida Valencia, 23 · 46700 Gandia (Valencia / València)</div>
     <div class="station-meta">
       <span>Horario: L-S: 07:00-21:00; D: 07:00-14:00</span>
-      <span>95: <strong class="mono">1,549</strong></span>
-      <span>Diésel: <strong class="mono">1,735</strong></span>
-      <span>98: <strong class="mono">1,709</strong></span>
+      <span>95: <strong class="mono">1,525</strong></span>
+      <span>Diésel: <strong class="mono">1,715</strong></span>
+      <span>98: <strong class="mono">1,685</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,549 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,091 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.971667,-0.181667" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,525 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,079 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.971667,-0.181667" data-apple-href="https://maps.apple.com/?daddr=38.971667,-0.181667&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.549" data-gasoleo="1.735" data-g98="1.689" data-glp="0.000">
-  <div>
-    <div class="station-brand">BP GRAO GANDÍA</div>
-    <div class="station-addr">Avenida Del Grau S/N, S/N · 46700 Gandia (Valencia / València)</div>
-    <div class="station-meta">
-      <span>Horario: L: 24H</span>
-      <span>95: <strong class="mono">1,549</strong></span>
-      <span>Diésel: <strong class="mono">1,735</strong></span>
-      <span>98: <strong class="mono">1,689</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,549 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,091 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.984139,-0.164194" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.555" data-gasoleo="1.745" data-g98="1.675" data-glp="0.000">
-  <div>
-    <div class="station-brand">REPSOL</div>
-    <div class="station-addr">Cr Vp-1056, 7 · 46730 Gandia (Valencia / València)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 06:00-22:00</span>
-      <span>95: <strong class="mono">1,555</strong></span>
-      <span>Diésel: <strong class="mono">1,745</strong></span>
-      <span>98: <strong class="mono">1,675</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,555 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,097 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.995833,-0.166778" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.559" data-gasoleo="1.745" data-g98="1.679" data-glp="0.000">
+</article><article class="station-card" data-ideess="4085" data-24h="0" data-g95="1.529" data-gasoleo="1.725" data-g98="1.649" data-glp="0.000">
   <div>
     <div class="station-brand">REPSOL VARIANTE GANDIA</div>
     <div class="station-addr">Carretera N-332 Km. 224 · 46700 Gandia (Valencia / València)</div>
     <div class="station-meta">
       <span>Horario: L-D: 06:00-22:00</span>
-      <span>95: <strong class="mono">1,559</strong></span>
-      <span>Diésel: <strong class="mono">1,745</strong></span>
-      <span>98: <strong class="mono">1,679</strong></span>
+      <span>95: <strong class="mono">1,529</strong></span>
+      <span>Diésel: <strong class="mono">1,725</strong></span>
+      <span>98: <strong class="mono">1,649</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,559 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,101 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.968389,-0.202861" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,529 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,083 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.968389,-0.202861" data-apple-href="https://maps.apple.com/?daddr=38.968389,-0.202861&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.559" data-gasoleo="1.745" data-g98="1.679" data-glp="1.169">
+</article><article class="station-card" data-ideess="3872" data-24h="1" data-g95="1.529" data-gasoleo="1.725" data-g98="1.649" data-glp="1.169">
   <div>
     <div class="station-brand">REPSOL</div>
     <div class="station-addr">Avinguda La Vall D&#x27;Albaida, 55 · 46700 Gandia (Valencia / València)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,559</strong></span>
-      <span>Diésel: <strong class="mono">1,745</strong></span>
+      <span>95: <strong class="mono">1,529</strong></span>
+      <span>Diésel: <strong class="mono">1,725</strong></span>
+      <span>98: <strong class="mono">1,649</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,529 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,083 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.957556,-0.189333" data-apple-href="https://maps.apple.com/?daddr=38.957556,-0.189333&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="3927" data-24h="0" data-g95="1.529" data-gasoleo="1.744" data-g98="1.664" data-glp="0.000">
+  <div>
+    <div class="station-brand">CEPSA</div>
+    <div class="station-addr">Avenida Alcodar, Sn · 46700 Gandia (Valencia / València)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 06:00-22:00</span>
+      <span>95: <strong class="mono">1,529</strong></span>
+      <span>Diésel: <strong class="mono">1,744</strong></span>
+      <span>98: <strong class="mono">1,664</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,529 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,083 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.983611,-0.185583" data-apple-href="https://maps.apple.com/?daddr=38.983611,-0.185583&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="3806" data-24h="0" data-g95="1.529" data-gasoleo="1.715" data-g98="1.649" data-glp="0.000">
+  <div>
+    <div class="station-brand">REPSOL</div>
+    <div class="station-addr">Cr Vp-1056, 7 · 46730 Gandia (Valencia / València)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 06:00-22:00</span>
+      <span>95: <strong class="mono">1,529</strong></span>
+      <span>Diésel: <strong class="mono">1,715</strong></span>
+      <span>98: <strong class="mono">1,649</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,529 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,083 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.995833,-0.166778" data-apple-href="https://maps.apple.com/?daddr=38.995833,-0.166778&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="13299" data-24h="0" data-g95="1.539" data-gasoleo="1.709" data-g98="1.679" data-glp="0.000">
+  <div>
+    <div class="station-brand">BP GRAO GANDÍA</div>
+    <div class="station-addr">Avenida Del Grau S/N, S/N · 46700 Gandia (Valencia / València)</div>
+    <div class="station-meta">
+      <span>Horario: L: 24H</span>
+      <span>95: <strong class="mono">1,539</strong></span>
+      <span>Diésel: <strong class="mono">1,709</strong></span>
       <span>98: <strong class="mono">1,679</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,559 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,101 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.957556,-0.189333" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,539 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,093 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.984139,-0.164194" data-apple-href="https://maps.apple.com/?daddr=38.984139,-0.164194&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.569" data-gasoleo="1.749" data-g98="1.699" data-glp="0.000">
+</article><article class="station-card" data-ideess="8365" data-24h="0" data-g95="1.549" data-gasoleo="1.739" data-g98="1.679" data-glp="0.000">
   <div>
     <div class="station-brand">MOSCARDÓ</div>
     <div class="station-addr">Avenida Del Grao, 164, · 46730 Gandia (Valencia / València)</div>
     <div class="station-meta">
       <span>Horario: L-D: 06:00-22:00</span>
-      <span>95: <strong class="mono">1,569</strong></span>
-      <span>Diésel: <strong class="mono">1,749</strong></span>
-      <span>98: <strong class="mono">1,699</strong></span>
+      <span>95: <strong class="mono">1,549</strong></span>
+      <span>Diésel: <strong class="mono">1,739</strong></span>
+      <span>98: <strong class="mono">1,679</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,569 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,111 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.989389,-0.161917" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,549 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,103 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.989389,-0.161917" data-apple-href="https://maps.apple.com/?daddr=38.989389,-0.161917&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="0.000" data-gasoleo="1.679" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="15270" data-24h="1" data-g95="0.000" data-gasoleo="1.659" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">UNIGESCO</div>
     <div class="station-addr">Poligono 2 Cm Dels Pares S/N, 0 · 46700 Gandia (Valencia / València)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
       <span>95: <strong class="mono">—</strong></span>
-      <span>Diésel: <strong class="mono">1,679</strong></span>
+      <span>Diésel: <strong class="mono">1,659</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,679 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,221 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.965417,-0.167306" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,659 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,213 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.965417,-0.167306" data-apple-href="https://maps.apple.com/?daddr=38.965417,-0.167306&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
 </article></div>
+    <div id="no-24h-msg" class="empty-filter-msg" hidden>No hay estaciones abiertas 24 horas con este carburante en Gandia. Pulsa de nuevo <strong>Solo 24h</strong> para ver todas las estaciones.</div>
   </section>
-  <section style="margin-top:32px;"><h2>Municipios cercanos en Valencia / València</h2><div class="search-results"><a class="muni-link" href="valencia.html"><span>Valencia</span><span class="mono" style="color:var(--cheap);">62 est.</span></a><a class="muni-link" href="sagunto-sagunt.html"><span>Sagunto/Sagunt</span><span class="mono" style="color:var(--cheap);">25 est.</span></a><a class="muni-link" href="paterna.html"><span>Paterna</span><span class="mono" style="color:var(--cheap);">22 est.</span></a><a class="muni-link" href="riba-roja-de-turia.html"><span>Riba-Roja De Túria</span><span class="mono" style="color:var(--cheap);">17 est.</span></a><a class="muni-link" href="torrent.html"><span>Torrent</span><span class="mono" style="color:var(--cheap);">16 est.</span></a><a class="muni-link" href="alzira.html"><span>Alzira</span><span class="mono" style="color:var(--cheap);">14 est.</span></a><a class="muni-link" href="quart-de-poblet.html"><span>Quart De Poblet</span><span class="mono" style="color:var(--cheap);">12 est.</span></a><a class="muni-link" href="requena.html"><span>Requena</span><span class="mono" style="color:var(--cheap);">12 est.</span></a><a class="muni-link" href="ontinyent.html"><span>Ontinyent</span><span class="mono" style="color:var(--cheap);">11 est.</span></a><a class="muni-link" href="pobla-de-vallbona-la.html"><span>Pobla De Vallbona (La)</span><span class="mono" style="color:var(--cheap);">10 est.</span></a></div></section>
+  <section id="local-summary-block" class="info-section" data-stats="{&quot;g95&quot;: {&quot;min&quot;: 1.309, &quot;max&quot;: 1.549, &quot;avg&quot;: 1.431, &quot;nac&quot;: 1.464}, &quot;gasoleo&quot;: {&quot;min&quot;: 1.559, &quot;max&quot;: 1.744, &quot;avg&quot;: 1.654, &quot;nac&quot;: 1.693}, &quot;g98&quot;: {&quot;min&quot;: 1.624, &quot;max&quot;: 1.689, &quot;avg&quot;: 1.663, &quot;nac&quot;: 1.661}, &quot;glp&quot;: {&quot;min&quot;: 1.089, &quot;max&quot;: 1.169, &quot;avg&quot;: 1.129, &quot;nac&quot;: 1.132}}">
+  <h2>Comparativa y ahorro en Gandia</h2>
+  <div class="info-grid">
+    <div class="info-card">
+      <h3>Frente a la media nacional</h3>
+      <div class="info-highlight mono" id="local-comp-val" style="color:var(--cheap);">-0,033 €/L</div>
+      <p id="local-comp-detail">Media local (1,431 €/L) frente a la media nacional (1,464 €/L): un 2,3% más barata.</p>
+    </div>
+    <div class="info-card">
+      <h3>Ahorro con depósito de <span class="js-litros-txt">50</span> L</h3>
+      <div class="info-highlight mono" id="local-save-val" style="color:var(--cheap);">7,75 €</div>
+      <p id="local-save-detail">En la estación más económica (1,309 €/L) ahorras 7,75 € vs la media nacional y hasta 12,00 € frente a la más cara local (1,549 €/L).</p>
+    </div>
+    <div class="info-card">
+      <h3>Estaciones abiertas 24 horas</h3>
+      <div class="info-highlight mono">10 de 17</div>
+      <p>De 17 estaciones registradas en Gandia. Más barata 24h: BALLENOIL (1,309 €/L).</p>
+    </div>
+  </div>
+  <h2 style="margin-top:26px;">Preguntas frecuentes en Gandia</h2>
+  <div class="faq-grid">
+    <article class="faq-card"><h3>¿Cuál es la gasolinera más barata en Gandia hoy?</h3><p>Según el boletín oficial del MITERD (06/12/2026 7:37:29), la estación más barata de Gandia es BALLENOIL, ubicada en Avenida Alacant, 111 (Gandia), con Gasolina 95 E5 a 1,309 €/L y horario L-D: 24H.</p></article>
+    <article class="faq-card"><h3>¿Cuánto se ahorra al llenar un depósito de 50 litros en Gandia frente a la media nacional?</h3><p>Repostando Gasolina 95 E5 en la estación más económica de Gandia (1,309 €/L frente a la media nacional de 1,464 €/L), ahorras 7,75 € en un depósito de 50 litros. Entre la estación más barata y la más cara de la zona (1,549 €/L) la diferencia alcanza 12,00 €.</p></article>
+    <article class="faq-card"><h3>¿Cuántas gasolineras 24 horas hay en Gandia?</h3><p>En Gandia hay 10 estaciones de servicio abiertas 24 horas de un total de 17 gasolineras activas. La opción 24h más económica es BALLENOIL (Avenida Alacant, 111) a 1,309 €/L en Gasolina 95 E5.</p></article>
+  </div>
+</section>
+  <section style="margin-top:32px;"><h2>Municipios cercanos en Valencia / València</h2><div class="search-results"><a class="muni-link" href="valencia.html"><span>Valencia</span><span class="mono" style="color:var(--cheap);">62 est.</span></a><a class="muni-link" href="sagunto-sagunt.html"><span>Sagunto/Sagunt</span><span class="mono" style="color:var(--cheap);">25 est.</span></a><a class="muni-link" href="paterna.html"><span>Paterna</span><span class="mono" style="color:var(--cheap);">23 est.</span></a><a class="muni-link" href="riba-roja-de-turia.html"><span>Riba-Roja De Túria</span><span class="mono" style="color:var(--cheap);">17 est.</span></a><a class="muni-link" href="torrent.html"><span>Torrent</span><span class="mono" style="color:var(--cheap);">16 est.</span></a><a class="muni-link" href="alzira.html"><span>Alzira</span><span class="mono" style="color:var(--cheap);">14 est.</span></a><a class="muni-link" href="quart-de-poblet.html"><span>Quart De Poblet</span><span class="mono" style="color:var(--cheap);">12 est.</span></a><a class="muni-link" href="requena.html"><span>Requena</span><span class="mono" style="color:var(--cheap);">12 est.</span></a><a class="muni-link" href="ontinyent.html"><span>Ontinyent</span><span class="mono" style="color:var(--cheap);">11 est.</span></a><a class="muni-link" href="pobla-de-vallbona-la.html"><span>Pobla De Vallbona (La)</span><span class="mono" style="color:var(--cheap);">10 est.</span></a><a class="muni-link" href="alfafar.html"><span>Alfafar</span><span class="mono" style="color:var(--cheap);">9 est.</span></a></div></section>
 </main>
-<footer><div class="wrap">GasolineraHoy · Datos oficiales MITECO (02/12/2026 9:03:08). <a href="../index.html">Buscador nacional</a><div class="gh-footer-links" style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:10px;"><a href="../aviso-legal.html">Aviso Legal</a><a href="../privacidad.html">Privacidad</a><a href="../cookies.html">Cookies</a><a href="../contacto.html">Contacto</a></div></div></footer>
-<div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos cookies técnicas y de analítica/AdSense para mejorar tu experiencia. <a href="../cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
-<script src="../assets/app.js?v=20261203v3"></script>
+<footer><div class="wrap">GasolineraHoy España · Fuente oficial: Ministerio para la Transición Ecológica y el Reto Demográfico (MITERD, 06/12/2026 7:37:29).<div class="gh-footer-links"><a href="../sobre-nosotros.html">Sobre nosotros</a><a href="../contacto.html">Contacto</a><a href="../aviso-legal.html">Aviso Legal</a><a href="../privacidad.html">Privacidad</a><a href="../cookies.html">Cookies</a></div></div></footer>
+<div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos almacenamiento local técnico y cookies publicitarias de terceros (Google AdSense) si las aceptas. <a href="../cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
+<script src="../assets/app.js?v=20261206v1"></script>
 </body></html>

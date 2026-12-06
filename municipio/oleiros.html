@@ -4,20 +4,20 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Gasolineras baratas en Oleiros (Coruña (A)) hoy</title>
-  <meta name="description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Oleiros. Direcciones, horarios, comparativa provincial y ruta en Google Maps.">
+  <meta name="description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Oleiros. Direcciones, horarios, comparativa provincial y ruta directa GPS.">
   <link rel="canonical" href="https://gasolinashoy.com/municipio/oleiros.html">
   <meta property="og:locale" content="es_ES">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Gasolineras baratas en Oleiros (Coruña (A)) hoy">
-  <meta property="og:description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Oleiros. Direcciones, horarios, comparativa provincial y ruta en Google Maps.">
+  <meta property="og:description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Oleiros. Direcciones, horarios, comparativa provincial y ruta directa GPS.">
   <meta property="og:url" content="https://gasolinashoy.com/municipio/oleiros.html">
   <meta property="og:site_name" content="GasolineraHoy España">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/style.css?v=20261203v3">
+  <link rel="stylesheet" href="../assets/style.css?v=20261206v1">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://gasolinashoy.com/"}, {"@type": "ListItem", "position": 2, "name": "Coruña (A)", "item": "https://gasolinashoy.com/provincia/coruna-a.html"}, {"@type": "ListItem", "position": 3, "name": "Oleiros", "item": "https://gasolinashoy.com/municipio/oleiros.html"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuál es la gasolinera más barata en Oleiros hoy?", "acceptedAnswer": {"@type": "Answer", "text": "Según el último boletín oficial (02/12/2026 9:03:08), la estación más económica de Oleiros es PLENERGY en Rua Do Faro, 4."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuál es la gasolinera más barata en Oleiros hoy?", "acceptedAnswer": {"@type": "Answer", "text": "Según el boletín oficial del MITERD (06/12/2026 7:37:29), la estación más barata de Oleiros es BALLENOIL, ubicada en Carretera Coruña Km. 52 (Oleiros), con Gasolina 95 E5 a 1,199 €/L y horario L-D: 24H."}}, {"@type": "Question", "name": "¿Cuánto se ahorra al llenar un depósito de 50 litros en Oleiros frente a la media nacional?", "acceptedAnswer": {"@type": "Answer", "text": "Repostando Gasolina 95 E5 en la estación más económica de Oleiros (1,199 €/L frente a la media nacional de 1,464 €/L), ahorras 13,25 € en un depósito de 50 litros. Entre la estación más barata y la más cara de la zona (1,519 €/L) la diferencia alcanza 16,00 €."}}, {"@type": "Question", "name": "¿Cuántas gasolineras 24 horas hay en Oleiros?", "acceptedAnswer": {"@type": "Answer", "text": "En Oleiros hay 2 estaciones de servicio abiertas 24 horas de un total de 9 gasolineras activas. La opción 24h más económica es BALLENOIL (Carretera Coruña Km. 52) a 1,199 €/L en Gasolina 95 E5."}}]}</script>
 
 </head>
 <body>
@@ -39,13 +39,14 @@
   <nav class="breadcrumbs"><a href="../index.html">España</a> / <a href="../provincia/coruna-a.html">Coruña (A)</a> / <span>Oleiros</span></nav>
   <section class="hero" style="padding-top:12px;">
     <h1>Gasolineras más baratas en Oleiros</h1>
-    <p class="lead">Comparativa en tiempo real frente a la media de Coruña (A) (02/12/2026 9:03:08).</p>
-    <div id="media-ref" data-g95="1.470" data-gasoleo="1.719" data-g98="1.687" data-glp="1.097"></div>
+    <p class="lead">Comparativa en tiempo real frente a la media de Coruña (A) (06/12/2026 7:37:29).</p>
+    <div id="media-ref" data-g95="1.458" data-gasoleo="1.707" data-g98="1.675" data-glp="1.097"></div>
   <div class="fuel-tabs" role="tablist" aria-label="Seleccionar carburante">
     <button type="button" class="fuel-btn active" data-fuel="g95">Gasolina 95 E5</button>
     <button type="button" class="fuel-btn" data-fuel="gasoleo">Gasóleo A</button>
     <button type="button" class="fuel-btn" data-fuel="g98">Gasolina 98 E5</button>
     <button type="button" class="fuel-btn" data-fuel="glp">GLP (Autogás)</button>
+    <button type="button" id="filter-24h" class="filter-24h-btn" aria-pressed="false">🕒 Solo 24h</button>
   </div>
   <div class="controls-panel" style="grid-template-columns: 1fr; max-width:340px;">
     
@@ -55,47 +56,15 @@
     </div>
   </div>
     <div class="kpi-strip">
-      <div class="kpi"><div class="lbl">Media Coruña (A)</div><div class="val mono" id="kpi-media-val">1,470 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media Coruña (A)</div><div class="val mono" id="kpi-media-val">1,458 €/L</div></div>
       <div class="kpi"><div class="lbl">Estaciones en Oleiros</div><div class="val mono">9</div></div>
-      <div class="kpi"><div class="lbl">Media nacional 95</div><div class="val mono">1,475 €/L</div></div>
-      <div class="kpi"><div class="lbl">Media nacional Diésel</div><div class="val mono">1,707 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media nacional 95</div><div class="val mono">1,464 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media nacional Diésel</div><div class="val mono">1,693 €/L</div></div>
     </div>
   </section>
   <section style="margin-top:20px;">
     <h2>Estaciones ordenadas por precio</h2>
-    <div class="stations-list"><article class="station-card" data-g95="1.199" data-gasoleo="1.499" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">PLENERGY</div>
-    <div class="station-addr">Rua Do Faro, 4 · 15173 Oleiros (Coruña (A))</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,199</strong></span>
-      <span>Diésel: <strong class="mono">1,499</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,199 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,271 €/L · Ahorras 13,55 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.323194,-8.322611" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.199" data-gasoleo="1.499" data-g98="1.599" data-glp="0.000">
-  <div>
-    <div class="station-brand">CARBUGAL SANTA CRUZ</div>
-    <div class="station-addr">Avda. Che Guevara 166 · 15173 Oleiros (Coruña (A))</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 07:00-23:00</span>
-      <span>95: <strong class="mono">1,199</strong></span>
-      <span>Diésel: <strong class="mono">1,499</strong></span>
-      <span>98: <strong class="mono">1,599</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,199 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,271 €/L · Ahorras 13,55 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.341833,-8.345583" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.199" data-gasoleo="1.499" data-g98="0.000" data-glp="0.000">
+    <div class="stations-list"><article class="station-card" data-ideess="685" data-24h="1" data-g95="1.199" data-gasoleo="1.499" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">BALLENOIL</div>
     <div class="station-addr">Carretera Coruña Km. 52 · 15173 Oleiros (Coruña (A))</div>
@@ -108,10 +77,42 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,199 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,271 €/L · Ahorras 13,55 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.323667,-8.338861" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,259 €/L · Ahorras 12,95 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.323667,-8.338861" data-apple-href="https://maps.apple.com/?daddr=43.323667,-8.338861&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.299" data-gasoleo="1.629" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="252" data-24h="0" data-g95="1.199" data-gasoleo="1.499" data-g98="1.599" data-glp="0.000">
+  <div>
+    <div class="station-brand">CARBUGAL SANTA CRUZ</div>
+    <div class="station-addr">Avda. Che Guevara 166 · 15173 Oleiros (Coruña (A))</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 07:00-23:00</span>
+      <span>95: <strong class="mono">1,199</strong></span>
+      <span>Diésel: <strong class="mono">1,499</strong></span>
+      <span>98: <strong class="mono">1,599</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,199 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,259 €/L · Ahorras 12,95 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.341833,-8.345583" data-apple-href="https://maps.apple.com/?daddr=43.341833,-8.345583&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="16062" data-24h="1" data-g95="1.199" data-gasoleo="1.499" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">PLENERGY</div>
+    <div class="station-addr">Rua Do Faro, 4 · 15173 Oleiros (Coruña (A))</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,199</strong></span>
+      <span>Diésel: <strong class="mono">1,499</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,199 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,259 €/L · Ahorras 12,95 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.323194,-8.322611" data-apple-href="https://maps.apple.com/?daddr=43.323194,-8.322611&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="15967" data-24h="0" data-g95="1.299" data-gasoleo="1.629" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">CARREFOUR</div>
     <div class="station-addr">Avenida Rua O Morrazo, 11 · 15171 Oleiros (Coruña (A))</div>
@@ -124,10 +125,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,299 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,171 €/L · Ahorras 8,55 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.322667,-8.319444" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,159 €/L · Ahorras 7,95 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.322667,-8.319444" data-apple-href="https://maps.apple.com/?daddr=43.322667,-8.319444&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.466" data-gasoleo="1.698" data-g98="1.677" data-glp="1.155">
+</article><article class="station-card" data-ideess="692" data-24h="0" data-g95="1.466" data-gasoleo="1.698" data-g98="1.677" data-glp="1.155">
   <div>
     <div class="station-brand">GALP</div>
     <div class="station-addr">Avenida Das Mariñas, 589,602 · 15172 Oleiros (Coruña (A))</div>
@@ -140,78 +141,105 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,466 €/L</div>
-    <div><span class="badge badge-mid diff-badge">-0,004 €/L vs media</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.328806,-8.366250" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-mid diff-badge">+0,008 €/L vs media</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.328806,-8.366250" data-apple-href="https://maps.apple.com/?daddr=43.328806,-8.366250&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.519" data-gasoleo="1.789" data-g98="1.669" data-glp="0.000">
-  <div>
-    <div class="station-brand">CEPSA</div>
-    <div class="station-addr">Avda. Francisca Herrera, 57 · 15173 Oleiros (Coruña (A))</div>
-    <div class="station-meta">
-      <span>Horario: L-V: 07:00-23:00; S-D: 08:00-23:00</span>
-      <span>95: <strong class="mono">1,519</strong></span>
-      <span>Diésel: <strong class="mono">1,789</strong></span>
-      <span>98: <strong class="mono">1,669</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,519 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,049 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.330167,-8.327556" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.519" data-gasoleo="1.779" data-g98="1.659" data-glp="0.000">
+</article><article class="station-card" data-ideess="670" data-24h="0" data-g95="1.499" data-gasoleo="1.769" data-g98="1.639" data-glp="0.000">
   <div>
     <div class="station-brand">SHELL</div>
     <div class="station-addr">Calzada Rua Salvador Alldende, S/N · 15176 Oleiros (Coruña (A))</div>
     <div class="station-meta">
       <span>Horario: L-D: 06:00-22:00</span>
-      <span>95: <strong class="mono">1,519</strong></span>
-      <span>Diésel: <strong class="mono">1,779</strong></span>
-      <span>98: <strong class="mono">1,659</strong></span>
+      <span>95: <strong class="mono">1,499</strong></span>
+      <span>Diésel: <strong class="mono">1,769</strong></span>
+      <span>98: <strong class="mono">1,639</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,519 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,049 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.306417,-8.323083" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,499 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,041 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.306417,-8.323083" data-apple-href="https://maps.apple.com/?daddr=43.306417,-8.323083&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.525" data-gasoleo="1.789" data-g98="1.635" data-glp="1.169">
+</article><article class="station-card" data-ideess="11366" data-24h="0" data-g95="1.504" data-gasoleo="1.774" data-g98="1.654" data-glp="0.000">
+  <div>
+    <div class="station-brand">CEPSA</div>
+    <div class="station-addr">Avda. Francisca Herrera, 57 · 15173 Oleiros (Coruña (A))</div>
+    <div class="station-meta">
+      <span>Horario: L-V: 07:00-23:00; S-D: 08:00-23:00</span>
+      <span>95: <strong class="mono">1,504</strong></span>
+      <span>Diésel: <strong class="mono">1,774</strong></span>
+      <span>98: <strong class="mono">1,654</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,504 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,046 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.330167,-8.327556" data-apple-href="https://maps.apple.com/?daddr=43.330167,-8.327556&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="11165" data-24h="0" data-g95="1.515" data-gasoleo="1.775" data-g98="1.625" data-glp="1.169">
   <div>
     <div class="station-brand">REPSOL</div>
     <div class="station-addr">Carretera Nacional Vi Km. 589 · 15172 Oleiros (Coruña (A))</div>
     <div class="station-meta">
       <span>Horario: L: 07:00-22:00</span>
-      <span>95: <strong class="mono">1,525</strong></span>
-      <span>Diésel: <strong class="mono">1,789</strong></span>
-      <span>98: <strong class="mono">1,635</strong></span>
+      <span>95: <strong class="mono">1,515</strong></span>
+      <span>Diésel: <strong class="mono">1,775</strong></span>
+      <span>98: <strong class="mono">1,625</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,525 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,055 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.324361,-8.362417" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,515 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,057 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.324361,-8.362417" data-apple-href="https://maps.apple.com/?daddr=43.324361,-8.362417&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.539" data-gasoleo="1.799" data-g98="1.689" data-glp="0.000">
+</article><article class="station-card" data-ideess="683" data-24h="0" data-g95="1.519" data-gasoleo="1.779" data-g98="1.669" data-glp="0.000">
   <div>
     <div class="station-brand">CEPSA</div>
     <div class="station-addr">Rua Zeus, S/N · 15173 Oleiros (Coruña (A))</div>
     <div class="station-meta">
       <span>Horario: L-D: 07:00-23:00</span>
-      <span>95: <strong class="mono">1,539</strong></span>
-      <span>Diésel: <strong class="mono">1,799</strong></span>
-      <span>98: <strong class="mono">1,689</strong></span>
+      <span>95: <strong class="mono">1,519</strong></span>
+      <span>Diésel: <strong class="mono">1,779</strong></span>
+      <span>98: <strong class="mono">1,669</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,539 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,069 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.326556,-8.363528" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,519 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,061 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.326556,-8.363528" data-apple-href="https://maps.apple.com/?daddr=43.326556,-8.363528&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
 </article></div>
+    <div id="no-24h-msg" class="empty-filter-msg" hidden>No hay estaciones abiertas 24 horas con este carburante en Oleiros. Pulsa de nuevo <strong>Solo 24h</strong> para ver todas las estaciones.</div>
   </section>
+  <section id="local-summary-block" class="info-section" data-stats="{&quot;g95&quot;: {&quot;min&quot;: 1.199, &quot;max&quot;: 1.519, &quot;avg&quot;: 1.378, &quot;nac&quot;: 1.464}, &quot;gasoleo&quot;: {&quot;min&quot;: 1.499, &quot;max&quot;: 1.779, &quot;avg&quot;: 1.658, &quot;nac&quot;: 1.693}, &quot;g98&quot;: {&quot;min&quot;: 1.599, &quot;max&quot;: 1.677, &quot;avg&quot;: 1.644, &quot;nac&quot;: 1.661}, &quot;glp&quot;: {&quot;min&quot;: 1.155, &quot;max&quot;: 1.169, &quot;avg&quot;: 1.162, &quot;nac&quot;: 1.132}}">
+  <h2>Comparativa y ahorro en Oleiros</h2>
+  <div class="info-grid">
+    <div class="info-card">
+      <h3>Frente a la media nacional</h3>
+      <div class="info-highlight mono" id="local-comp-val" style="color:var(--cheap);">-0,086 €/L</div>
+      <p id="local-comp-detail">Media local (1,378 €/L) frente a la media nacional (1,464 €/L): un 5,9% más barata.</p>
+    </div>
+    <div class="info-card">
+      <h3>Ahorro con depósito de <span class="js-litros-txt">50</span> L</h3>
+      <div class="info-highlight mono" id="local-save-val" style="color:var(--cheap);">13,25 €</div>
+      <p id="local-save-detail">En la estación más económica (1,199 €/L) ahorras 13,25 € vs la media nacional y hasta 16,00 € frente a la más cara local (1,519 €/L).</p>
+    </div>
+    <div class="info-card">
+      <h3>Estaciones abiertas 24 horas</h3>
+      <div class="info-highlight mono">2 de 9</div>
+      <p>De 9 estaciones registradas en Oleiros. Más barata 24h: BALLENOIL (1,199 €/L).</p>
+    </div>
+  </div>
+  <h2 style="margin-top:26px;">Preguntas frecuentes en Oleiros</h2>
+  <div class="faq-grid">
+    <article class="faq-card"><h3>¿Cuál es la gasolinera más barata en Oleiros hoy?</h3><p>Según el boletín oficial del MITERD (06/12/2026 7:37:29), la estación más barata de Oleiros es BALLENOIL, ubicada en Carretera Coruña Km. 52 (Oleiros), con Gasolina 95 E5 a 1,199 €/L y horario L-D: 24H.</p></article>
+    <article class="faq-card"><h3>¿Cuánto se ahorra al llenar un depósito de 50 litros en Oleiros frente a la media nacional?</h3><p>Repostando Gasolina 95 E5 en la estación más económica de Oleiros (1,199 €/L frente a la media nacional de 1,464 €/L), ahorras 13,25 € en un depósito de 50 litros. Entre la estación más barata y la más cara de la zona (1,519 €/L) la diferencia alcanza 16,00 €.</p></article>
+    <article class="faq-card"><h3>¿Cuántas gasolineras 24 horas hay en Oleiros?</h3><p>En Oleiros hay 2 estaciones de servicio abiertas 24 horas de un total de 9 gasolineras activas. La opción 24h más económica es BALLENOIL (Carretera Coruña Km. 52) a 1,199 €/L en Gasolina 95 E5.</p></article>
+  </div>
+</section>
   <section style="margin-top:32px;"><h2>Municipios cercanos en Coruña (A)</h2><div class="search-results"><a class="muni-link" href="coruna-a.html"><span>Coruña (A)</span><span class="mono" style="color:var(--cheap);">31 est.</span></a><a class="muni-link" href="santiago-de-compostela.html"><span>Santiago De Compostela</span><span class="mono" style="color:var(--cheap);">26 est.</span></a><a class="muni-link" href="naron.html"><span>Narón</span><span class="mono" style="color:var(--cheap);">13 est.</span></a><a class="muni-link" href="arteixo.html"><span>Arteixo</span><span class="mono" style="color:var(--cheap);">12 est.</span></a><a class="muni-link" href="carballo.html"><span>Carballo</span><span class="mono" style="color:var(--cheap);">10 est.</span></a></div></section>
 </main>
-<footer><div class="wrap">GasolineraHoy · Datos oficiales MITECO (02/12/2026 9:03:08). <a href="../index.html">Buscador nacional</a><div class="gh-footer-links" style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:10px;"><a href="../aviso-legal.html">Aviso Legal</a><a href="../privacidad.html">Privacidad</a><a href="../cookies.html">Cookies</a><a href="../contacto.html">Contacto</a></div></div></footer>
-<div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos cookies técnicas y de analítica/AdSense para mejorar tu experiencia. <a href="../cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
-<script src="../assets/app.js?v=20261203v3"></script>
+<footer><div class="wrap">GasolineraHoy España · Fuente oficial: Ministerio para la Transición Ecológica y el Reto Demográfico (MITERD, 06/12/2026 7:37:29).<div class="gh-footer-links"><a href="../sobre-nosotros.html">Sobre nosotros</a><a href="../contacto.html">Contacto</a><a href="../aviso-legal.html">Aviso Legal</a><a href="../privacidad.html">Privacidad</a><a href="../cookies.html">Cookies</a></div></div></footer>
+<div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos almacenamiento local técnico y cookies publicitarias de terceros (Google AdSense) si las aceptas. <a href="../cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
+<script src="../assets/app.js?v=20261206v1"></script>
 </body></html>

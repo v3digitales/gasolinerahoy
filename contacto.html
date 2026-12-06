@@ -4,18 +4,18 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contacto — GasolineraHoy España</title>
-  <meta name="description" content="Contacto de GasolineraHoy España.">
+  <meta name="description" content="Contacta con GasolineraHoy España para incidencias de precios, estaciones o consultas editoriales.">
   <link rel="canonical" href="https://gasolinashoy.com/contacto.html">
   <meta property="og:locale" content="es_ES">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Contacto — GasolineraHoy España">
-  <meta property="og:description" content="Contacto de GasolineraHoy España.">
+  <meta property="og:description" content="Contacta con GasolineraHoy España para incidencias de precios, estaciones o consultas editoriales.">
   <meta property="og:url" content="https://gasolinashoy.com/contacto.html">
   <meta property="og:site_name" content="GasolineraHoy España">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=20261203v3">
+  <link rel="stylesheet" href="assets/style.css?v=20261206v1">
   
 </head>
 <body><div class="gr-nav-shell" style="padding:14px 18px 0;">
@@ -32,12 +32,46 @@
     <a class="gr-nav-btn" href="index.html#buscador">Comparar ahora <span class="gr-arrow">→</span></a>
   </header>
 </div>
-<main class="wrap" style="padding:30px 18px;">
-  <section class="hero">
+<main class="wrap" style="padding:26px 18px;">
+  <article class="legal-card">
     <h1>Contacto</h1>
-    <p>Para reportar incidencias de precios o consultas comerciales escribe a <a href='mailto:v3digitales@gmail.com'>v3digitales@gmail.com</a>.</p>
-    <p style="margin-top:20px;"><a href="index.html">← Volver al buscador nacional</a></p>
-  </section>
+    <p>Si deseas comunicarnos una incidencia en los horarios o precios de una estación de servicio, sugerir mejoras o realizar una consulta comercial o de privacidad, puedes escribirnos directamente a <a href="mailto:contacto@gasolinashoy.com"><strong>contacto@gasolinashoy.com</strong></a> o utilizar el siguiente formulario:</p>
+<form id="ghContactForm" class="contact-form">
+  <div class="ctrl">
+    <label for="c-nombre">Nombre</label>
+    <input id="c-nombre" type="text" required placeholder="Tu nombre">
+  </div>
+  <div class="ctrl">
+    <label for="c-email">Correo electrónico</label>
+    <input id="c-email" type="email" required placeholder="tu@correo.com">
+  </div>
+  <div class="ctrl">
+    <label for="c-asunto">Asunto</label>
+    <select id="c-asunto">
+      <option value="Incidencia de precio u horario">Incidencia de precio u horario</option>
+      <option value="Estación faltante o duplicada">Estación faltante o duplicada</option>
+      <option value="Consulta editorial o publicitaria">Consulta editorial o publicitaria</option>
+      <option value="Privacidad y protección de datos">Privacidad y protección de datos</option>
+    </select>
+  </div>
+  <div class="ctrl">
+    <label for="c-mensaje">Mensaje</label>
+    <textarea id="c-mensaje" required placeholder="Describe tu consulta o indica el municipio y estación de servicio..."></textarea>
+  </div>
+  <label class="contact-check">
+    <input type="checkbox" required>
+    <span>He leído y acepto la <a href="privacidad.html">Política de Privacidad</a> para la gestión de esta consulta.</span>
+  </label>
+  <div>
+    <button type="submit" class="btn-maps" style="margin-top:0;cursor:pointer;">Enviar mensaje</button>
+  </div>
+  <div id="c-feedback" class="contact-feedback" hidden></div>
+</form>
+<p style="margin-top:16px;font-size:0.86rem;color:var(--muted);">Nota: los precios oficiales de surtidor son remitidos diariamente por cada estación al Ministerio (MITERD); en caso de discrepancia puntual prevalece siempre el precio marcado en el monolito de la gasolinera.</p>
+    <p style="margin-top:24px;"><a href="index.html">← Volver al buscador nacional</a></p>
+  </article>
 </main>
-<footer><div class="wrap">GasolineraHoy España · <a href="index.html">Inicio</a></div></footer>
+<footer><div class="wrap">GasolineraHoy España · Fuente oficial: Ministerio para la Transición Ecológica y el Reto Demográfico (MITERD, 06/12/2026 7:37:29).<div class="gh-footer-links"><a href="sobre-nosotros.html">Sobre nosotros</a><a href="contacto.html">Contacto</a><a href="aviso-legal.html">Aviso Legal</a><a href="privacidad.html">Privacidad</a><a href="cookies.html">Cookies</a></div></div></footer>
+<div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos almacenamiento local técnico y cookies publicitarias de terceros (Google AdSense) si las aceptas. <a href="cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
+<script src="assets/app.js?v=20261206v1"></script>
 </body></html>

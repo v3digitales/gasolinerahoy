@@ -4,20 +4,20 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Gasolineras baratas en Molina De Segura (Murcia) hoy</title>
-  <meta name="description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Molina De Segura. Direcciones, horarios, comparativa provincial y ruta en Google Maps.">
+  <meta name="description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Molina De Segura. Direcciones, horarios, comparativa provincial y ruta directa GPS.">
   <link rel="canonical" href="https://gasolinashoy.com/municipio/molina-de-segura.html">
   <meta property="og:locale" content="es_ES">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Gasolineras baratas en Molina De Segura (Murcia) hoy">
-  <meta property="og:description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Molina De Segura. Direcciones, horarios, comparativa provincial y ruta en Google Maps.">
+  <meta property="og:description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Molina De Segura. Direcciones, horarios, comparativa provincial y ruta directa GPS.">
   <meta property="og:url" content="https://gasolinashoy.com/municipio/molina-de-segura.html">
   <meta property="og:site_name" content="GasolineraHoy España">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/style.css?v=20261203v3">
+  <link rel="stylesheet" href="../assets/style.css?v=20261206v1">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://gasolinashoy.com/"}, {"@type": "ListItem", "position": 2, "name": "Murcia", "item": "https://gasolinashoy.com/provincia/murcia.html"}, {"@type": "ListItem", "position": 3, "name": "Molina De Segura", "item": "https://gasolinashoy.com/municipio/molina-de-segura.html"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuál es la gasolinera más barata en Molina De Segura hoy?", "acceptedAnswer": {"@type": "Answer", "text": "Según el último boletín oficial (02/12/2026 9:03:08), la estación más económica de Molina De Segura es APELLAN en Calle Sol (La Estrella), 4."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuál es la gasolinera más barata en Molina De Segura hoy?", "acceptedAnswer": {"@type": "Answer", "text": "Según el boletín oficial del MITERD (06/12/2026 7:37:29), la estación más barata de Molina De Segura es GLOBAL TANK LA SERRETA, ubicada en Mª Ascensión Campillo García, (Molina De Segura), con Gasolina 95 E5 a 1,285 €/L y horario L-D: 24H."}}, {"@type": "Question", "name": "¿Cuánto se ahorra al llenar un depósito de 50 litros en Molina De Segura frente a la media nacional?", "acceptedAnswer": {"@type": "Answer", "text": "Repostando Gasolina 95 E5 en la estación más económica de Molina De Segura (1,285 €/L frente a la media nacional de 1,464 €/L), ahorras 8,95 € en un depósito de 50 litros. Entre la estación más barata y la más cara de la zona (1,609 €/L) la diferencia alcanza 16,20 €."}}, {"@type": "Question", "name": "¿Cuántas gasolineras 24 horas hay en Molina De Segura?", "acceptedAnswer": {"@type": "Answer", "text": "En Molina De Segura hay 11 estaciones de servicio abiertas 24 horas de un total de 23 gasolineras activas. La opción 24h más económica es GLOBAL TANK LA SERRETA (Mª Ascensión Campillo García,) a 1,285 €/L en Gasolina 95 E5."}}]}</script>
 
 </head>
 <body>
@@ -39,13 +39,14 @@
   <nav class="breadcrumbs"><a href="../index.html">España</a> / <a href="../provincia/murcia.html">Murcia</a> / <span>Molina De Segura</span></nav>
   <section class="hero" style="padding-top:12px;">
     <h1>Gasolineras más baratas en Molina De Segura</h1>
-    <p class="lead">Comparativa en tiempo real frente a la media de Murcia (02/12/2026 9:03:08).</p>
-    <div id="media-ref" data-g95="1.461" data-gasoleo="1.684" data-g98="1.641" data-glp="1.098"></div>
+    <p class="lead">Comparativa en tiempo real frente a la media de Murcia (06/12/2026 7:37:29).</p>
+    <div id="media-ref" data-g95="1.446" data-gasoleo="1.666" data-g98="1.628" data-glp="1.096"></div>
   <div class="fuel-tabs" role="tablist" aria-label="Seleccionar carburante">
     <button type="button" class="fuel-btn active" data-fuel="g95">Gasolina 95 E5</button>
     <button type="button" class="fuel-btn" data-fuel="gasoleo">Gasóleo A</button>
     <button type="button" class="fuel-btn" data-fuel="g98">Gasolina 98 E5</button>
     <button type="button" class="fuel-btn" data-fuel="glp">GLP (Autogás)</button>
+    <button type="button" id="filter-24h" class="filter-24h-btn" aria-pressed="false">🕒 Solo 24h</button>
   </div>
   <div class="controls-panel" style="grid-template-columns: 1fr; max-width:340px;">
     
@@ -55,47 +56,15 @@
     </div>
   </div>
     <div class="kpi-strip">
-      <div class="kpi"><div class="lbl">Media Murcia</div><div class="val mono" id="kpi-media-val">1,461 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media Murcia</div><div class="val mono" id="kpi-media-val">1,446 €/L</div></div>
       <div class="kpi"><div class="lbl">Estaciones en Molina De Segura</div><div class="val mono">23</div></div>
-      <div class="kpi"><div class="lbl">Media nacional 95</div><div class="val mono">1,475 €/L</div></div>
-      <div class="kpi"><div class="lbl">Media nacional Diésel</div><div class="val mono">1,707 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media nacional 95</div><div class="val mono">1,464 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media nacional Diésel</div><div class="val mono">1,693 €/L</div></div>
     </div>
   </section>
   <section style="margin-top:20px;">
     <h2>Estaciones ordenadas por precio</h2>
-    <div class="stations-list"><article class="station-card" data-g95="1.274" data-gasoleo="1.525" data-g98="0.000" data-glp="0.992">
-  <div>
-    <div class="station-brand">APELLAN</div>
-    <div class="station-addr">Calle Sol (La Estrella), 4 · 30500 Molina De Segura (Murcia)</div>
-    <div class="station-meta">
-      <span>Horario: L-V: 06:00-23:00; S-D: 07:30-22:00</span>
-      <span>95: <strong class="mono">1,274</strong></span>
-      <span>Diésel: <strong class="mono">1,525</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,274 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,187 €/L · Ahorras 9,35 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.085694,-1.220417" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.276" data-gasoleo="1.526" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">FROET-GAS</div>
-    <div class="station-addr">Av. Ciudad Del Transporte, S/N · 30500 Molina De Segura (Murcia)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,276</strong></span>
-      <span>Diésel: <strong class="mono">1,526</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,276 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,185 €/L · Ahorras 9,25 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.077250,-1.223139" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.285" data-gasoleo="1.519" data-g98="1.399" data-glp="0.929">
+    <div class="stations-list"><article class="station-card" data-ideess="4142" data-24h="1" data-g95="1.285" data-gasoleo="1.519" data-g98="1.399" data-glp="0.929">
   <div>
     <div class="station-brand">GLOBAL TANK LA SERRETA</div>
     <div class="station-addr">Mª Ascensión Campillo García, · 30500 Molina De Segura (Murcia)</div>
@@ -108,74 +77,138 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,285 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,176 €/L · Ahorras 8,80 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.085444,-1.233944" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,161 €/L · Ahorras 8,05 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.085444,-1.233944" data-apple-href="https://maps.apple.com/?daddr=38.085444,-1.233944&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.297" data-gasoleo="1.559" data-g98="1.399" data-glp="0.000">
+</article><article class="station-card" data-ideess="13026" data-24h="0" data-g95="1.303" data-gasoleo="1.516" data-g98="0.000" data-glp="0.992">
+  <div>
+    <div class="station-brand">APELLAN</div>
+    <div class="station-addr">Calle Sol (La Estrella), 4 · 30500 Molina De Segura (Murcia)</div>
+    <div class="station-meta">
+      <span>Horario: L-V: 06:00-23:00; S-D: 07:30-22:00</span>
+      <span>95: <strong class="mono">1,303</strong></span>
+      <span>Diésel: <strong class="mono">1,516</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,303 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,143 €/L · Ahorras 7,15 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.085694,-1.220417" data-apple-href="https://maps.apple.com/?daddr=38.085694,-1.220417&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="2105" data-24h="1" data-g95="1.309" data-gasoleo="1.519" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">FROET-GAS</div>
+    <div class="station-addr">Av. Ciudad Del Transporte, S/N · 30500 Molina De Segura (Murcia)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,309</strong></span>
+      <span>Diésel: <strong class="mono">1,519</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,309 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,137 €/L · Ahorras 6,85 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.077250,-1.223139" data-apple-href="https://maps.apple.com/?daddr=38.077250,-1.223139&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="10632" data-24h="1" data-g95="1.317" data-gasoleo="1.539" data-g98="1.399" data-glp="0.000">
   <div>
     <div class="station-brand">LA CAÑADA</div>
     <div class="station-addr">Camino Del Panderon -Autovia A30 Salida 126 · 30500 Molina De Segura (Murcia)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,297</strong></span>
-      <span>Diésel: <strong class="mono">1,559</strong></span>
+      <span>95: <strong class="mono">1,317</strong></span>
+      <span>Diésel: <strong class="mono">1,539</strong></span>
       <span>98: <strong class="mono">1,399</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,297 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,164 €/L · Ahorras 8,20 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.079472,-1.217750" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,317 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,129 €/L · Ahorras 6,45 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.079472,-1.217750" data-apple-href="https://maps.apple.com/?daddr=38.079472,-1.217750&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.367" data-gasoleo="1.579" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="4138" data-24h="1" data-g95="1.329" data-gasoleo="1.537" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">INTERCON</div>
     <div class="station-addr">Ctra. Espinardo - Altorreal, S/N Km 2.5 · 30500 Molina De Segura (Murcia)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,367</strong></span>
-      <span>Diésel: <strong class="mono">1,579</strong></span>
+      <span>95: <strong class="mono">1,329</strong></span>
+      <span>Diésel: <strong class="mono">1,537</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,367 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,094 €/L · Ahorras 4,70 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.057306,-1.161083" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,329 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,117 €/L · Ahorras 5,85 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.057306,-1.161083" data-apple-href="https://maps.apple.com/?daddr=38.057306,-1.161083&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.398" data-gasoleo="1.618" data-g98="0.000" data-glp="1.118">
+</article><article class="station-card" data-ideess="4152" data-24h="0" data-g95="1.358" data-gasoleo="1.568" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">GPS.MOLINA- TAPIADO</div>
+    <div class="station-addr">Carretera Madrid-Cartagena (N-301) Km. 377 · 30500 Molina De Segura (Murcia)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 06:30-22:30</span>
+      <span>95: <strong class="mono">1,358</strong></span>
+      <span>Diésel: <strong class="mono">1,568</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,358 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,088 €/L · Ahorras 4,40 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.063333,-1.218889" data-apple-href="https://maps.apple.com/?daddr=38.063333,-1.218889&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="2110" data-24h="0" data-g95="1.398" data-gasoleo="1.588" data-g98="1.628" data-glp="0.000">
+  <div>
+    <div class="station-brand">E L   P U E N T E,  S.L.</div>
+    <div class="station-addr">Carretera Nacional Km. 344 · 30500 Molina De Segura (Murcia)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 05:30-22:30</span>
+      <span>95: <strong class="mono">1,398</strong></span>
+      <span>Diésel: <strong class="mono">1,588</strong></span>
+      <span>98: <strong class="mono">1,628</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,398 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,048 €/L · Ahorras 2,40 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.054028,-1.228833" data-apple-href="https://maps.apple.com/?daddr=38.054028,-1.228833&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="13527" data-24h="0" data-g95="1.398" data-gasoleo="1.588" data-g98="0.000" data-glp="1.118">
   <div>
     <div class="station-brand">GPS.MOLINA</div>
     <div class="station-addr">Carretera Ctra De Alguazas S/N Km. 04 · 30500 Molina De Segura (Murcia)</div>
     <div class="station-meta">
       <span>Horario: L-D: 06:30-22:30</span>
       <span>95: <strong class="mono">1,398</strong></span>
-      <span>Diésel: <strong class="mono">1,618</strong></span>
+      <span>Diésel: <strong class="mono">1,588</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
     <div class="price-val mono">1,398 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,063 €/L · Ahorras 3,15 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.054972,-1.223167" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,048 €/L · Ahorras 2,40 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.054972,-1.223167" data-apple-href="https://maps.apple.com/?daddr=38.054972,-1.223167&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.398" data-gasoleo="1.598" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="16156" data-24h="1" data-g95="1.398" data-gasoleo="1.589" data-g98="1.498" data-glp="0.000">
   <div>
-    <div class="station-brand">GPS.MOLINA- TAPIADO</div>
-    <div class="station-addr">Carretera Madrid-Cartagena (N-301) Km. 377 · 30500 Molina De Segura (Murcia)</div>
+    <div class="station-brand">RENESUR</div>
+    <div class="station-addr">Avenida De Los Olivos  En  Los Olivos, 57 · 30509 Molina De Segura (Murcia)</div>
     <div class="station-meta">
-      <span>Horario: L-D: 06:30-22:30</span>
+      <span>Horario: L-D: 24H</span>
       <span>95: <strong class="mono">1,398</strong></span>
-      <span>Diésel: <strong class="mono">1,598</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
+      <span>Diésel: <strong class="mono">1,589</strong></span>
+      <span>98: <strong class="mono">1,498</strong></span>
     </div>
   </div>
   <div class="price-box">
     <div class="price-val mono">1,398 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,063 €/L · Ahorras 3,15 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.063333,-1.218889" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,048 €/L · Ahorras 2,40 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.094750,-1.178972" data-apple-href="https://maps.apple.com/?daddr=38.094750,-1.178972&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.399" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="16154" data-24h="1" data-g95="1.399" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">BALLENOIL</div>
     <div class="station-addr">Ronda Centro Comercial Alcayna, Ronda Norte-Sur, S/N · 30500 Molina De Segura (Murcia)</div>
@@ -188,10 +221,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,399 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,062 €/L · Ahorras 3,10 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.078667,-1.149500" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,047 €/L · Ahorras 2,35 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.078667,-1.149500" data-apple-href="https://maps.apple.com/?daddr=38.078667,-1.149500&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.399" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="16119" data-24h="1" data-g95="1.399" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">BALLENOIL</div>
     <div class="station-addr">Calle Cezanne Parc. Q-2 Conejos Ii, S/N · 30509 Molina De Segura (Murcia)</div>
@@ -204,42 +237,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,399 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,062 €/L · Ahorras 3,10 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.088056,-1.189139" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,047 €/L · Ahorras 2,35 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.088056,-1.189139" data-apple-href="https://maps.apple.com/?daddr=38.088056,-1.189139&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.418" data-gasoleo="1.589" data-g98="1.498" data-glp="0.000">
-  <div>
-    <div class="station-brand">RENESUR</div>
-    <div class="station-addr">Avenida De Los Olivos  En  Los Olivos, 57 · 30509 Molina De Segura (Murcia)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,418</strong></span>
-      <span>Diésel: <strong class="mono">1,589</strong></span>
-      <span>98: <strong class="mono">1,498</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,418 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,043 €/L · Ahorras 2,15 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.094750,-1.178972" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.438" data-gasoleo="1.618" data-g98="1.628" data-glp="0.000">
-  <div>
-    <div class="station-brand">E L   P U E N T E,  S.L.</div>
-    <div class="station-addr">Carretera Nacional Km. 344 · 30500 Molina De Segura (Murcia)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 05:30-22:30</span>
-      <span>95: <strong class="mono">1,438</strong></span>
-      <span>Diésel: <strong class="mono">1,618</strong></span>
-      <span>98: <strong class="mono">1,628</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,438 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,023 €/L · Ahorras 1,15 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.054028,-1.228833" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.439" data-gasoleo="1.639" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="16046" data-24h="0" data-g95="1.439" data-gasoleo="1.639" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">EL LLANO</div>
     <div class="station-addr">Carretera De Lorquí Km. 1,2 · 30509 Molina De Segura (Murcia)</div>
@@ -252,74 +253,74 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,439 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,022 €/L · Ahorras 1,10 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.076944,-1.241833" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-mid diff-badge">-0,007 €/L vs media</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.076944,-1.241833" data-apple-href="https://maps.apple.com/?daddr=38.076944,-1.241833&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.479" data-gasoleo="1.669" data-g98="1.619" data-glp="0.000">
+</article><article class="station-card" data-ideess="12201" data-24h="0" data-g95="1.474" data-gasoleo="1.649" data-g98="1.614" data-glp="0.000">
   <div>
     <div class="station-brand">SHELL</div>
     <div class="station-addr">Avenida Del Golf, S/N · 30500 Molina De Segura (Murcia)</div>
     <div class="station-meta">
       <span>Horario: L-D: 06:00-00:00</span>
-      <span>95: <strong class="mono">1,479</strong></span>
-      <span>Diésel: <strong class="mono">1,669</strong></span>
-      <span>98: <strong class="mono">1,619</strong></span>
+      <span>95: <strong class="mono">1,474</strong></span>
+      <span>Diésel: <strong class="mono">1,649</strong></span>
+      <span>98: <strong class="mono">1,614</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,479 €/L</div>
-    <div><span class="badge badge-mid diff-badge">+0,018 €/L vs media</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.066722,-1.178139" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,474 €/L</div>
+    <div><span class="badge badge-mid diff-badge">+0,028 €/L vs media</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.066722,-1.178139" data-apple-href="https://maps.apple.com/?daddr=38.066722,-1.178139&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.479" data-gasoleo="1.669" data-g98="1.619" data-glp="0.000">
+</article><article class="station-card" data-ideess="4171" data-24h="1" data-g95="1.474" data-gasoleo="1.649" data-g98="1.614" data-glp="0.000">
   <div>
     <div class="station-brand">SHELL</div>
     <div class="station-addr">Avenida El Chorrico, S/N · 30500 Molina De Segura (Murcia)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,479</strong></span>
-      <span>Diésel: <strong class="mono">1,669</strong></span>
-      <span>98: <strong class="mono">1,619</strong></span>
+      <span>95: <strong class="mono">1,474</strong></span>
+      <span>Diésel: <strong class="mono">1,649</strong></span>
+      <span>98: <strong class="mono">1,614</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,479 €/L</div>
-    <div><span class="badge badge-mid diff-badge">+0,018 €/L vs media</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.061472,-1.197278" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,474 €/L</div>
+    <div><span class="badge badge-mid diff-badge">+0,028 €/L vs media</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.061472,-1.197278" data-apple-href="https://maps.apple.com/?daddr=38.061472,-1.197278&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.479" data-gasoleo="1.669" data-g98="1.619" data-glp="0.000">
+</article><article class="station-card" data-ideess="4292" data-24h="1" data-g95="1.474" data-gasoleo="1.649" data-g98="1.614" data-glp="0.000">
   <div>
     <div class="station-brand">SHELL</div>
     <div class="station-addr">Avenida Gutierrez Mellado S/N, S/N · 30500 Molina De Segura (Murcia)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,479</strong></span>
-      <span>Diésel: <strong class="mono">1,669</strong></span>
-      <span>98: <strong class="mono">1,619</strong></span>
+      <span>95: <strong class="mono">1,474</strong></span>
+      <span>Diésel: <strong class="mono">1,649</strong></span>
+      <span>98: <strong class="mono">1,614</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,479 €/L</div>
-    <div><span class="badge badge-mid diff-badge">+0,018 €/L vs media</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.068472,-1.202139" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,474 €/L</div>
+    <div><span class="badge badge-mid diff-badge">+0,028 €/L vs media</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.068472,-1.202139" data-apple-href="https://maps.apple.com/?daddr=38.068472,-1.202139&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.495" data-gasoleo="1.779" data-g98="1.605" data-glp="0.000">
+</article><article class="station-card" data-ideess="4230" data-24h="0" data-g95="1.489" data-gasoleo="1.735" data-g98="1.599" data-glp="0.000">
   <div>
     <div class="station-brand">REPSOL</div>
     <div class="station-addr">Cr N-301, 384 · 30500 Molina De Segura (Murcia)</div>
     <div class="station-meta">
       <span>Horario: L-D: 05:30-23:30</span>
-      <span>95: <strong class="mono">1,495</strong></span>
-      <span>Diésel: <strong class="mono">1,779</strong></span>
-      <span>98: <strong class="mono">1,605</strong></span>
+      <span>95: <strong class="mono">1,489</strong></span>
+      <span>Diésel: <strong class="mono">1,735</strong></span>
+      <span>98: <strong class="mono">1,599</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,495 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,034 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.046611,-1.209278" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,489 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,043 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.046611,-1.209278" data-apple-href="https://maps.apple.com/?daddr=38.046611,-1.209278&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.525" data-gasoleo="1.749" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="10968" data-24h="0" data-g95="1.525" data-gasoleo="1.749" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">BP TORREMONTIJO</div>
     <div class="station-addr">Carretera N-344 Km. 380,90 · 30500 Molina De Segura (Murcia)</div>
@@ -332,10 +333,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,525 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,064 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.071944,-1.223056" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-high diff-badge">+0,079 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.071944,-1.223056" data-apple-href="https://maps.apple.com/?daddr=38.071944,-1.223056&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.529" data-gasoleo="1.769" data-g98="1.739" data-glp="0.000">
+</article><article class="station-card" data-ideess="4192" data-24h="0" data-g95="1.529" data-gasoleo="1.769" data-g98="1.739" data-glp="0.000">
   <div>
     <div class="station-brand">BP ATENDIDA EL OASIS</div>
     <div class="station-addr">Cr Madrid-Cartagena Km 386 · 30500 Molina De Segura (Murcia)</div>
@@ -348,10 +349,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,529 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,068 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.036056,-1.190750" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-high diff-badge">+0,083 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.036056,-1.190750" data-apple-href="https://maps.apple.com/?daddr=38.036056,-1.190750&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.539" data-gasoleo="1.739" data-g98="1.699" data-glp="0.000">
+</article><article class="station-card" data-ideess="11491" data-24h="1" data-g95="1.539" data-gasoleo="1.739" data-g98="1.699" data-glp="0.000">
   <div>
     <div class="station-brand">REPSOL</div>
     <div class="station-addr">Carretera A-5 Km. 5,000 · 30500 Molina De Segura (Murcia)</div>
@@ -364,10 +365,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,539 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,078 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.073750,-1.199778" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-high diff-badge">+0,093 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.073750,-1.199778" data-apple-href="https://maps.apple.com/?daddr=38.073750,-1.199778&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.549" data-gasoleo="1.739" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="2193" data-24h="0" data-g95="1.549" data-gasoleo="1.739" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">EL ROMERAL</div>
     <div class="station-addr">Carretera Molina Fortuna Km. 6,5 · 30500 Molina De Segura (Murcia)</div>
@@ -380,10 +381,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,549 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,088 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.108611,-1.165111" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-high diff-badge">+0,103 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.108611,-1.165111" data-apple-href="https://maps.apple.com/?daddr=38.108611,-1.165111&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.598" data-gasoleo="1.648" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="4177" data-24h="0" data-g95="1.598" data-gasoleo="1.648" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">RENESUR GR</div>
     <div class="station-addr">Carretera Ctra Mu-411 Km. 5,637 · 30500 Molina De Segura (Murcia)</div>
@@ -396,10 +397,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,598 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,137 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.156056,-1.210833" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-high diff-badge">+0,152 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.156056,-1.210833" data-apple-href="https://maps.apple.com/?daddr=38.156056,-1.210833&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.609" data-gasoleo="1.839" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="4234" data-24h="0" data-g95="1.609" data-gasoleo="1.839" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">CEPSA</div>
     <div class="station-addr">Carretera N-301A Km. 377,8 · 30500 Molina De Segura (Murcia)</div>
@@ -412,30 +413,57 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,609 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,148 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.061278,-1.218778" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-high diff-badge">+0,163 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.061278,-1.218778" data-apple-href="https://maps.apple.com/?daddr=38.061278,-1.218778&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="0.000" data-gasoleo="1.816" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="4155" data-24h="1" data-g95="0.000" data-gasoleo="1.752" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">IDS</div>
     <div class="station-addr">Calle Aldebaran (La Estrella, 30 · 30500 Molina De Segura (Murcia)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
       <span>95: <strong class="mono">—</strong></span>
-      <span>Diésel: <strong class="mono">1,816</strong></span>
+      <span>Diésel: <strong class="mono">1,752</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,816 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,355 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.087639,-1.219278" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,752 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,306 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.087639,-1.219278" data-apple-href="https://maps.apple.com/?daddr=38.087639,-1.219278&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
 </article></div>
+    <div id="no-24h-msg" class="empty-filter-msg" hidden>No hay estaciones abiertas 24 horas con este carburante en Molina De Segura. Pulsa de nuevo <strong>Solo 24h</strong> para ver todas las estaciones.</div>
   </section>
-  <section style="margin-top:32px;"><h2>Municipios cercanos en Murcia</h2><div class="search-results"><a class="muni-link" href="murcia.html"><span>Murcia</span><span class="mono" style="color:var(--cheap);">108 est.</span></a><a class="muni-link" href="cartagena.html"><span>Cartagena</span><span class="mono" style="color:var(--cheap);">57 est.</span></a><a class="muni-link" href="lorca.html"><span>Lorca</span><span class="mono" style="color:var(--cheap);">35 est.</span></a><a class="muni-link" href="torre-pacheco.html"><span>Torre-Pacheco</span><span class="mono" style="color:var(--cheap);">18 est.</span></a><a class="muni-link" href="mazarron.html"><span>Mazarrón</span><span class="mono" style="color:var(--cheap);">14 est.</span></a><a class="muni-link" href="san-javier.html"><span>San Javier</span><span class="mono" style="color:var(--cheap);">14 est.</span></a><a class="muni-link" href="alcantarilla.html"><span>Alcantarilla</span><span class="mono" style="color:var(--cheap);">13 est.</span></a><a class="muni-link" href="caravaca-de-la-cruz.html"><span>Caravaca De La Cruz</span><span class="mono" style="color:var(--cheap);">11 est.</span></a><a class="muni-link" href="totana.html"><span>Totana</span><span class="mono" style="color:var(--cheap);">11 est.</span></a><a class="muni-link" href="aguilas.html"><span>Águilas</span><span class="mono" style="color:var(--cheap);">10 est.</span></a><a class="muni-link" href="alhama-de-murcia.html"><span>Alhama De Murcia</span><span class="mono" style="color:var(--cheap);">10 est.</span></a><a class="muni-link" href="jumilla.html"><span>Jumilla</span><span class="mono" style="color:var(--cheap);">9 est.</span></a></div></section>
+  <section id="local-summary-block" class="info-section" data-stats="{&quot;g95&quot;: {&quot;min&quot;: 1.285, &quot;max&quot;: 1.609, &quot;avg&quot;: 1.436, &quot;nac&quot;: 1.464}, &quot;gasoleo&quot;: {&quot;min&quot;: 1.516, &quot;max&quot;: 1.839, &quot;avg&quot;: 1.64, &quot;nac&quot;: 1.693}, &quot;g98&quot;: {&quot;min&quot;: 1.399, &quot;max&quot;: 1.739, &quot;avg&quot;: 1.58, &quot;nac&quot;: 1.661}, &quot;glp&quot;: {&quot;min&quot;: 0.929, &quot;max&quot;: 1.118, &quot;avg&quot;: 1.013, &quot;nac&quot;: 1.132}}">
+  <h2>Comparativa y ahorro en Molina De Segura</h2>
+  <div class="info-grid">
+    <div class="info-card">
+      <h3>Frente a la media nacional</h3>
+      <div class="info-highlight mono" id="local-comp-val" style="color:var(--cheap);">-0,028 €/L</div>
+      <p id="local-comp-detail">Media local (1,436 €/L) frente a la media nacional (1,464 €/L): un 1,9% más barata.</p>
+    </div>
+    <div class="info-card">
+      <h3>Ahorro con depósito de <span class="js-litros-txt">50</span> L</h3>
+      <div class="info-highlight mono" id="local-save-val" style="color:var(--cheap);">8,95 €</div>
+      <p id="local-save-detail">En la estación más económica (1,285 €/L) ahorras 8,95 € vs la media nacional y hasta 16,20 € frente a la más cara local (1,609 €/L).</p>
+    </div>
+    <div class="info-card">
+      <h3>Estaciones abiertas 24 horas</h3>
+      <div class="info-highlight mono">11 de 23</div>
+      <p>De 23 estaciones registradas en Molina De Segura. Más barata 24h: GLOBAL TANK LA SERRETA (1,285 €/L).</p>
+    </div>
+  </div>
+  <h2 style="margin-top:26px;">Preguntas frecuentes en Molina De Segura</h2>
+  <div class="faq-grid">
+    <article class="faq-card"><h3>¿Cuál es la gasolinera más barata en Molina De Segura hoy?</h3><p>Según el boletín oficial del MITERD (06/12/2026 7:37:29), la estación más barata de Molina De Segura es GLOBAL TANK LA SERRETA, ubicada en Mª Ascensión Campillo García, (Molina De Segura), con Gasolina 95 E5 a 1,285 €/L y horario L-D: 24H.</p></article>
+    <article class="faq-card"><h3>¿Cuánto se ahorra al llenar un depósito de 50 litros en Molina De Segura frente a la media nacional?</h3><p>Repostando Gasolina 95 E5 en la estación más económica de Molina De Segura (1,285 €/L frente a la media nacional de 1,464 €/L), ahorras 8,95 € en un depósito de 50 litros. Entre la estación más barata y la más cara de la zona (1,609 €/L) la diferencia alcanza 16,20 €.</p></article>
+    <article class="faq-card"><h3>¿Cuántas gasolineras 24 horas hay en Molina De Segura?</h3><p>En Molina De Segura hay 11 estaciones de servicio abiertas 24 horas de un total de 23 gasolineras activas. La opción 24h más económica es GLOBAL TANK LA SERRETA (Mª Ascensión Campillo García,) a 1,285 €/L en Gasolina 95 E5.</p></article>
+  </div>
+</section>
+  <section style="margin-top:32px;"><h2>Municipios cercanos en Murcia</h2><div class="search-results"><a class="muni-link" href="murcia.html"><span>Murcia</span><span class="mono" style="color:var(--cheap);">106 est.</span></a><a class="muni-link" href="cartagena.html"><span>Cartagena</span><span class="mono" style="color:var(--cheap);">57 est.</span></a><a class="muni-link" href="lorca.html"><span>Lorca</span><span class="mono" style="color:var(--cheap);">36 est.</span></a><a class="muni-link" href="torre-pacheco.html"><span>Torre-Pacheco</span><span class="mono" style="color:var(--cheap);">18 est.</span></a><a class="muni-link" href="mazarron.html"><span>Mazarrón</span><span class="mono" style="color:var(--cheap);">14 est.</span></a><a class="muni-link" href="san-javier.html"><span>San Javier</span><span class="mono" style="color:var(--cheap);">14 est.</span></a><a class="muni-link" href="alcantarilla.html"><span>Alcantarilla</span><span class="mono" style="color:var(--cheap);">13 est.</span></a><a class="muni-link" href="caravaca-de-la-cruz.html"><span>Caravaca De La Cruz</span><span class="mono" style="color:var(--cheap);">11 est.</span></a><a class="muni-link" href="totana.html"><span>Totana</span><span class="mono" style="color:var(--cheap);">11 est.</span></a><a class="muni-link" href="aguilas.html"><span>Águilas</span><span class="mono" style="color:var(--cheap);">10 est.</span></a><a class="muni-link" href="alhama-de-murcia.html"><span>Alhama De Murcia</span><span class="mono" style="color:var(--cheap);">10 est.</span></a><a class="muni-link" href="jumilla.html"><span>Jumilla</span><span class="mono" style="color:var(--cheap);">9 est.</span></a></div></section>
 </main>
-<footer><div class="wrap">GasolineraHoy · Datos oficiales MITECO (02/12/2026 9:03:08). <a href="../index.html">Buscador nacional</a><div class="gh-footer-links" style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:10px;"><a href="../aviso-legal.html">Aviso Legal</a><a href="../privacidad.html">Privacidad</a><a href="../cookies.html">Cookies</a><a href="../contacto.html">Contacto</a></div></div></footer>
-<div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos cookies técnicas y de analítica/AdSense para mejorar tu experiencia. <a href="../cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
-<script src="../assets/app.js?v=20261203v3"></script>
+<footer><div class="wrap">GasolineraHoy España · Fuente oficial: Ministerio para la Transición Ecológica y el Reto Demográfico (MITERD, 06/12/2026 7:37:29).<div class="gh-footer-links"><a href="../sobre-nosotros.html">Sobre nosotros</a><a href="../contacto.html">Contacto</a><a href="../aviso-legal.html">Aviso Legal</a><a href="../privacidad.html">Privacidad</a><a href="../cookies.html">Cookies</a></div></div></footer>
+<div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos almacenamiento local técnico y cookies publicitarias de terceros (Google AdSense) si las aceptas. <a href="../cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
+<script src="../assets/app.js?v=20261206v1"></script>
 </body></html>

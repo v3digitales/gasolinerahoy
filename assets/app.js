@@ -1,17 +1,86 @@
 (function () {
   var fuelKey = 'g95';
   var litros = 50;
+  var only24h = false;
 
   var fuelBtns = document.querySelectorAll('.fuel-btn');
+  var filter24Btn = document.getElementById('filter-24h');
   var litrosInput = document.getElementById('calc-litros');
   var searchInput = document.getElementById('search-muni');
   var searchBox = document.getElementById('search-results-box');
+  var nearMeBtn = document.getElementById('btn-near-me');
+  var nearMeStatus = document.getElementById('near-me-status');
+
+  var isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) ||
+    (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  if (isIOS) {
+    var mapLinks = document.querySelectorAll('a.btn-maps[data-apple-href]');
+    for (var mIdx = 0; mIdx < mapLinks.length; mIdx++) {
+      var appleHref = mapLinks[mIdx].getAttribute('data-apple-href');
+      if (appleHref) mapLinks[mIdx].setAttribute('href', appleHref);
+    }
+    document.addEventListener('click', function (ev) {
+      var link = ev.target && ev.target.closest ? ev.target.closest('a.btn-maps[data-apple-href]') : null;
+      if (link) {
+        var ah = link.getAttribute('data-apple-href');
+        if (ah) link.setAttribute('href', ah);
+      }
+    });
+  }
 
   function fmt(v) {
     return Number(v).toFixed(3).replace('.', ',');
   }
   function fmtEur(v) {
     return Number(v).toFixed(2).replace('.', ',') + ' €';
+  }
+
+  function actualizarResumenLocal() {
+    var block = document.getElementById('local-summary-block');
+    if (!block) return;
+    var statsRaw = block.getAttribute('data-stats');
+    if (!statsRaw) return;
+    try {
+      var stats = JSON.parse(statsRaw);
+      var f = stats[fuelKey] || stats.g95;
+      if (!f) return;
+      var litrosEls = document.querySelectorAll('.js-litros-txt');
+      for (var i = 0; i < litrosEls.length; i++) litrosEls[i].textContent = String(litros);
+
+      var compVal = document.getElementById('local-comp-val');
+      var compDet = document.getElementById('local-comp-detail');
+      if (compVal && f.avg > 0 && f.nac > 0) {
+        var diffAvg = f.avg - f.nac;
+        var pct = (diffAvg / f.nac) * 100;
+        var sign = diffAvg > 0 ? '+' : '';
+        compVal.textContent = sign + fmt(diffAvg) + ' €/L';
+        compVal.style.color = diffAvg <= 0 ? 'var(--cheap)' : 'var(--high)';
+        if (compDet) {
+          var relTxt = diffAvg <= 0 ? 'más barata' : 'más cara';
+          compDet.textContent = 'Media local (' + fmt(f.avg) + ' €/L) frente a la media nacional (' + fmt(f.nac) + ' €/L): un ' + Math.abs(pct).toFixed(1).replace('.', ',') + '% ' + relTxt + '.';
+        }
+      }
+
+      var saveVal = document.getElementById('local-save-val');
+      var saveDet = document.getElementById('local-save-detail');
+      if (saveVal && f.min > 0 && f.nac > 0) {
+        var saveNac = (f.nac - f.min) * litros;
+        var saveSpread = (f.max - f.min) * litros;
+        if (saveNac >= 0) {
+          saveVal.textContent = fmtEur(saveNac);
+          saveVal.style.color = 'var(--cheap)';
+          if (saveDet) {
+            saveDet.textContent = 'En la estación más económica (' + fmt(f.min) + ' €/L) ahorras ' + fmtEur(saveNac) + ' vs la media nacional y hasta ' + fmtEur(saveSpread) + ' frente a la más cara local (' + fmt(f.max) + ' €/L).';
+          }
+        } else {
+          saveVal.textContent = '+' + fmtEur(Math.abs(saveNac));
+          saveVal.style.color = 'var(--mid)';
+          if (saveDet) {
+            saveDet.textContent = 'La más barata (' + fmt(f.min) + ' €/L) está ' + fmtEur(Math.abs(saveNac)) + ' sobre la media nacional, pero ahorras ' + fmtEur(saveSpread) + ' frente a la más cara local (' + fmt(f.max) + ' €/L).';
+          }
+        }
+      }
+    } catch (e) {}
   }
 
   function actualizarTarjetas() {
@@ -22,13 +91,16 @@
 
     var mediaEl = document.getElementById('media-ref');
     var mediaRef = mediaEl ? parseFloat(mediaEl.dataset[fuelKey] || '0') : 0;
+    var visibleCount = 0;
 
     arr.forEach(function (card) {
       var p = parseFloat(card.dataset[fuelKey] || '0');
+      var is24 = card.dataset['24h'] === '1';
       var priceEl = card.querySelector('.price-val');
       var diffEl = card.querySelector('.diff-badge');
-      if (p > 0) {
+      if (p > 0 && (!only24h || is24)) {
         card.style.display = '';
+        visibleCount++;
         if (priceEl) priceEl.textContent = fmt(p) + ' €/L';
         if (diffEl && mediaRef > 0) {
           var diff = p - mediaRef;
@@ -56,8 +128,15 @@
     });
     arr.forEach(function (c) { container.appendChild(c); });
 
+    var emptyMsg = document.getElementById('no-24h-msg');
+    if (emptyMsg) {
+      emptyMsg.hidden = visibleCount > 0;
+    }
+
     var mediaValEl = document.getElementById('kpi-media-val');
     if (mediaValEl && mediaRef > 0) mediaValEl.textContent = fmt(mediaRef) + ' €/L';
+
+    actualizarResumenLocal();
   }
 
   fuelBtns.forEach(function (btn) {
@@ -70,6 +149,15 @@
     });
   });
 
+  if (filter24Btn) {
+    filter24Btn.addEventListener('click', function () {
+      only24h = !only24h;
+      filter24Btn.classList.toggle('active', only24h);
+      filter24Btn.setAttribute('aria-pressed', only24h ? 'true' : 'false');
+      actualizarTarjetas();
+    });
+  }
+
   if (litrosInput) {
     litrosInput.addEventListener('input', function () {
       var v = parseFloat(litrosInput.value || '50');
@@ -78,19 +166,41 @@
     });
   }
 
-  if (searchInput && searchBox) {
-    var indice = null;
-    fetch('data/indice_municipios.json')
+  var indiceMunis = null;
+  var indiceProvs = null;
+
+  function haversineKm(lat1, lon1, lat2, lon2) {
+    var R = 6371;
+    var dLat = (lat2 - lat1) * Math.PI / 180;
+    var dLon = (lon2 - lon1) * Math.PI / 180;
+    var a = Math.sin(dLat / 2) * Math.sin(dLat / 2) +
+      Math.cos(lat1 * Math.PI / 180) * Math.cos(lat2 * Math.PI / 180) *
+      Math.sin(dLon / 2) * Math.sin(dLon / 2);
+    return R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+  }
+
+  function loadIndices() {
+    var p1 = indiceMunis ? Promise.resolve(indiceMunis) : fetch('data/indice_municipios.json')
       .then(function (r) { return r.json(); })
-      .then(function (data) { indice = data; renderSearch(); })
+      .then(function (data) { indiceMunis = data; return data; });
+    var p2 = indiceProvs ? Promise.resolve(indiceProvs) : fetch('data/indice_provincias.json')
+      .then(function (r) { return r.json(); })
+      .then(function (data) { indiceProvs = data; return data; })
+      .catch(function () { return []; });
+    return Promise.all([p1, p2]);
+  }
+
+  if (searchInput && searchBox) {
+    loadIndices()
+      .then(function () { renderSearch(); })
       .catch(function () {});
 
     function renderSearch() {
-      if (!indice) return;
+      if (!indiceMunis) return;
       var q = (searchInput.value || '').toLowerCase().trim();
       var matches = [];
-      for (var i = 0; i < indice.length; i++) {
-        var m = indice[i];
+      for (var i = 0; i < indiceMunis.length; i++) {
+        var m = indiceMunis[i];
         if (!q || m.n.toLowerCase().indexOf(q) !== -1 || m.p.toLowerCase().indexOf(q) !== -1 || m.cp.indexOf(q) !== -1) {
           if (m[fuelKey] > 0) matches.push(m);
         }
@@ -109,6 +219,96 @@
     }
     window._renderSearch = renderSearch;
     searchInput.addEventListener('input', renderSearch);
+  }
+
+  if (nearMeBtn) {
+    nearMeBtn.addEventListener('click', function () {
+      if (!navigator.geolocation) {
+        if (nearMeStatus) {
+          nearMeStatus.hidden = false;
+          nearMeStatus.textContent = 'Tu navegador no permite geolocalización. Busca tu municipio o provincia arriba.';
+        }
+        return;
+      }
+      nearMeBtn.disabled = true;
+      if (nearMeStatus) {
+        nearMeStatus.hidden = false;
+        nearMeStatus.textContent = 'Detectando tu ubicación para encontrar las gasolineras más baratas...';
+      }
+      navigator.geolocation.getCurrentPosition(
+        function (pos) {
+          var uLat = pos.coords.latitude;
+          var uLon = pos.coords.longitude;
+          loadIndices().then(function (res) {
+            var munis = res[0] || [];
+            var provs = res[1] || [];
+            var bestM = null;
+            var bestMDist = Infinity;
+            for (var i = 0; i < munis.length; i++) {
+              var m = munis[i];
+              if (typeof m.lat === 'number' && typeof m.lon === 'number') {
+                var d = haversineKm(uLat, uLon, m.lat, m.lon);
+                if (d < bestMDist) { bestMDist = d; bestM = m; }
+              }
+            }
+            var bestP = null;
+            var bestPDist = Infinity;
+            for (var j = 0; j < provs.length; j++) {
+              var p = provs[j];
+              if (typeof p.lat === 'number' && typeof p.lon === 'number') {
+                var dp = haversineKm(uLat, uLon, p.lat, p.lon);
+                if (dp < bestPDist) { bestPDist = dp; bestP = p; }
+              }
+            }
+            if (bestM && bestMDist <= 25) {
+              if (nearMeStatus) nearMeStatus.textContent = 'Localidad detectada: ' + bestM.n + ' (' + bestM.p + '). Abriendo ranking...';
+              window.location.href = 'municipio/' + bestM.s + '.html';
+            } else if (bestP) {
+              if (nearMeStatus) nearMeStatus.textContent = 'Provincia detectada: ' + bestP.n + '. Abriendo ranking provincial...';
+              window.location.href = 'provincia/' + bestP.s + '.html';
+            } else if (bestM) {
+              window.location.href = 'municipio/' + bestM.s + '.html';
+            } else {
+              nearMeBtn.disabled = false;
+              if (nearMeStatus) nearMeStatus.textContent = 'No se pudo localizar un municipio cercano. Usa el buscador manual.';
+            }
+          }).catch(function () {
+            nearMeBtn.disabled = false;
+            if (nearMeStatus) nearMeStatus.textContent = 'Error cargando el índice de municipios. Inténtalo de nuevo.';
+          });
+        },
+        function (err) {
+          nearMeBtn.disabled = false;
+          if (nearMeStatus) {
+            nearMeStatus.hidden = false;
+            nearMeStatus.textContent = err && err.code === 1
+              ? 'Permiso de ubicación denegado. Puedes buscar tu municipio o código postal manualmente.'
+              : 'No pudimos obtener tu ubicación en este momento. Usa el buscador manual.';
+          }
+        },
+        { enableHighAccuracy: false, timeout: 10000, maximumAge: 300000 }
+      );
+    });
+  }
+
+  var contactForm = document.getElementById('ghContactForm');
+  if (contactForm) {
+    contactForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var nombre = (document.getElementById('c-nombre').value || '').trim();
+      var email = (document.getElementById('c-email').value || '').trim();
+      var asunto = (document.getElementById('c-asunto').value || 'Consulta GasolineraHoy').trim();
+      var mensaje = (document.getElementById('c-mensaje').value || '').trim();
+      var fb = document.getElementById('c-feedback');
+      var body = 'Nombre: ' + nombre + '\nCorreo: ' + email + '\n\n' + mensaje;
+      var mailto = 'mailto:contacto@gasolinashoy.com?subject=' + encodeURIComponent('[GasolineraHoy] ' + asunto) + '&body=' + encodeURIComponent(body);
+      window.location.href = mailto;
+      if (fb) {
+        fb.hidden = false;
+        fb.textContent = 'Se ha abierto tu cliente de correo para enviar la consulta a contacto@gasolinashoy.com. Si no se abrió, escríbenos directamente a esa dirección.';
+      }
+      contactForm.reset();
+    });
   }
 
   actualizarTarjetas();
@@ -271,5 +471,20 @@
     localStorage.setItem('gh_cookie_consent', val);
     var cb = document.getElementById('ghCookieBanner');
     if (cb) cb.hidden = true;
+    var st = document.getElementById('cookie-consent-status');
+    if (st) st.textContent = val === 'accepted' ? 'Cookies publicitarias y analíticas aceptadas.' : 'Solo cookies técnicas esenciales activas.';
   };
+  window.openGhCookieBanner = function () {
+    var cb = document.getElementById('ghCookieBanner');
+    if (cb) cb.hidden = false;
+  };
+  var consentStatusEl = document.getElementById('cookie-consent-status');
+  if (consentStatusEl) {
+    var curConsent = localStorage.getItem('gh_cookie_consent');
+    consentStatusEl.textContent = curConsent === 'accepted'
+      ? 'Estado actual: cookies publicitarias y analíticas aceptadas.'
+      : curConsent === 'rejected'
+        ? 'Estado actual: solo cookies técnicas esenciales.'
+        : 'Estado actual: pendiente de selección.';
+  }
 })();

@@ -4,20 +4,20 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Gasolineras baratas en Murcia (Murcia) hoy</title>
-  <meta name="description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Murcia. Direcciones, horarios, comparativa provincial y ruta en Google Maps.">
+  <meta name="description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Murcia. Direcciones, horarios, comparativa provincial y ruta directa GPS.">
   <link rel="canonical" href="https://gasolinashoy.com/municipio/murcia.html">
   <meta property="og:locale" content="es_ES">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Gasolineras baratas en Murcia (Murcia) hoy">
-  <meta property="og:description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Murcia. Direcciones, horarios, comparativa provincial y ruta en Google Maps.">
+  <meta property="og:description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Murcia. Direcciones, horarios, comparativa provincial y ruta directa GPS.">
   <meta property="og:url" content="https://gasolinashoy.com/municipio/murcia.html">
   <meta property="og:site_name" content="GasolineraHoy España">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/style.css?v=20261203v3">
+  <link rel="stylesheet" href="../assets/style.css?v=20261206v1">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://gasolinashoy.com/"}, {"@type": "ListItem", "position": 2, "name": "Murcia", "item": "https://gasolinashoy.com/provincia/murcia.html"}, {"@type": "ListItem", "position": 3, "name": "Murcia", "item": "https://gasolinashoy.com/municipio/murcia.html"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuál es la gasolinera más barata en Murcia hoy?", "acceptedAnswer": {"@type": "Answer", "text": "Según el último boletín oficial (02/12/2026 9:03:08), la estación más económica de Murcia es REPSOL BUTANO en Agregado Naranjo, S/N."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuál es la gasolinera más barata en Murcia hoy?", "acceptedAnswer": {"@type": "Answer", "text": "Según el boletín oficial del MITERD (06/12/2026 7:37:29), la estación más barata de Murcia es CAMPSA EXPRESS, ubicada en Pg Indtrl.Oeste S.Gines Parc., 29 (Murcia), con Gasolina 95 E5 a 1,265 €/L y horario L-D: 24H."}}, {"@type": "Question", "name": "¿Cuánto se ahorra al llenar un depósito de 50 litros en Murcia frente a la media nacional?", "acceptedAnswer": {"@type": "Answer", "text": "Repostando Gasolina 95 E5 en la estación más económica de Murcia (1,265 €/L frente a la media nacional de 1,464 €/L), ahorras 9,95 € en un depósito de 50 litros. Entre la estación más barata y la más cara de la zona (1,699 €/L) la diferencia alcanza 21,70 €."}}, {"@type": "Question", "name": "¿Cuántas gasolineras 24 horas hay en Murcia?", "acceptedAnswer": {"@type": "Answer", "text": "En Murcia hay 45 estaciones de servicio abiertas 24 horas de un total de 106 gasolineras activas. La opción 24h más económica es CAMPSA EXPRESS (Pg Indtrl.Oeste S.Gines Parc., 29) a 1,265 €/L en Gasolina 95 E5."}}]}</script>
 
 </head>
 <body>
@@ -39,13 +39,14 @@
   <nav class="breadcrumbs"><a href="../index.html">España</a> / <a href="../provincia/murcia.html">Murcia</a> / <span>Murcia</span></nav>
   <section class="hero" style="padding-top:12px;">
     <h1>Gasolineras más baratas en Murcia</h1>
-    <p class="lead">Comparativa en tiempo real frente a la media de Murcia (02/12/2026 9:03:08).</p>
-    <div id="media-ref" data-g95="1.461" data-gasoleo="1.684" data-g98="1.641" data-glp="1.098"></div>
+    <p class="lead">Comparativa en tiempo real frente a la media de Murcia (06/12/2026 7:37:29).</p>
+    <div id="media-ref" data-g95="1.446" data-gasoleo="1.666" data-g98="1.628" data-glp="1.096"></div>
   <div class="fuel-tabs" role="tablist" aria-label="Seleccionar carburante">
     <button type="button" class="fuel-btn active" data-fuel="g95">Gasolina 95 E5</button>
     <button type="button" class="fuel-btn" data-fuel="gasoleo">Gasóleo A</button>
     <button type="button" class="fuel-btn" data-fuel="g98">Gasolina 98 E5</button>
     <button type="button" class="fuel-btn" data-fuel="glp">GLP (Autogás)</button>
+    <button type="button" id="filter-24h" class="filter-24h-btn" aria-pressed="false">🕒 Solo 24h</button>
   </div>
   <div class="controls-panel" style="grid-template-columns: 1fr; max-width:340px;">
     
@@ -55,15 +56,15 @@
     </div>
   </div>
     <div class="kpi-strip">
-      <div class="kpi"><div class="lbl">Media Murcia</div><div class="val mono" id="kpi-media-val">1,461 €/L</div></div>
-      <div class="kpi"><div class="lbl">Estaciones en Murcia</div><div class="val mono">108</div></div>
-      <div class="kpi"><div class="lbl">Media nacional 95</div><div class="val mono">1,475 €/L</div></div>
-      <div class="kpi"><div class="lbl">Media nacional Diésel</div><div class="val mono">1,707 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media Murcia</div><div class="val mono" id="kpi-media-val">1,446 €/L</div></div>
+      <div class="kpi"><div class="lbl">Estaciones en Murcia</div><div class="val mono">106</div></div>
+      <div class="kpi"><div class="lbl">Media nacional 95</div><div class="val mono">1,464 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media nacional Diésel</div><div class="val mono">1,693 €/L</div></div>
     </div>
   </section>
   <section style="margin-top:20px;">
     <h2>Estaciones ordenadas por precio</h2>
-    <div class="stations-list"><article class="station-card" data-g95="0.000" data-gasoleo="0.000" data-g98="0.000" data-glp="1.145">
+    <div class="stations-list"><article class="station-card" data-ideess="12560" data-24h="0" data-g95="0.000" data-gasoleo="0.000" data-g98="0.000" data-glp="1.145">
   <div>
     <div class="station-brand">REPSOL BUTANO</div>
     <div class="station-addr">Agregado Naranjo, S/N · 30011 Murcia (Murcia)</div>
@@ -76,26 +77,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,145 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,316 €/L · Ahorras 15,80 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.973611,-1.116833" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,301 €/L · Ahorras 15,05 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.973611,-1.116833" data-apple-href="https://maps.apple.com/?daddr=37.973611,-1.116833&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.259" data-gasoleo="1.499" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">V2 GASOLINERAS</div>
-    <div class="station-addr">Carretera E-1 Km. 5,500 · 30833 Murcia (Murcia)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 06:00-22:00</span>
-      <span>95: <strong class="mono">1,259</strong></span>
-      <span>Diésel: <strong class="mono">1,499</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,259 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,202 €/L · Ahorras 10,10 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.940833,-1.199722" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.265" data-gasoleo="1.515" data-g98="1.425" data-glp="0.000">
+</article><article class="station-card" data-ideess="2136" data-24h="1" data-g95="1.265" data-gasoleo="1.515" data-g98="1.425" data-glp="0.000">
   <div>
     <div class="station-brand">CAMPSA EXPRESS</div>
     <div class="station-addr">Pg Indtrl.Oeste S.Gines Parc., 29 · 30120 Murcia (Murcia)</div>
@@ -108,10 +93,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,265 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,196 €/L · Ahorras 9,80 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.952639,-1.183306" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,181 €/L · Ahorras 9,05 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.952639,-1.183306" data-apple-href="https://maps.apple.com/?daddr=37.952639,-1.183306&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.265" data-gasoleo="1.515" data-g98="1.425" data-glp="0.000">
+</article><article class="station-card" data-ideess="2178" data-24h="1" data-g95="1.265" data-gasoleo="1.515" data-g98="1.425" data-glp="0.000">
   <div>
     <div class="station-brand">CAMPSA EXPRESS</div>
     <div class="station-addr">Carretera Mu603 Km. 2 · 30120 Murcia (Murcia)</div>
@@ -124,26 +109,58 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,265 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,196 €/L · Ahorras 9,80 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.936639,-1.184222" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,181 €/L · Ahorras 9,05 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.936639,-1.184222" data-apple-href="https://maps.apple.com/?daddr=37.936639,-1.184222&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.276" data-gasoleo="1.526" data-g98="1.404" data-glp="0.000">
+</article><article class="station-card" data-ideess="16101" data-24h="1" data-g95="1.297" data-gasoleo="1.497" data-g98="0.000" data-glp="0.000">
   <div>
-    <div class="station-brand">FROET-GAS</div>
-    <div class="station-addr">Avenida Fuente Alamo, 1 · 30169 Murcia (Murcia)</div>
+    <div class="station-brand">BALLENOIL</div>
+    <div class="station-addr">Camino Almendros  En  Esparragal, 2 · 30163 Murcia (Murcia)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,276</strong></span>
-      <span>Diésel: <strong class="mono">1,526</strong></span>
-      <span>98: <strong class="mono">1,404</strong></span>
+      <span>95: <strong class="mono">1,297</strong></span>
+      <span>Diésel: <strong class="mono">1,497</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,276 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,185 €/L · Ahorras 9,25 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.945778,-1.194639" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,297 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,149 €/L · Ahorras 7,45 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.045917,-1.109861" data-apple-href="https://maps.apple.com/?daddr=38.045917,-1.109861&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.297" data-gasoleo="1.557" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="13634" data-24h="1" data-g95="1.297" data-gasoleo="1.497" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">PETROPRIX</div>
+    <div class="station-addr">Avenida Alicante, S/N · 30163 Murcia (Murcia)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,297</strong></span>
+      <span>Diésel: <strong class="mono">1,497</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,297 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,149 €/L · Ahorras 7,45 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.047139,-1.086639" data-apple-href="https://maps.apple.com/?daddr=38.047139,-1.086639&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="15636" data-24h="1" data-g95="1.297" data-gasoleo="1.497" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">E.S. MONTEAGUDO</div>
+    <div class="station-addr">Calle Vereda De La Cueva, 4 · 30160 Murcia (Murcia)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,297</strong></span>
+      <span>Diésel: <strong class="mono">1,497</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,297 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,149 €/L · Ahorras 7,45 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.025889,-1.090000" data-apple-href="https://maps.apple.com/?daddr=38.025889,-1.090000&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="9812" data-24h="0" data-g95="1.297" data-gasoleo="1.557" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">TRANSGALLEGO LOGISTIC SL</div>
     <div class="station-addr">Avda Fco Salzillo Parc 26/12-C · 30169 Murcia (Murcia)</div>
@@ -156,10 +173,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,297 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,164 €/L · Ahorras 8,20 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.950667,-1.188028" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,149 €/L · Ahorras 7,45 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.950667,-1.188028" data-apple-href="https://maps.apple.com/?daddr=37.950667,-1.188028&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.298" data-gasoleo="1.498" data-g98="1.479" data-glp="0.000">
+</article><article class="station-card" data-ideess="4271" data-24h="1" data-g95="1.298" data-gasoleo="1.498" data-g98="1.479" data-glp="0.000">
   <div>
     <div class="station-brand">PARA Y SIGUE</div>
     <div class="station-addr">Carretera Alicante Km. 6 · 30160 Murcia (Murcia)</div>
@@ -172,10 +189,26 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,298 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,163 €/L · Ahorras 8,15 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.016778,-1.098639" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,148 €/L · Ahorras 7,40 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.016778,-1.098639" data-apple-href="https://maps.apple.com/?daddr=38.016778,-1.098639&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.299" data-gasoleo="1.499" data-g98="1.699" data-glp="0.000">
+</article><article class="station-card" data-ideess="16167" data-24h="1" data-g95="1.299" data-gasoleo="1.499" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">BALLENOIL</div>
+    <div class="station-addr">Calle San Isidro - Esq. Ctra. Alicante, 57 · 30007 Murcia (Murcia)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,299</strong></span>
+      <span>Diésel: <strong class="mono">1,499</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,299 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,147 €/L · Ahorras 7,35 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.995889,-1.115417" data-apple-href="https://maps.apple.com/?daddr=37.995889,-1.115417&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="14404" data-24h="0" data-g95="1.299" data-gasoleo="1.499" data-g98="1.699" data-glp="0.000">
   <div>
     <div class="station-brand">V2 GASOLINERAS</div>
     <div class="station-addr">Avenida Miguel Indurain, 85 · 30007 Murcia (Murcia)</div>
@@ -188,10 +221,26 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,299 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,162 €/L · Ahorras 8,10 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.997194,-1.112778" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,147 €/L · Ahorras 7,35 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.997194,-1.112778" data-apple-href="https://maps.apple.com/?daddr=37.997194,-1.112778&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.299" data-gasoleo="1.559" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="16265" data-24h="1" data-g95="1.299" data-gasoleo="1.499" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">PLENERGY</div>
+    <div class="station-addr">Avenida Marina Española, S/N · 30007 Murcia (Murcia)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,299</strong></span>
+      <span>Diésel: <strong class="mono">1,499</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,299 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,147 €/L · Ahorras 7,35 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.998361,-1.115083" data-apple-href="https://maps.apple.com/?daddr=37.998361,-1.115083&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="11236" data-24h="1" data-g95="1.299" data-gasoleo="1.559" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">E.LECLERC INFANTE</div>
     <div class="station-addr">Av. Juana Jugan, 26 (Cruce Av. Miguel Indurain) · 30006 Murcia (Murcia)</div>
@@ -204,10 +253,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,299 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,162 €/L · Ahorras 8,10 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.989667,-1.111000" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,147 €/L · Ahorras 7,35 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.989667,-1.111000" data-apple-href="https://maps.apple.com/?daddr=37.989667,-1.111000&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.299" data-gasoleo="1.499" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="13866" data-24h="1" data-g95="1.299" data-gasoleo="1.499" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">GASEXPRESS</div>
     <div class="station-addr">Avenida Victor Garrigos  En  Churra, 29 · 30110 Murcia (Murcia)</div>
@@ -220,10 +269,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,299 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,162 €/L · Ahorras 8,10 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.030389,-1.145500" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,147 €/L · Ahorras 7,35 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.030389,-1.145500" data-apple-href="https://maps.apple.com/?daddr=38.030389,-1.145500&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.299" data-gasoleo="1.499" data-g98="1.699" data-glp="0.000">
+</article><article class="station-card" data-ideess="11835" data-24h="0" data-g95="1.299" data-gasoleo="1.499" data-g98="1.699" data-glp="0.000">
   <div>
     <div class="station-brand">THADER I</div>
     <div class="station-addr">Parque Empresarial Thader, 18 · 30110 Murcia (Murcia)</div>
@@ -236,10 +285,42 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,299 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,162 €/L · Ahorras 8,10 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.031000,-1.145889" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,147 €/L · Ahorras 7,35 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.031000,-1.145889" data-apple-href="https://maps.apple.com/?daddr=38.031000,-1.145889&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.299" data-gasoleo="1.559" data-g98="1.399" data-glp="0.000">
+</article><article class="station-card" data-ideess="13668" data-24h="0" data-g95="1.299" data-gasoleo="1.499" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">V2 GASOLINERAS</div>
+    <div class="station-addr">Carretera E-1 Km. 5,500 · 30833 Murcia (Murcia)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 06:00-22:00</span>
+      <span>95: <strong class="mono">1,299</strong></span>
+      <span>Diésel: <strong class="mono">1,499</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,299 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,147 €/L · Ahorras 7,35 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.940833,-1.199722" data-apple-href="https://maps.apple.com/?daddr=37.940833,-1.199722&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="4182" data-24h="1" data-g95="1.299" data-gasoleo="1.499" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">PLENERGY</div>
+    <div class="station-addr">Avenida Region Murciana, 142 · 30011 Murcia (Murcia)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,299</strong></span>
+      <span>Diésel: <strong class="mono">1,499</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,299 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,147 €/L · Ahorras 7,35 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.982083,-1.098861" data-apple-href="https://maps.apple.com/?daddr=37.982083,-1.098861&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="11858" data-24h="1" data-g95="1.299" data-gasoleo="1.559" data-g98="1.399" data-glp="0.000">
   <div>
     <div class="station-brand">E.LECLERC HIPERMERCADO</div>
     <div class="station-addr">Calle Río Seco, 99 · 30835 Murcia (Murcia)</div>
@@ -252,10 +333,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,299 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,162 €/L · Ahorras 8,10 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.956667,-1.216778" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,147 €/L · Ahorras 7,35 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.956667,-1.216778" data-apple-href="https://maps.apple.com/?daddr=37.956667,-1.216778&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.299" data-gasoleo="1.529" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="16158" data-24h="1" data-g95="1.299" data-gasoleo="1.529" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">REPOSTANDO</div>
     <div class="station-addr">Calle Lorca,, 24 · 30120 Murcia (Murcia)</div>
@@ -268,286 +349,233 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,299 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,162 €/L · Ahorras 8,10 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.942861,-1.163722" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,147 €/L · Ahorras 7,35 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.942861,-1.163722" data-apple-href="https://maps.apple.com/?daddr=37.942861,-1.163722&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.319" data-gasoleo="1.539" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">BALLENOIL</div>
-    <div class="station-addr">Calle San Isidro - Esq. Ctra. Alicante, 57 · 30007 Murcia (Murcia)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,319</strong></span>
-      <span>Diésel: <strong class="mono">1,539</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,319 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,142 €/L · Ahorras 7,10 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.995889,-1.115417" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.319" data-gasoleo="1.539" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">PLENERGY</div>
-    <div class="station-addr">Avenida Marina Española, S/N · 30007 Murcia (Murcia)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,319</strong></span>
-      <span>Diésel: <strong class="mono">1,539</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,319 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,142 €/L · Ahorras 7,10 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.998361,-1.115083" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.319" data-gasoleo="1.539" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">PLENERGY</div>
-    <div class="station-addr">Avenida Region Murciana, 142 · 30011 Murcia (Murcia)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,319</strong></span>
-      <span>Diésel: <strong class="mono">1,539</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,319 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,142 €/L · Ahorras 7,10 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.982083,-1.098861" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.320" data-gasoleo="1.540" data-g98="0.000" data-glp="1.010">
+</article><article class="station-card" data-ideess="14383" data-24h="1" data-g95="1.300" data-gasoleo="1.500" data-g98="0.000" data-glp="1.010">
   <div>
     <div class="station-brand">REPOSTAMAX</div>
     <div class="station-addr">Carretera Alicante Km. 155 · 30007 Murcia (Murcia)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,320</strong></span>
-      <span>Diésel: <strong class="mono">1,540</strong></span>
+      <span>95: <strong class="mono">1,300</strong></span>
+      <span>Diésel: <strong class="mono">1,500</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,320 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,141 €/L · Ahorras 7,05 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.008417,-1.104917" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,300 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,146 €/L · Ahorras 7,30 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.008417,-1.104917" data-apple-href="https://maps.apple.com/?daddr=38.008417,-1.104917&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.327" data-gasoleo="1.537" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="11925" data-24h="1" data-g95="1.309" data-gasoleo="1.519" data-g98="1.389" data-glp="0.000">
   <div>
-    <div class="station-brand">BALLENOIL</div>
-    <div class="station-addr">Camino Almendros  En  Esparragal, 2 · 30163 Murcia (Murcia)</div>
+    <div class="station-brand">FROET-GAS</div>
+    <div class="station-addr">Avenida Fuente Alamo, 1 · 30169 Murcia (Murcia)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,327</strong></span>
-      <span>Diésel: <strong class="mono">1,537</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
+      <span>95: <strong class="mono">1,309</strong></span>
+      <span>Diésel: <strong class="mono">1,519</strong></span>
+      <span>98: <strong class="mono">1,389</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,327 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,134 €/L · Ahorras 6,70 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.045917,-1.109861" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,309 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,137 €/L · Ahorras 6,85 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.945778,-1.194639" data-apple-href="https://maps.apple.com/?daddr=37.945778,-1.194639&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.327" data-gasoleo="1.537" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">PETROPRIX</div>
-    <div class="station-addr">Avenida Alicante, S/N · 30163 Murcia (Murcia)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,327</strong></span>
-      <span>Diésel: <strong class="mono">1,537</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,327 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,134 €/L · Ahorras 6,70 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.047139,-1.086639" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.328" data-gasoleo="1.538" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">E.S. MONTEAGUDO</div>
-    <div class="station-addr">Calle Vereda De La Cueva, 4 · 30160 Murcia (Murcia)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,328</strong></span>
-      <span>Diésel: <strong class="mono">1,538</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,328 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,133 €/L · Ahorras 6,65 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.025889,-1.090000" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.346" data-gasoleo="1.566" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="11899" data-24h="0" data-g95="1.326" data-gasoleo="1.526" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">VALEROIL</div>
     <div class="station-addr">Carretera E-1 Km. 1 · 30010 Murcia (Murcia)</div>
     <div class="station-meta">
       <span>Horario: L: 07:00-22:30</span>
-      <span>95: <strong class="mono">1,346</strong></span>
-      <span>Diésel: <strong class="mono">1,566</strong></span>
+      <span>95: <strong class="mono">1,326</strong></span>
+      <span>Diésel: <strong class="mono">1,526</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,346 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,115 €/L · Ahorras 5,75 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.971000,-1.148778" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,326 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,120 €/L · Ahorras 6,00 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.971000,-1.148778" data-apple-href="https://maps.apple.com/?daddr=37.971000,-1.148778&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.349" data-gasoleo="1.569" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">PLENERGY</div>
-    <div class="station-addr">Calle Alcaina  En  Era Alta, 22 · 30100 Murcia (Murcia)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,349</strong></span>
-      <span>Diésel: <strong class="mono">1,569</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,349 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,112 €/L · Ahorras 5,60 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.024222,-1.162639" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.349" data-gasoleo="1.569" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="16454" data-24h="1" data-g95="1.329" data-gasoleo="1.529" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">PLENERGY</div>
     <div class="station-addr">Senda De Granada, 10 · 30100 Murcia (Murcia)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,349</strong></span>
-      <span>Diésel: <strong class="mono">1,569</strong></span>
+      <span>95: <strong class="mono">1,329</strong></span>
+      <span>Diésel: <strong class="mono">1,529</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,349 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,112 €/L · Ahorras 5,60 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.002611,-1.148639" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,329 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,117 €/L · Ahorras 5,85 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.002611,-1.148639" data-apple-href="https://maps.apple.com/?daddr=38.002611,-1.148639&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.349" data-gasoleo="1.569" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="14854" data-24h="1" data-g95="1.329" data-gasoleo="1.529" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">PLENERGY</div>
+    <div class="station-addr">Calle Alcaina  En  Era Alta, 22 · 30100 Murcia (Murcia)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,329</strong></span>
+      <span>Diésel: <strong class="mono">1,529</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,329 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,117 €/L · Ahorras 5,85 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.024222,-1.162639" data-apple-href="https://maps.apple.com/?daddr=38.024222,-1.162639&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="15817" data-24h="1" data-g95="1.329" data-gasoleo="1.529" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">PLENERGY</div>
     <div class="station-addr">Avenida De El Palmar, 54 · 30010 Murcia (Murcia)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,349</strong></span>
-      <span>Diésel: <strong class="mono">1,569</strong></span>
+      <span>95: <strong class="mono">1,329</strong></span>
+      <span>Diésel: <strong class="mono">1,529</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,349 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,112 €/L · Ahorras 5,60 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.969250,-1.139278" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,329 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,117 €/L · Ahorras 5,85 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.969250,-1.139278" data-apple-href="https://maps.apple.com/?daddr=37.969250,-1.139278&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.349" data-gasoleo="1.569" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="16253" data-24h="1" data-g95="1.329" data-gasoleo="1.529" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">BALLENOIL</div>
     <div class="station-addr">Avenida Don Juan De Borbon  En  Murcia, Sn · 30110 Murcia (Murcia)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,349</strong></span>
-      <span>Diésel: <strong class="mono">1,569</strong></span>
+      <span>95: <strong class="mono">1,329</strong></span>
+      <span>Diésel: <strong class="mono">1,529</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,349 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,112 €/L · Ahorras 5,60 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.018000,-1.136861" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,329 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,117 €/L · Ahorras 5,85 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.018000,-1.136861" data-apple-href="https://maps.apple.com/?daddr=38.018000,-1.136861&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.349" data-gasoleo="1.598" data-g98="1.618" data-glp="0.000">
-  <div>
-    <div class="station-brand">IBESSA</div>
-    <div class="station-addr">Carretera Mu-302 Km. 9,2 · 30120 Murcia (Murcia)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 06:00-22:00</span>
-      <span>95: <strong class="mono">1,349</strong></span>
-      <span>Diésel: <strong class="mono">1,598</strong></span>
-      <span>98: <strong class="mono">1,618</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,349 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,112 €/L · Ahorras 5,60 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.943278,-1.151333" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.349" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">GASOLEO EXPRESS (NICOLAS Y RIQUELME SL)</div>
-    <div class="station-addr">Ctra. De Mazarron (Mu-302 Km 2) · 30120 Murcia (Murcia)</div>
-    <div class="station-meta">
-      <span>Horario: L: 06:00-22:00</span>
-      <span>95: <strong class="mono">1,349</strong></span>
-      <span>Diésel: <strong class="mono">1,599</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,349 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,112 €/L · Ahorras 5,60 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.939000,-1.179000" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.349" data-gasoleo="1.569" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="15070" data-24h="1" data-g95="1.329" data-gasoleo="1.529" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">PLENERGY</div>
     <div class="station-addr">Carretera Rm-F4, Costera Sur Km. S/N · 30151 Murcia (Murcia)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,349</strong></span>
-      <span>Diésel: <strong class="mono">1,569</strong></span>
+      <span>95: <strong class="mono">1,329</strong></span>
+      <span>Diésel: <strong class="mono">1,529</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,349 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,112 €/L · Ahorras 5,60 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.946583,-1.132361" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,329 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,117 €/L · Ahorras 5,85 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.946583,-1.132361" data-apple-href="https://maps.apple.com/?daddr=37.946583,-1.132361&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.349" data-gasoleo="1.569" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="16290" data-24h="1" data-g95="1.329" data-gasoleo="1.529" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">PLENERGY</div>
     <div class="station-addr">Calle E, 2B (Barrio De Espinardo), S/N · 30009 Murcia (Murcia)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,349</strong></span>
-      <span>Diésel: <strong class="mono">1,569</strong></span>
+      <span>95: <strong class="mono">1,329</strong></span>
+      <span>Diésel: <strong class="mono">1,529</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,349 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,112 €/L · Ahorras 5,60 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.004556,-1.145056" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,329 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,117 €/L · Ahorras 5,85 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.004556,-1.145056" data-apple-href="https://maps.apple.com/?daddr=38.004556,-1.145056&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.349" data-gasoleo="1.549" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="16155" data-24h="1" data-g95="1.329" data-gasoleo="1.529" data-g98="0.000" data-glp="0.000">
   <div>
-    <div class="station-brand">V2 GASOLINERAS</div>
-    <div class="station-addr">Carretera Madrid Km. 388,200 · 30100 Murcia (Murcia)</div>
+    <div class="station-brand">BALLENOIL</div>
+    <div class="station-addr">Carretera Madrid - Parcela Ix-1.De El Puntal Km. 384 · 30100 Murcia (Murcia)</div>
     <div class="station-meta">
-      <span>Horario: L-D: 06:00-22:00</span>
-      <span>95: <strong class="mono">1,349</strong></span>
-      <span>Diésel: <strong class="mono">1,549</strong></span>
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,329</strong></span>
+      <span>Diésel: <strong class="mono">1,529</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,349 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,112 €/L · Ahorras 5,60 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.027694,-1.171028" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,329 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,117 €/L · Ahorras 5,85 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.023694,-1.162806" data-apple-href="https://maps.apple.com/?daddr=38.023694,-1.162806&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="12952" data-24h="1" data-g95="1.335" data-gasoleo="1.535" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">CAMPSA EXPRESS</div>
+    <div class="station-addr">Avenida Don Juan De Borbón., S/N · 30008 Murcia (Murcia)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,335</strong></span>
+      <span>Diésel: <strong class="mono">1,535</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,335 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,111 €/L · Ahorras 5,55 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.018278,-1.136972" data-apple-href="https://maps.apple.com/?daddr=38.018278,-1.136972&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="8483" data-24h="0" data-g95="1.339" data-gasoleo="1.549" data-g98="1.539" data-glp="0.000">
+  <div>
+    <div class="station-brand">SHELL</div>
+    <div class="station-addr">Avenida Don Juan De Borbon, S/N · 30001 Murcia (Murcia)</div>
+    <div class="station-meta">
+      <span>Horario: L-V: 08:00-13:00 y 17:00-19:00; S: 08:00-13:00</span>
+      <span>95: <strong class="mono">1,339</strong></span>
+      <span>Diésel: <strong class="mono">1,549</strong></span>
+      <span>98: <strong class="mono">1,539</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,339 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,107 €/L · Ahorras 5,35 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.019806,-1.139694" data-apple-href="https://maps.apple.com/?daddr=38.019806,-1.139694&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
 </article></div>
+    <div id="no-24h-msg" class="empty-filter-msg" hidden>No hay estaciones abiertas 24 horas con este carburante en Murcia. Pulsa de nuevo <strong>Solo 24h</strong> para ver todas las estaciones.</div>
   </section>
-  <section style="margin-top:32px;"><h2>Municipios cercanos en Murcia</h2><div class="search-results"><a class="muni-link" href="cartagena.html"><span>Cartagena</span><span class="mono" style="color:var(--cheap);">57 est.</span></a><a class="muni-link" href="lorca.html"><span>Lorca</span><span class="mono" style="color:var(--cheap);">35 est.</span></a><a class="muni-link" href="molina-de-segura.html"><span>Molina De Segura</span><span class="mono" style="color:var(--cheap);">23 est.</span></a><a class="muni-link" href="torre-pacheco.html"><span>Torre-Pacheco</span><span class="mono" style="color:var(--cheap);">18 est.</span></a><a class="muni-link" href="mazarron.html"><span>Mazarrón</span><span class="mono" style="color:var(--cheap);">14 est.</span></a><a class="muni-link" href="san-javier.html"><span>San Javier</span><span class="mono" style="color:var(--cheap);">14 est.</span></a><a class="muni-link" href="alcantarilla.html"><span>Alcantarilla</span><span class="mono" style="color:var(--cheap);">13 est.</span></a><a class="muni-link" href="caravaca-de-la-cruz.html"><span>Caravaca De La Cruz</span><span class="mono" style="color:var(--cheap);">11 est.</span></a><a class="muni-link" href="totana.html"><span>Totana</span><span class="mono" style="color:var(--cheap);">11 est.</span></a><a class="muni-link" href="aguilas.html"><span>Águilas</span><span class="mono" style="color:var(--cheap);">10 est.</span></a><a class="muni-link" href="alhama-de-murcia.html"><span>Alhama De Murcia</span><span class="mono" style="color:var(--cheap);">10 est.</span></a><a class="muni-link" href="jumilla.html"><span>Jumilla</span><span class="mono" style="color:var(--cheap);">9 est.</span></a></div></section>
+  <section id="local-summary-block" class="info-section" data-stats="{&quot;g95&quot;: {&quot;min&quot;: 1.265, &quot;max&quot;: 1.699, &quot;avg&quot;: 1.431, &quot;nac&quot;: 1.464}, &quot;gasoleo&quot;: {&quot;min&quot;: 1.497, &quot;max&quot;: 1.899, &quot;avg&quot;: 1.645, &quot;nac&quot;: 1.693}, &quot;g98&quot;: {&quot;min&quot;: 1.389, &quot;max&quot;: 1.795, &quot;avg&quot;: 1.617, &quot;nac&quot;: 1.661}, &quot;glp&quot;: {&quot;min&quot;: 1.01, &quot;max&quot;: 1.199, &quot;avg&quot;: 1.131, &quot;nac&quot;: 1.132}}">
+  <h2>Comparativa y ahorro en Murcia</h2>
+  <div class="info-grid">
+    <div class="info-card">
+      <h3>Frente a la media nacional</h3>
+      <div class="info-highlight mono" id="local-comp-val" style="color:var(--cheap);">-0,033 €/L</div>
+      <p id="local-comp-detail">Media local (1,431 €/L) frente a la media nacional (1,464 €/L): un 2,3% más barata.</p>
+    </div>
+    <div class="info-card">
+      <h3>Ahorro con depósito de <span class="js-litros-txt">50</span> L</h3>
+      <div class="info-highlight mono" id="local-save-val" style="color:var(--cheap);">9,95 €</div>
+      <p id="local-save-detail">En la estación más económica (1,265 €/L) ahorras 9,95 € vs la media nacional y hasta 21,70 € frente a la más cara local (1,699 €/L).</p>
+    </div>
+    <div class="info-card">
+      <h3>Estaciones abiertas 24 horas</h3>
+      <div class="info-highlight mono">45 de 106</div>
+      <p>De 106 estaciones registradas en Murcia. Más barata 24h: CAMPSA EXPRESS (1,265 €/L).</p>
+    </div>
+  </div>
+  <h2 style="margin-top:26px;">Preguntas frecuentes en Murcia</h2>
+  <div class="faq-grid">
+    <article class="faq-card"><h3>¿Cuál es la gasolinera más barata en Murcia hoy?</h3><p>Según el boletín oficial del MITERD (06/12/2026 7:37:29), la estación más barata de Murcia es CAMPSA EXPRESS, ubicada en Pg Indtrl.Oeste S.Gines Parc., 29 (Murcia), con Gasolina 95 E5 a 1,265 €/L y horario L-D: 24H.</p></article>
+    <article class="faq-card"><h3>¿Cuánto se ahorra al llenar un depósito de 50 litros en Murcia frente a la media nacional?</h3><p>Repostando Gasolina 95 E5 en la estación más económica de Murcia (1,265 €/L frente a la media nacional de 1,464 €/L), ahorras 9,95 € en un depósito de 50 litros. Entre la estación más barata y la más cara de la zona (1,699 €/L) la diferencia alcanza 21,70 €.</p></article>
+    <article class="faq-card"><h3>¿Cuántas gasolineras 24 horas hay en Murcia?</h3><p>En Murcia hay 45 estaciones de servicio abiertas 24 horas de un total de 106 gasolineras activas. La opción 24h más económica es CAMPSA EXPRESS (Pg Indtrl.Oeste S.Gines Parc., 29) a 1,265 €/L en Gasolina 95 E5.</p></article>
+  </div>
+</section>
+  <section style="margin-top:32px;"><h2>Municipios cercanos en Murcia</h2><div class="search-results"><a class="muni-link" href="cartagena.html"><span>Cartagena</span><span class="mono" style="color:var(--cheap);">57 est.</span></a><a class="muni-link" href="lorca.html"><span>Lorca</span><span class="mono" style="color:var(--cheap);">36 est.</span></a><a class="muni-link" href="molina-de-segura.html"><span>Molina De Segura</span><span class="mono" style="color:var(--cheap);">23 est.</span></a><a class="muni-link" href="torre-pacheco.html"><span>Torre-Pacheco</span><span class="mono" style="color:var(--cheap);">18 est.</span></a><a class="muni-link" href="mazarron.html"><span>Mazarrón</span><span class="mono" style="color:var(--cheap);">14 est.</span></a><a class="muni-link" href="san-javier.html"><span>San Javier</span><span class="mono" style="color:var(--cheap);">14 est.</span></a><a class="muni-link" href="alcantarilla.html"><span>Alcantarilla</span><span class="mono" style="color:var(--cheap);">13 est.</span></a><a class="muni-link" href="caravaca-de-la-cruz.html"><span>Caravaca De La Cruz</span><span class="mono" style="color:var(--cheap);">11 est.</span></a><a class="muni-link" href="totana.html"><span>Totana</span><span class="mono" style="color:var(--cheap);">11 est.</span></a><a class="muni-link" href="aguilas.html"><span>Águilas</span><span class="mono" style="color:var(--cheap);">10 est.</span></a><a class="muni-link" href="alhama-de-murcia.html"><span>Alhama De Murcia</span><span class="mono" style="color:var(--cheap);">10 est.</span></a><a class="muni-link" href="jumilla.html"><span>Jumilla</span><span class="mono" style="color:var(--cheap);">9 est.</span></a></div></section>
 </main>
-<footer><div class="wrap">GasolineraHoy · Datos oficiales MITECO (02/12/2026 9:03:08). <a href="../index.html">Buscador nacional</a><div class="gh-footer-links" style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:10px;"><a href="../aviso-legal.html">Aviso Legal</a><a href="../privacidad.html">Privacidad</a><a href="../cookies.html">Cookies</a><a href="../contacto.html">Contacto</a></div></div></footer>
-<div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos cookies técnicas y de analítica/AdSense para mejorar tu experiencia. <a href="../cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
-<script src="../assets/app.js?v=20261203v3"></script>
+<footer><div class="wrap">GasolineraHoy España · Fuente oficial: Ministerio para la Transición Ecológica y el Reto Demográfico (MITERD, 06/12/2026 7:37:29).<div class="gh-footer-links"><a href="../sobre-nosotros.html">Sobre nosotros</a><a href="../contacto.html">Contacto</a><a href="../aviso-legal.html">Aviso Legal</a><a href="../privacidad.html">Privacidad</a><a href="../cookies.html">Cookies</a></div></div></footer>
+<div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos almacenamiento local técnico y cookies publicitarias de terceros (Google AdSense) si las aceptas. <a href="../cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
+<script src="../assets/app.js?v=20261206v1"></script>
 </body></html>

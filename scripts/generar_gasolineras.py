@@ -6,10 +6,12 @@ import os
 import re
 import unicodedata
 from datetime import datetime
+from urllib.parse import quote_plus
 
 BASE_URL = "https://gasolinashoy.com"
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-OUT_DIR = os.environ.get("GASOLINERAHOY_OUT") or os.path.join(BASE_DIR, "dist")
+OUT_DIR = os.environ.get("GASOLINERAHOY_OUT") or os.path.dirname(BASE_DIR)
+ASSET_VER = "20261206v1"
 
 COMBUSTIBLES = [
     ("g95", "Gasolina 95 E5", "Precio Gasolina 95 E5"),
@@ -201,6 +203,190 @@ a:hover { text-decoration: underline; }
 }
 .btn-maps:hover { background: #F6B51E; border-color: #F6B51E; color: #14161B; text-decoration: none; }
 
+.search-row {
+  display: flex;
+  gap: 8px;
+  align-items: stretch;
+}
+.search-row input {
+  flex: 1;
+  min-width: 0;
+}
+.btn-near-me {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 13px;
+  border-radius: 10px;
+  border: 1.5px solid rgba(20, 22, 27, 0.18);
+  background: #F8F5EE;
+  color: #14161B;
+  font-size: 0.84rem;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background 0.18s ease, border-color 0.18s ease;
+}
+.btn-near-me:hover {
+  background: #FDEFC8;
+  border-color: #F6B51E;
+}
+.btn-near-me:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+.near-me-status {
+  margin-top: 6px;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+.near-me-status[hidden] { display: none; }
+.filter-24h-btn {
+  border: 1px solid rgba(20, 22, 27, 0.14);
+  background: #FFFFFF;
+  color: #14161B;
+  padding: 9px 15px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 0.88rem;
+  cursor: pointer;
+  transition: background 0.18s ease, border-color 0.18s ease;
+}
+.filter-24h-btn.active {
+  background: #14161B;
+  color: #F6B51E;
+  font-weight: 700;
+  border-color: #14161B;
+}
+.empty-filter-msg {
+  background: #FFFFFF;
+  border: 1px solid rgba(20, 22, 27, 0.08);
+  border-radius: 16px;
+  padding: 18px;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+.empty-filter-msg[hidden] { display: none; }
+.info-section {
+  margin-top: 30px;
+}
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-top: 12px;
+}
+@media (max-width: 860px) {
+  .info-grid { grid-template-columns: 1fr; }
+}
+.info-card {
+  background: #FFFFFF;
+  border: 1px solid rgba(20, 22, 27, 0.08);
+  border-radius: 16px;
+  padding: 18px;
+  box-shadow: 0 10px 28px -16px rgba(60, 45, 20, 0.25);
+}
+.info-card h3 {
+  font-size: 0.98rem;
+  margin: 0 0 8px;
+  color: #14161B;
+}
+.info-card p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+.info-highlight {
+  font-size: 1.32rem;
+  font-weight: 800;
+  color: #14161B;
+  margin: 4px 0 6px;
+}
+.faq-grid {
+  display: grid;
+  gap: 10px;
+  margin-top: 14px;
+}
+.faq-card {
+  background: #FFFFFF;
+  border: 1px solid rgba(20, 22, 27, 0.08);
+  border-radius: 16px;
+  padding: 16px 18px;
+  box-shadow: 0 10px 28px -16px rgba(60, 45, 20, 0.25);
+}
+.faq-card h3 {
+  font-size: 0.98rem;
+  margin: 0 0 6px;
+  color: #14161B;
+}
+.faq-card p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+.legal-card {
+  background: #FFFFFF;
+  border: 1px solid rgba(20, 22, 27, 0.08);
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 10px 28px -16px rgba(60, 45, 20, 0.25);
+}
+.legal-card h1 {
+  margin-top: 0;
+  font-size: clamp(1.65rem, 3vw, 2.2rem);
+}
+.legal-card h2 {
+  font-size: 1.15rem;
+  margin-top: 22px;
+  margin-bottom: 8px;
+}
+.legal-card p, .legal-card li {
+  color: #374151;
+  font-size: 0.95rem;
+}
+.contact-form {
+  display: grid;
+  gap: 12px;
+  margin-top: 18px;
+  max-width: 620px;
+}
+.contact-form textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1.5px solid rgba(20, 22, 27, 0.18);
+  background: #FFFFFF;
+  color: #14161B;
+  font-family: inherit;
+  font-size: 0.95rem;
+  min-height: 110px;
+  resize: vertical;
+}
+.contact-form textarea:focus {
+  outline: none;
+  border-color: #F6B51E;
+}
+.contact-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 0.86rem;
+  color: var(--muted);
+}
+.contact-check input {
+  width: auto;
+  margin-top: 3px;
+}
+.contact-feedback {
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: #DCFCE7;
+  color: #166534;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+.contact-feedback[hidden] { display: none; }
+
 .search-results {
   margin-top: 14px;
   display: grid;
@@ -252,9 +438,9 @@ footer a { color: #14161B; font-weight: 600; }
   bottom: 0;
   left: 0;
   right: 0;
-  background: #0B1220;
-  border-top: 1px solid var(--border);
-  color: var(--ink);
+  background: #14161B;
+  border-top: 1px solid rgba(246, 181, 30, 0.35);
+  color: #F4F0E8;
   padding: 14px 18px;
   z-index: 9999;
   display: flex;
@@ -265,6 +451,7 @@ footer a { color: #14161B; font-weight: 600; }
   font-size: 0.86rem;
   box-shadow: 0 -6px 24px rgba(0, 0, 0, 0.45);
 }
+.gh-cookie-banner a { color: #F6B51E; text-decoration: underline; }
 .gh-cookie-banner[hidden] { display: none !important; }
 @media (max-width: 768px) {
   .gh-cookie-banner { flex-direction: column; align-items: stretch; }
@@ -613,17 +800,86 @@ footer a { color: #14161B; font-weight: 600; }
 JS_GASOLINA = """(function () {
   var fuelKey = 'g95';
   var litros = 50;
+  var only24h = false;
 
   var fuelBtns = document.querySelectorAll('.fuel-btn');
+  var filter24Btn = document.getElementById('filter-24h');
   var litrosInput = document.getElementById('calc-litros');
   var searchInput = document.getElementById('search-muni');
   var searchBox = document.getElementById('search-results-box');
+  var nearMeBtn = document.getElementById('btn-near-me');
+  var nearMeStatus = document.getElementById('near-me-status');
+
+  var isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) ||
+    (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  if (isIOS) {
+    var mapLinks = document.querySelectorAll('a.btn-maps[data-apple-href]');
+    for (var mIdx = 0; mIdx < mapLinks.length; mIdx++) {
+      var appleHref = mapLinks[mIdx].getAttribute('data-apple-href');
+      if (appleHref) mapLinks[mIdx].setAttribute('href', appleHref);
+    }
+    document.addEventListener('click', function (ev) {
+      var link = ev.target && ev.target.closest ? ev.target.closest('a.btn-maps[data-apple-href]') : null;
+      if (link) {
+        var ah = link.getAttribute('data-apple-href');
+        if (ah) link.setAttribute('href', ah);
+      }
+    });
+  }
 
   function fmt(v) {
     return Number(v).toFixed(3).replace('.', ',');
   }
   function fmtEur(v) {
     return Number(v).toFixed(2).replace('.', ',') + ' €';
+  }
+
+  function actualizarResumenLocal() {
+    var block = document.getElementById('local-summary-block');
+    if (!block) return;
+    var statsRaw = block.getAttribute('data-stats');
+    if (!statsRaw) return;
+    try {
+      var stats = JSON.parse(statsRaw);
+      var f = stats[fuelKey] || stats.g95;
+      if (!f) return;
+      var litrosEls = document.querySelectorAll('.js-litros-txt');
+      for (var i = 0; i < litrosEls.length; i++) litrosEls[i].textContent = String(litros);
+
+      var compVal = document.getElementById('local-comp-val');
+      var compDet = document.getElementById('local-comp-detail');
+      if (compVal && f.avg > 0 && f.nac > 0) {
+        var diffAvg = f.avg - f.nac;
+        var pct = (diffAvg / f.nac) * 100;
+        var sign = diffAvg > 0 ? '+' : '';
+        compVal.textContent = sign + fmt(diffAvg) + ' €/L';
+        compVal.style.color = diffAvg <= 0 ? 'var(--cheap)' : 'var(--high)';
+        if (compDet) {
+          var relTxt = diffAvg <= 0 ? 'más barata' : 'más cara';
+          compDet.textContent = 'Media local (' + fmt(f.avg) + ' €/L) frente a la media nacional (' + fmt(f.nac) + ' €/L): un ' + Math.abs(pct).toFixed(1).replace('.', ',') + '% ' + relTxt + '.';
+        }
+      }
+
+      var saveVal = document.getElementById('local-save-val');
+      var saveDet = document.getElementById('local-save-detail');
+      if (saveVal && f.min > 0 && f.nac > 0) {
+        var saveNac = (f.nac - f.min) * litros;
+        var saveSpread = (f.max - f.min) * litros;
+        if (saveNac >= 0) {
+          saveVal.textContent = fmtEur(saveNac);
+          saveVal.style.color = 'var(--cheap)';
+          if (saveDet) {
+            saveDet.textContent = 'En la estación más económica (' + fmt(f.min) + ' €/L) ahorras ' + fmtEur(saveNac) + ' vs la media nacional y hasta ' + fmtEur(saveSpread) + ' frente a la más cara local (' + fmt(f.max) + ' €/L).';
+          }
+        } else {
+          saveVal.textContent = '+' + fmtEur(Math.abs(saveNac));
+          saveVal.style.color = 'var(--mid)';
+          if (saveDet) {
+            saveDet.textContent = 'La más barata (' + fmt(f.min) + ' €/L) está ' + fmtEur(Math.abs(saveNac)) + ' sobre la media nacional, pero ahorras ' + fmtEur(saveSpread) + ' frente a la más cara local (' + fmt(f.max) + ' €/L).';
+          }
+        }
+      }
+    } catch (e) {}
   }
 
   function actualizarTarjetas() {
@@ -634,13 +890,16 @@ JS_GASOLINA = """(function () {
 
     var mediaEl = document.getElementById('media-ref');
     var mediaRef = mediaEl ? parseFloat(mediaEl.dataset[fuelKey] || '0') : 0;
+    var visibleCount = 0;
 
     arr.forEach(function (card) {
       var p = parseFloat(card.dataset[fuelKey] || '0');
+      var is24 = card.dataset['24h'] === '1';
       var priceEl = card.querySelector('.price-val');
       var diffEl = card.querySelector('.diff-badge');
-      if (p > 0) {
+      if (p > 0 && (!only24h || is24)) {
         card.style.display = '';
+        visibleCount++;
         if (priceEl) priceEl.textContent = fmt(p) + ' €/L';
         if (diffEl && mediaRef > 0) {
           var diff = p - mediaRef;
@@ -668,8 +927,15 @@ JS_GASOLINA = """(function () {
     });
     arr.forEach(function (c) { container.appendChild(c); });
 
+    var emptyMsg = document.getElementById('no-24h-msg');
+    if (emptyMsg) {
+      emptyMsg.hidden = visibleCount > 0;
+    }
+
     var mediaValEl = document.getElementById('kpi-media-val');
     if (mediaValEl && mediaRef > 0) mediaValEl.textContent = fmt(mediaRef) + ' €/L';
+
+    actualizarResumenLocal();
   }
 
   fuelBtns.forEach(function (btn) {
@@ -682,6 +948,15 @@ JS_GASOLINA = """(function () {
     });
   });
 
+  if (filter24Btn) {
+    filter24Btn.addEventListener('click', function () {
+      only24h = !only24h;
+      filter24Btn.classList.toggle('active', only24h);
+      filter24Btn.setAttribute('aria-pressed', only24h ? 'true' : 'false');
+      actualizarTarjetas();
+    });
+  }
+
   if (litrosInput) {
     litrosInput.addEventListener('input', function () {
       var v = parseFloat(litrosInput.value || '50');
@@ -690,19 +965,41 @@ JS_GASOLINA = """(function () {
     });
   }
 
-  if (searchInput && searchBox) {
-    var indice = null;
-    fetch('data/indice_municipios.json')
+  var indiceMunis = null;
+  var indiceProvs = null;
+
+  function haversineKm(lat1, lon1, lat2, lon2) {
+    var R = 6371;
+    var dLat = (lat2 - lat1) * Math.PI / 180;
+    var dLon = (lon2 - lon1) * Math.PI / 180;
+    var a = Math.sin(dLat / 2) * Math.sin(dLat / 2) +
+      Math.cos(lat1 * Math.PI / 180) * Math.cos(lat2 * Math.PI / 180) *
+      Math.sin(dLon / 2) * Math.sin(dLon / 2);
+    return R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+  }
+
+  function loadIndices() {
+    var p1 = indiceMunis ? Promise.resolve(indiceMunis) : fetch('data/indice_municipios.json')
       .then(function (r) { return r.json(); })
-      .then(function (data) { indice = data; renderSearch(); })
+      .then(function (data) { indiceMunis = data; return data; });
+    var p2 = indiceProvs ? Promise.resolve(indiceProvs) : fetch('data/indice_provincias.json')
+      .then(function (r) { return r.json(); })
+      .then(function (data) { indiceProvs = data; return data; })
+      .catch(function () { return []; });
+    return Promise.all([p1, p2]);
+  }
+
+  if (searchInput && searchBox) {
+    loadIndices()
+      .then(function () { renderSearch(); })
       .catch(function () {});
 
     function renderSearch() {
-      if (!indice) return;
+      if (!indiceMunis) return;
       var q = (searchInput.value || '').toLowerCase().trim();
       var matches = [];
-      for (var i = 0; i < indice.length; i++) {
-        var m = indice[i];
+      for (var i = 0; i < indiceMunis.length; i++) {
+        var m = indiceMunis[i];
         if (!q || m.n.toLowerCase().indexOf(q) !== -1 || m.p.toLowerCase().indexOf(q) !== -1 || m.cp.indexOf(q) !== -1) {
           if (m[fuelKey] > 0) matches.push(m);
         }
@@ -721,6 +1018,96 @@ JS_GASOLINA = """(function () {
     }
     window._renderSearch = renderSearch;
     searchInput.addEventListener('input', renderSearch);
+  }
+
+  if (nearMeBtn) {
+    nearMeBtn.addEventListener('click', function () {
+      if (!navigator.geolocation) {
+        if (nearMeStatus) {
+          nearMeStatus.hidden = false;
+          nearMeStatus.textContent = 'Tu navegador no permite geolocalización. Busca tu municipio o provincia arriba.';
+        }
+        return;
+      }
+      nearMeBtn.disabled = true;
+      if (nearMeStatus) {
+        nearMeStatus.hidden = false;
+        nearMeStatus.textContent = 'Detectando tu ubicación para encontrar las gasolineras más baratas...';
+      }
+      navigator.geolocation.getCurrentPosition(
+        function (pos) {
+          var uLat = pos.coords.latitude;
+          var uLon = pos.coords.longitude;
+          loadIndices().then(function (res) {
+            var munis = res[0] || [];
+            var provs = res[1] || [];
+            var bestM = null;
+            var bestMDist = Infinity;
+            for (var i = 0; i < munis.length; i++) {
+              var m = munis[i];
+              if (typeof m.lat === 'number' && typeof m.lon === 'number') {
+                var d = haversineKm(uLat, uLon, m.lat, m.lon);
+                if (d < bestMDist) { bestMDist = d; bestM = m; }
+              }
+            }
+            var bestP = null;
+            var bestPDist = Infinity;
+            for (var j = 0; j < provs.length; j++) {
+              var p = provs[j];
+              if (typeof p.lat === 'number' && typeof p.lon === 'number') {
+                var dp = haversineKm(uLat, uLon, p.lat, p.lon);
+                if (dp < bestPDist) { bestPDist = dp; bestP = p; }
+              }
+            }
+            if (bestM && bestMDist <= 25) {
+              if (nearMeStatus) nearMeStatus.textContent = 'Localidad detectada: ' + bestM.n + ' (' + bestM.p + '). Abriendo ranking...';
+              window.location.href = 'municipio/' + bestM.s + '.html';
+            } else if (bestP) {
+              if (nearMeStatus) nearMeStatus.textContent = 'Provincia detectada: ' + bestP.n + '. Abriendo ranking provincial...';
+              window.location.href = 'provincia/' + bestP.s + '.html';
+            } else if (bestM) {
+              window.location.href = 'municipio/' + bestM.s + '.html';
+            } else {
+              nearMeBtn.disabled = false;
+              if (nearMeStatus) nearMeStatus.textContent = 'No se pudo localizar un municipio cercano. Usa el buscador manual.';
+            }
+          }).catch(function () {
+            nearMeBtn.disabled = false;
+            if (nearMeStatus) nearMeStatus.textContent = 'Error cargando el índice de municipios. Inténtalo de nuevo.';
+          });
+        },
+        function (err) {
+          nearMeBtn.disabled = false;
+          if (nearMeStatus) {
+            nearMeStatus.hidden = false;
+            nearMeStatus.textContent = err && err.code === 1
+              ? 'Permiso de ubicación denegado. Puedes buscar tu municipio o código postal manualmente.'
+              : 'No pudimos obtener tu ubicación en este momento. Usa el buscador manual.';
+          }
+        },
+        { enableHighAccuracy: false, timeout: 10000, maximumAge: 300000 }
+      );
+    });
+  }
+
+  var contactForm = document.getElementById('ghContactForm');
+  if (contactForm) {
+    contactForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var nombre = (document.getElementById('c-nombre').value || '').trim();
+      var email = (document.getElementById('c-email').value || '').trim();
+      var asunto = (document.getElementById('c-asunto').value || 'Consulta GasolineraHoy').trim();
+      var mensaje = (document.getElementById('c-mensaje').value || '').trim();
+      var fb = document.getElementById('c-feedback');
+      var body = 'Nombre: ' + nombre + '\\nCorreo: ' + email + '\\n\\n' + mensaje;
+      var mailto = 'mailto:contacto@gasolinashoy.com?subject=' + encodeURIComponent('[GasolineraHoy] ' + asunto) + '&body=' + encodeURIComponent(body);
+      window.location.href = mailto;
+      if (fb) {
+        fb.hidden = false;
+        fb.textContent = 'Se ha abierto tu cliente de correo para enviar la consulta a contacto@gasolinashoy.com. Si no se abrió, escríbenos directamente a esa dirección.';
+      }
+      contactForm.reset();
+    });
   }
 
   actualizarTarjetas();
@@ -883,7 +1270,22 @@ JS_GASOLINA = """(function () {
     localStorage.setItem('gh_cookie_consent', val);
     var cb = document.getElementById('ghCookieBanner');
     if (cb) cb.hidden = true;
+    var st = document.getElementById('cookie-consent-status');
+    if (st) st.textContent = val === 'accepted' ? 'Cookies publicitarias y analíticas aceptadas.' : 'Solo cookies técnicas esenciales activas.';
   };
+  window.openGhCookieBanner = function () {
+    var cb = document.getElementById('ghCookieBanner');
+    if (cb) cb.hidden = false;
+  };
+  var consentStatusEl = document.getElementById('cookie-consent-status');
+  if (consentStatusEl) {
+    var curConsent = localStorage.getItem('gh_cookie_consent');
+    consentStatusEl.textContent = curConsent === 'accepted'
+      ? 'Estado actual: cookies publicitarias y analíticas aceptadas.'
+      : curConsent === 'rejected'
+        ? 'Estado actual: solo cookies técnicas esenciales.'
+        : 'Estado actual: pendiente de selección.';
+  }
 })();
 """
 
@@ -909,6 +1311,33 @@ def fmt_p(val: float) -> str:
     return f"{val:.3f}".replace(".", ",")
 
 
+def fmt_eur(val: float) -> str:
+    return f"{val:.2f}".replace(".", ",") + " €"
+
+
+def es_24h(horario: str) -> bool:
+    h = re.sub(r"\s+", " ", (horario or "").strip().upper())
+    if not h:
+        return False
+    if h in {"L-D: 24H", "L-D: 00:00-23:59", "L-M: 24H; J-D: 24H", "L-V: 00:00-23:59; S-D: 24H"}:
+        return True
+    return bool(re.search(r"\bL-D:\s*24\s*H\b", h))
+
+
+def dedupe_station_list(items: list[dict]) -> list[dict]:
+    """Garantiza que no haya ningún IDEESS repetido dentro de una lista."""
+    res = []
+    seen = set()
+    for st in items:
+        sid = (st.get("id") or "").strip()
+        key = sid if sid else (st.get("rotulo"), st.get("direccion"), st.get("slug_muni"))
+        if key in seen:
+            continue
+        seen.add(key)
+        res.append(st)
+    return res
+
+
 def head_html(title: str, desc: str, canonical: str, prefix: str = "", json_ld_list: list = None) -> str:
     ld_scripts = ""
     for obj in (json_ld_list or []):
@@ -930,7 +1359,7 @@ def head_html(title: str, desc: str, canonical: str, prefix: str = "", json_ld_l
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="{prefix}assets/style.css?v=20261203v3">
+  <link rel="stylesheet" href="{prefix}assets/style.css?v={ASSET_VER}">
   {ld_scripts}
 </head>"""
 
@@ -952,6 +1381,14 @@ def topbar_html(prefix: str = "") -> str:
 </div>"""
 
 
+def footer_html(fecha_api: str, prefix: str = "") -> str:
+    return f"""<footer><div class="wrap">GasolineraHoy España · Fuente oficial: Ministerio para la Transición Ecológica y el Reto Demográfico (MITERD, {html.escape(fecha_api)}).<div class="gh-footer-links"><a href="{prefix}sobre-nosotros.html">Sobre nosotros</a><a href="{prefix}contacto.html">Contacto</a><a href="{prefix}aviso-legal.html">Aviso Legal</a><a href="{prefix}privacidad.html">Privacidad</a><a href="{prefix}cookies.html">Cookies</a></div></div></footer>"""
+
+
+def cookie_banner_html(prefix: str = "") -> str:
+    return f"""<div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos almacenamiento local técnico y cookies publicitarias de terceros (Google AdSense) si las aceptas. <a href="{prefix}cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>"""
+
+
 def render_station_card(st: dict, media_ref: float) -> str:
     p = st["g95"] or st["gasoleo"] or st["g98"] or st["glp"]
     diff = (p - media_ref) if (p > 0 and media_ref > 0) else 0.0
@@ -965,10 +1402,18 @@ def render_station_card(st: dict, media_ref: float) -> str:
         badge_cls = "badge-high"
         badge_txt = f"+{fmt_p(diff)} €/L"
 
-    lat = st["lat"].replace(",", ".")
-    lon = st["lon"].replace(",", ".")
-    maps_url = f"https://www.google.com/maps/search/?api=1&query={lat},{lon}" if (lat and lon) else "#"
-    return f"""<article class="station-card" data-g95="{st['g95']:.3f}" data-gasoleo="{st['gasoleo']:.3f}" data-g98="{st['g98']:.3f}" data-glp="{st['glp']:.3f}">
+    lat = st["lat"].replace(",", ".").strip()
+    lon = st["lon"].replace(",", ".").strip()
+    addr_q = quote_plus(" ".join(x for x in [st["rotulo"], st["direccion"], st["cp"], st["municipio"], st["provincia"], "España"] if x))
+    if lat and lon:
+        gmaps_url = f"https://www.google.com/maps/dir/?api=1&destination={lat},{lon}"
+        amaps_url = f"https://maps.apple.com/?daddr={lat},{lon}&dirflg=d"
+    else:
+        gmaps_url = f"https://www.google.com/maps/dir/?api=1&destination={addr_q}"
+        amaps_url = f"https://maps.apple.com/?daddr={addr_q}&dirflg=d"
+
+    flag_24h = "1" if st.get("is_24h") else "0"
+    return f"""<article class="station-card" data-ideess="{html.escape(st['id'])}" data-24h="{flag_24h}" data-g95="{st['g95']:.3f}" data-gasoleo="{st['gasoleo']:.3f}" data-g98="{st['g98']:.3f}" data-glp="{st['glp']:.3f}">
   <div>
     <div class="station-brand">{html.escape(st['rotulo'])}</div>
     <div class="station-addr">{html.escape(st['direccion'])} · {html.escape(st['cp'])} {html.escape(st['municipio'])} ({html.escape(st['provincia'])})</div>
@@ -982,24 +1427,30 @@ def render_station_card(st: dict, media_ref: float) -> str:
   <div class="price-box">
     <div class="price-val mono">{fmt_p(p)} €/L</div>
     <div><span class="badge {badge_cls} diff-badge">{badge_txt}</span></div>
-    <a class="btn-maps" href="{maps_url}" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <a class="btn-maps" href="{gmaps_url}" data-apple-href="{amaps_url}" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
 </article>"""
 
 
-def fuel_controls_html(medias: dict, show_search: bool = False) -> str:
+def fuel_controls_html(medias: dict, show_search: bool = False, show_24h: bool = False) -> str:
     search_field = ""
     if show_search:
         search_field = """<div class="ctrl">
       <label for="search-muni">Buscar municipio o código postal</label>
-      <input id="search-muni" type="search" placeholder="Ej: Madrid, Navalcarnero, 28600, Valencia...">
+      <div class="search-row">
+        <input id="search-muni" type="search" placeholder="Ej: Madrid, Navalcarnero, 28600, Valencia...">
+        <button type="button" id="btn-near-me" class="btn-near-me" title="Detectar localidad más cercana">📍 Cerca de mí</button>
+      </div>
+      <div id="near-me-status" class="near-me-status" aria-live="polite" hidden></div>
     </div>"""
+    btn_24h = '<button type="button" id="filter-24h" class="filter-24h-btn" aria-pressed="false">🕒 Solo 24h</button>' if show_24h else ""
     return f"""<div id="media-ref" data-g95="{medias['g95']:.3f}" data-gasoleo="{medias['gasoleo']:.3f}" data-g98="{medias['g98']:.3f}" data-glp="{medias['glp']:.3f}"></div>
   <div class="fuel-tabs" role="tablist" aria-label="Seleccionar carburante">
     <button type="button" class="fuel-btn active" data-fuel="g95">Gasolina 95 E5</button>
     <button type="button" class="fuel-btn" data-fuel="gasoleo">Gasóleo A</button>
     <button type="button" class="fuel-btn" data-fuel="g98">Gasolina 98 E5</button>
     <button type="button" class="fuel-btn" data-fuel="glp">GLP (Autogás)</button>
+    {btn_24h}
   </div>
   <div class="controls-panel" style="{'grid-template-columns: 2fr 1fr;' if show_search else 'grid-template-columns: 1fr; max-width:340px;'}">
     {search_field}
@@ -1008,6 +1459,140 @@ def fuel_controls_html(medias: dict, show_search: bool = False) -> str:
       <input id="calc-litros" type="number" min="10" max="150" value="50">
     </div>
   </div>"""
+
+
+def build_local_info_block(nombre: str, ests: list[dict], medias_loc: dict, medias_nac: dict, fecha_api: str, es_provincia: bool = False) -> tuple[str, list[dict]]:
+    """Genera bloque informativo con comparativa nacional, ahorro por depósito, 24h y 3 FAQs locales."""
+    stats = {}
+    for k, _, _ in COMBUSTIBLES:
+        vals = [x[k] for x in ests if x[k] > 0]
+        stats[k] = {
+            "min": round(min(vals), 3) if vals else 0.0,
+            "max": round(max(vals), 3) if vals else 0.0,
+            "avg": medias_loc.get(k, 0.0),
+            "nac": medias_nac.get(k, 0.0),
+        }
+
+    ref_key = "g95" if stats["g95"]["min"] > 0 else "gasoleo"
+    ref = stats[ref_key]
+    ref_label = "Gasolina 95 E5" if ref_key == "g95" else "Gasóleo A"
+    diff_avg = (ref["avg"] - ref["nac"]) if (ref["avg"] > 0 and ref["nac"] > 0) else 0.0
+    pct_avg = (abs(diff_avg) / ref["nac"] * 100.0) if ref["nac"] > 0 else 0.0
+    comp_sign = "+" if diff_avg > 0 else ""
+    comp_color = "var(--cheap)" if diff_avg <= 0 else "var(--high)"
+    comp_rel = "más barata" if diff_avg <= 0 else "más cara"
+
+    save_nac_50 = ((ref["nac"] - ref["min"]) * 50.0) if (ref["min"] > 0 and ref["nac"] > 0) else 0.0
+    save_spread_50 = ((ref["max"] - ref["min"]) * 50.0) if (ref["min"] > 0 and ref["max"] > 0) else 0.0
+    save_color = "var(--cheap)" if save_nac_50 >= 0 else "var(--mid)"
+    if save_nac_50 >= 0:
+        save_val_txt = fmt_eur(save_nac_50)
+        save_det_txt = (
+            f"En la estación más económica ({fmt_p(ref['min'])} €/L) ahorras {fmt_eur(save_nac_50)} "
+            f"vs la media nacional y hasta {fmt_eur(save_spread_50)} frente a la más cara local ({fmt_p(ref['max'])} €/L)."
+        )
+    else:
+        save_val_txt = "+" + fmt_eur(abs(save_nac_50))
+        save_det_txt = (
+            f"La más barata ({fmt_p(ref['min'])} €/L) está {fmt_eur(abs(save_nac_50))} sobre la media nacional, "
+            f"pero ahorras {fmt_eur(save_spread_50)} frente a la más cara local ({fmt_p(ref['max'])} €/L)."
+        )
+
+    ests_24h = [x for x in ests if x.get("is_24h")]
+    count_24h = len(ests_24h)
+    best_st = min(
+        [x for x in ests if x[ref_key] > 0],
+        key=lambda x: x[ref_key],
+        default=(ests[0] if ests else None),
+    )
+    best_24h = min(
+        [x for x in ests_24h if x[ref_key] > 0],
+        key=lambda x: x[ref_key],
+        default=(ests_24h[0] if ests_24h else None),
+    )
+
+    tipo_lugar = f"la provincia de {nombre}" if es_provincia else nombre
+    q1 = f"¿Cuál es la gasolinera más barata en {nombre} hoy?"
+    if best_st:
+        p_best = best_st[ref_key] or best_st["g95"] or best_st["gasoleo"]
+        a1 = (
+            f"Según el boletín oficial del MITERD ({fecha_api}), la estación más barata de {tipo_lugar} es "
+            f"{best_st['rotulo']}, ubicada en {best_st['direccion']} ({best_st['municipio']}), "
+            f"con {ref_label} a {fmt_p(p_best)} €/L y horario {best_st['horario']}."
+        )
+    else:
+        a1 = f"Consulta el listado superior para ver los precios actualizados en {tipo_lugar}."
+
+    q2 = f"¿Cuánto se ahorra al llenar un depósito de 50 litros en {nombre} frente a la media nacional?"
+    if ref["min"] > 0 and ref["nac"] > 0:
+        if save_nac_50 >= 0:
+            a2 = (
+                f"Repostando {ref_label} en la estación más económica de {tipo_lugar} ({fmt_p(ref['min'])} €/L frente a "
+                f"la media nacional de {fmt_p(ref['nac'])} €/L), ahorras {fmt_eur(save_nac_50)} en un depósito de 50 litros. "
+                f"Entre la estación más barata y la más cara de la zona ({fmt_p(ref['max'])} €/L) la diferencia alcanza {fmt_eur(save_spread_50)}."
+            )
+        else:
+            a2 = (
+                f"La media nacional de {ref_label} es {fmt_p(ref['nac'])} €/L, mientras que la opción más económica en {tipo_lugar} "
+                f"marca {fmt_p(ref['min'])} €/L. Aun así, comparar entre estaciones locales permite ahorrar {fmt_eur(save_spread_50)} "
+                f"en un depósito de 50 litros frente a la más cara ({fmt_p(ref['max'])} €/L)."
+            )
+    else:
+        a2 = f"Utiliza la calculadora superior indicando los litros de tu depósito para estimar el ahorro exacto en {tipo_lugar}."
+
+    q3 = f"¿Cuántas gasolineras 24 horas hay en {nombre}?"
+    if count_24h > 0 and best_24h:
+        p24 = best_24h[ref_key] or best_24h["g95"] or best_24h["gasoleo"]
+        a3 = (
+            f"En {tipo_lugar} hay {count_24h} estaciones de servicio abiertas 24 horas de un total de {len(ests)} gasolineras activas. "
+            f"La opción 24h más económica es {best_24h['rotulo']} ({best_24h['direccion']}) a {fmt_p(p24)} €/L en {ref_label}."
+        )
+    else:
+        a3 = (
+            f"Actualmente no figuran estaciones con apertura 24 horas continuada entre las {len(ests)} gasolineras registradas en {tipo_lugar} "
+            f"en el registro oficial del MITERD, por lo que conviene revisar el horario de apertura indicado en cada tarjeta."
+        )
+
+    faq_entities = [
+        {"@type": "Question", "name": q1, "acceptedAnswer": {"@type": "Answer", "text": a1}},
+        {"@type": "Question", "name": q2, "acceptedAnswer": {"@type": "Answer", "text": a2}},
+        {"@type": "Question", "name": q3, "acceptedAnswer": {"@type": "Answer", "text": a3}},
+    ]
+
+    stats_json = html.escape(json.dumps(stats, ensure_ascii=False))
+    txt_24h_card = (
+        f"De {len(ests)} estaciones registradas en {html.escape(nombre)}. Más barata 24h: {html.escape(best_24h['rotulo'])} ({fmt_p(best_24h[ref_key] or best_24h['g95'] or best_24h['gasoleo'])} €/L)."
+        if count_24h > 0 and best_24h
+        else f"De {len(ests)} estaciones registradas en {html.escape(nombre)}. Consulta el horario comercial en cada tarjeta."
+    )
+
+    block_html = f"""<section id="local-summary-block" class="info-section" data-stats="{stats_json}">
+  <h2>Comparativa y ahorro en {html.escape(nombre)}</h2>
+  <div class="info-grid">
+    <div class="info-card">
+      <h3>Frente a la media nacional</h3>
+      <div class="info-highlight mono" id="local-comp-val" style="color:{comp_color};">{comp_sign}{fmt_p(diff_avg)} €/L</div>
+      <p id="local-comp-detail">Media local ({fmt_p(ref['avg'])} €/L) frente a la media nacional ({fmt_p(ref['nac'])} €/L): un {f"{pct_avg:.1f}".replace(".", ",")}% {comp_rel}.</p>
+    </div>
+    <div class="info-card">
+      <h3>Ahorro con depósito de <span class="js-litros-txt">50</span> L</h3>
+      <div class="info-highlight mono" id="local-save-val" style="color:{save_color};">{save_val_txt}</div>
+      <p id="local-save-detail">{html.escape(save_det_txt)}</p>
+    </div>
+    <div class="info-card">
+      <h3>Estaciones abiertas 24 horas</h3>
+      <div class="info-highlight mono">{count_24h} de {len(ests)}</div>
+      <p>{txt_24h_card}</p>
+    </div>
+  </div>
+  <h2 style="margin-top:26px;">Preguntas frecuentes en {html.escape(nombre)}</h2>
+  <div class="faq-grid">
+    <article class="faq-card"><h3>{html.escape(q1)}</h3><p>{html.escape(a1)}</p></article>
+    <article class="faq-card"><h3>{html.escape(q2)}</h3><p>{html.escape(a2)}</p></article>
+    <article class="faq-card"><h3>{html.escape(q3)}</h3><p>{html.escape(a3)}</p></article>
+  </div>
+</section>"""
+    return block_html, faq_entities
 
 
 def generar_sitio(datos: dict):
@@ -1026,12 +1611,14 @@ def generar_sitio(datos: dict):
         glp = parse_float(row.get("Precio Gases licuados del petróleo", ""))
         if not (g95 or gasoleo or g98 or glp):
             continue
+        horario_raw = (row.get("Horario") or "Consultar").strip()
         estaciones_raw.append({
-            "id": row.get("IDEESS", ""),
+            "id": str(row.get("IDEESS") or "").strip(),
             "rotulo": (row.get("Rótulo") or "Estación de Servicio").strip(),
             "direccion": (row.get("Dirección") or "").strip().title(),
             "cp": (row.get("C.P.") or "").strip(),
-            "horario": (row.get("Horario") or "Consultar").strip(),
+            "horario": horario_raw,
+            "is_24h": es_24h(horario_raw),
             "lat": (row.get("Latitud") or "").strip(),
             "lon": (row.get("Longitud (WGS84)") or "").strip(),
             "municipio": muni,
@@ -1044,9 +1631,26 @@ def generar_sitio(datos: dict):
             "glp": glp,
         })
 
-    # Deduplicar estaciones repetidas (mismo rótulo + dirección + municipio), conservando la más barata
-    dedup: dict[tuple[str, str, str], dict] = {}
+    # 1) Deduplicación estricta por identificador oficial único del Ministerio (IDEESS)
+    dedup_id: dict[str, dict] = {}
+    sin_id: list[dict] = []
     for st in estaciones_raw:
+        st_min = st["g95"] or st["gasoleo"] or st["g98"] or st["glp"] or 99.0
+        ideess = st["id"]
+        if not ideess:
+            sin_id.append(st)
+            continue
+        prev = dedup_id.get(ideess)
+        if prev is None:
+            dedup_id[ideess] = st
+        else:
+            prev_min = prev["g95"] or prev["gasoleo"] or prev["g98"] or prev["glp"] or 99.0
+            if st_min < prev_min:
+                dedup_id[ideess] = st
+
+    # 2) Deduplicación secundaria por rótulo + dirección + municipio (márgenes duplicados sin distinción)
+    dedup: dict[tuple[str, str, str], dict] = {}
+    for st in list(dedup_id.values()) + sin_id:
         key = (slugify(st["rotulo"]), slugify(st["direccion"]), st["slug_muni"])
         st_min = st["g95"] or st["gasoleo"] or st["g98"] or st["glp"] or 99.0
         prev = dedup.get(key)
@@ -1056,7 +1660,7 @@ def generar_sitio(datos: dict):
             prev_min = prev["g95"] or prev["gasoleo"] or prev["g98"] or prev["glp"] or 99.0
             if st_min < prev_min:
                 dedup[key] = st
-    estaciones = list(dedup.values())
+    estaciones = dedupe_station_list(list(dedup.values()))
 
     def calcular_medias(sublista):
         res = {}
@@ -1104,7 +1708,18 @@ def generar_sitio(datos: dict):
     with open(os.path.join(OUT_DIR, "assets", "app.js"), "w", encoding="utf-8") as f:
         f.write(JS_GASOLINA)
 
-    # Índice ligero de los 250 municipios para búsqueda instantánea en portada
+    # Índice ligero de los 250 municipios (con centroide para "Cerca de mí")
+    def calc_centroide(ests_list: list[dict]) -> tuple[float | None, float | None]:
+        coords = []
+        for x in ests_list:
+            la = parse_float(x.get("lat", ""))
+            lo = parse_float(x.get("lon", ""))
+            if -90 <= la <= 90 and -180 <= lo <= 180 and (la != 0 or lo != 0):
+                coords.append((la, lo))
+        if not coords:
+            return None, None
+        return round(sum(c[0] for c in coords) / len(coords), 4), round(sum(c[1] for c in coords) / len(coords), 4)
+
     indice_muni = []
     for slug_m, info in top_municipios:
         ests = info["estaciones"]
@@ -1112,8 +1727,10 @@ def generar_sitio(datos: dict):
         die_min = min((x["gasoleo"] for x in ests if x["gasoleo"] > 0), default=0.0)
         g98_min = min((x["g98"] for x in ests if x["g98"] > 0), default=0.0)
         glp_min = min((x["glp"] for x in ests if x["glp"] > 0), default=0.0)
-        indice_muni.append({
+        m_lat, m_lon = calc_centroide(ests)
+        entry_m = {
             "s": slug_m,
+            "sp": info["slug_prov"],
             "n": info["nombre"],
             "p": info["provincia"],
             "cp": " ".join(sorted(info["cps"])[:5]),
@@ -1121,21 +1738,39 @@ def generar_sitio(datos: dict):
             "gasoleo": die_min,
             "g98": g98_min,
             "glp": glp_min,
-        })
+        }
+        if m_lat is not None and m_lon is not None:
+            entry_m["lat"] = m_lat
+            entry_m["lon"] = m_lon
+        indice_muni.append(entry_m)
     with open(os.path.join(OUT_DIR, "data", "indice_municipios.json"), "w", encoding="utf-8") as f:
         json.dump(indice_muni, f, ensure_ascii=False)
+
+    indice_prov = []
+    for slug_p, p_info in top_provincias:
+        p_lat, p_lon = calc_centroide(p_info["estaciones"])
+        entry_p = {"s": slug_p, "n": p_info["nombre"]}
+        if p_lat is not None and p_lon is not None:
+            entry_p["lat"] = p_lat
+            entry_p["lon"] = p_lon
+        indice_prov.append(entry_p)
+    with open(os.path.join(OUT_DIR, "data", "indice_provincias.json"), "w", encoding="utf-8") as f:
+        json.dump(indice_prov, f, ensure_ascii=False)
 
     urls = [f"{BASE_URL}/"]
 
     # Páginas de 50 provincias
     for slug_p, p_info in top_provincias:
-        ests = p_info["estaciones"]
+        ests = dedupe_station_list(p_info["estaciones"])
         medias_p = calcular_medias(ests)
-        top_ests = sorted(
+        top_ests = dedupe_station_list(sorted(
             [x for x in ests if x["g95"] > 0 or x["gasoleo"] > 0],
             key=lambda x: x["g95"] or x["gasoleo"] or 99,
-        )[:25]
+        ))[:25]
         cards_html = "".join(render_station_card(st, medias_p["g95"] or medias_nac["g95"]) for st in top_ests)
+        local_block_html, faq_entities_p = build_local_info_block(
+            p_info["nombre"], ests, medias_p, medias_nac, fecha_api, es_provincia=True
+        )
 
         munis_prov = [
             (sm, mi) for sm, mi in top_municipios if mi["slug_prov"] == slug_p
@@ -1156,7 +1791,12 @@ def generar_sitio(datos: dict):
                 {"@type": "ListItem", "position": 2, "name": p_info["nombre"], "item": canon},
             ],
         }
-        html_p = f"""{head_html(titulo, desc, canon, prefix="../", json_ld_list=[ld_bc])}
+        ld_faq_p = {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": faq_entities_p,
+        }
+        html_p = f"""{head_html(titulo, desc, canon, prefix="../", json_ld_list=[ld_bc, ld_faq_p])}
 <body>
 {topbar_html(prefix="../")}
 <main class="wrap">
@@ -1164,7 +1804,7 @@ def generar_sitio(datos: dict):
   <section class="hero" style="padding-top:12px;">
     <h1>Gasolineras más baratas en {html.escape(p_info['nombre'])}</h1>
     <p class="lead">Precios oficiales del Ministerio actualizados ({html.escape(fecha_api)}). Compara estaciones y calcula tu ahorro por depósito.</p>
-    {fuel_controls_html(medias_p, show_search=False)}
+    {fuel_controls_html(medias_p, show_search=False, show_24h=False)}
     <div class="kpi-strip">
       <div class="kpi"><div class="lbl">Media provincial</div><div class="val mono" id="kpi-media-val">{fmt_p(medias_p['g95'])} €/L</div></div>
       <div class="kpi"><div class="lbl">Estaciones activas</div><div class="val mono">{len(ests)}</div></div>
@@ -1176,26 +1816,36 @@ def generar_sitio(datos: dict):
     <h2>Top estaciones más económicas en {html.escape(p_info['nombre'])}</h2>
     <div class="stations-list">{cards_html}</div>
   </section>
+  {local_block_html}
   {f'<section style="margin-top:32px;"><h2>Municipios en {html.escape(p_info["nombre"])}</h2><div class="search-results">{links_munis}</div></section>' if links_munis else ''}
 </main>
-<footer><div class="wrap">GasolineraHoy · Datos oficiales MITECO ({html.escape(fecha_api)}). <a href="../index.html">Volver al mapa nacional</a><div class="gh-footer-links" style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:10px;"><a href="../aviso-legal.html">Aviso Legal</a><a href="../privacidad.html">Privacidad</a><a href="../cookies.html">Cookies</a><a href="../contacto.html">Contacto</a></div></div></footer>
-<div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos cookies técnicas y de analítica/AdSense para mejorar tu experiencia. <a href="../cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
-<script src="../assets/app.js?v=20261203v3"></script>
+{footer_html(fecha_api, prefix="../")}
+{cookie_banner_html(prefix="../")}
+<script src="../assets/app.js?v={ASSET_VER}"></script>
 </body></html>"""
         with open(os.path.join(OUT_DIR, "provincia", f"{slug_p}.html"), "w", encoding="utf-8") as f:
             f.write(html_p)
         urls.append(canon)
 
+    prov_dir = os.path.join(OUT_DIR, "provincia")
+    for fname in os.listdir(prov_dir):
+        if fname.endswith(".html") and fname[:-5] not in slugs_prov_validos:
+            os.remove(os.path.join(prov_dir, fname))
+
     # Páginas de 250 municipios
     for slug_m, m_info in top_municipios:
-        ests = m_info["estaciones"]
+        ests = dedupe_station_list(m_info["estaciones"])
+        medias_m = calcular_medias(ests)
         prov_ests = por_prov[m_info["slug_prov"]]["estaciones"]
         medias_p = calcular_medias(prov_ests)
-        top_ests = sorted(
+        top_ests = dedupe_station_list(sorted(
             [x for x in ests if x["g95"] > 0 or x["gasoleo"] > 0 or x["g98"] > 0 or x["glp"] > 0],
             key=lambda x: x["g95"] or x["gasoleo"] or x["g98"] or x["glp"] or 99,
-        )[:30]
+        ))[:30]
         cards_html = "".join(render_station_card(st, medias_p["g95"] or medias_nac["g95"]) for st in top_ests)
+        local_block_html, faq_entities_m = build_local_info_block(
+            m_info["nombre"], ests, medias_m, medias_nac, fecha_api, es_provincia=False
+        )
 
         cercanos = [
             (sm, mi) for sm, mi in top_municipios
@@ -1208,7 +1858,7 @@ def generar_sitio(datos: dict):
 
         canon = f"{BASE_URL}/municipio/{slug_m}.html"
         titulo = f"Gasolineras baratas en {m_info['nombre']} ({m_info['provincia']}) hoy"
-        desc = f"Encuentra la gasolina 95 y gasóleo A más baratos hoy en {m_info['nombre']}. Direcciones, horarios, comparativa provincial y ruta en Google Maps."
+        desc = f"Encuentra la gasolina 95 y gasóleo A más baratos hoy en {m_info['nombre']}. Direcciones, horarios, comparativa provincial y ruta directa GPS."
         prov_link = f'<a href="../provincia/{m_info["slug_prov"]}.html">{html.escape(m_info["provincia"])}</a>' if m_info["slug_prov"] in slugs_prov_validos else html.escape(m_info["provincia"])
         ld_bc = {
             "@context": "https://schema.org",
@@ -1222,14 +1872,7 @@ def generar_sitio(datos: dict):
         ld_faq = {
             "@context": "https://schema.org",
             "@type": "FAQPage",
-            "mainEntity": [{
-                "@type": "Question",
-                "name": f"¿Cuál es la gasolinera más barata en {m_info['nombre']} hoy?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": f"Según el último boletín oficial ({fecha_api}), la estación más económica de {m_info['nombre']} es {top_ests[0]['rotulo']} en {top_ests[0]['direccion']}." if top_ests else "Consulta el listado actualizado.",
-                },
-            }],
+            "mainEntity": faq_entities_m,
         }
         html_m = f"""{head_html(titulo, desc, canon, prefix="../", json_ld_list=[ld_bc, ld_faq])}
 <body>
@@ -1239,7 +1882,7 @@ def generar_sitio(datos: dict):
   <section class="hero" style="padding-top:12px;">
     <h1>Gasolineras más baratas en {html.escape(m_info['nombre'])}</h1>
     <p class="lead">Comparativa en tiempo real frente a la media de {html.escape(m_info['provincia'])} ({html.escape(fecha_api)}).</p>
-    {fuel_controls_html(medias_p, show_search=False)}
+    {fuel_controls_html(medias_p, show_search=False, show_24h=True)}
     <div class="kpi-strip">
       <div class="kpi"><div class="lbl">Media {html.escape(m_info['provincia'])}</div><div class="val mono" id="kpi-media-val">{fmt_p(medias_p['g95'])} €/L</div></div>
       <div class="kpi"><div class="lbl">Estaciones en {html.escape(m_info['nombre'])}</div><div class="val mono">{len(ests)}</div></div>
@@ -1250,22 +1893,29 @@ def generar_sitio(datos: dict):
   <section style="margin-top:20px;">
     <h2>Estaciones ordenadas por precio</h2>
     <div class="stations-list">{cards_html}</div>
+    <div id="no-24h-msg" class="empty-filter-msg" hidden>No hay estaciones abiertas 24 horas con este carburante en {html.escape(m_info['nombre'])}. Pulsa de nuevo <strong>Solo 24h</strong> para ver todas las estaciones.</div>
   </section>
+  {local_block_html}
   {f'<section style="margin-top:32px;"><h2>Municipios cercanos en {html.escape(m_info["provincia"])}</h2><div class="search-results">{links_cercanos}</div></section>' if links_cercanos else ''}
 </main>
-<footer><div class="wrap">GasolineraHoy · Datos oficiales MITECO ({html.escape(fecha_api)}). <a href="../index.html">Buscador nacional</a><div class="gh-footer-links" style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:10px;"><a href="../aviso-legal.html">Aviso Legal</a><a href="../privacidad.html">Privacidad</a><a href="../cookies.html">Cookies</a><a href="../contacto.html">Contacto</a></div></div></footer>
-<div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos cookies técnicas y de analítica/AdSense para mejorar tu experiencia. <a href="../cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
-<script src="../assets/app.js?v=20261203v3"></script>
+{footer_html(fecha_api, prefix="../")}
+{cookie_banner_html(prefix="../")}
+<script src="../assets/app.js?v={ASSET_VER}"></script>
 </body></html>"""
         with open(os.path.join(OUT_DIR, "municipio", f"{slug_m}.html"), "w", encoding="utf-8") as f:
             f.write(html_m)
         urls.append(canon)
 
+    muni_dir = os.path.join(OUT_DIR, "municipio")
+    for fname in os.listdir(muni_dir):
+        if fname.endswith(".html") and fname[:-5] not in slugs_muni_validos:
+            os.remove(os.path.join(muni_dir, fname))
+
     # Portada nacional
-    top_nacional = sorted(
+    top_nacional = dedupe_station_list(sorted(
         [x for x in estaciones if x["g95"] > 0.8],
         key=lambda x: x["g95"],
-    )[:20]
+    ))[:20]
     cards_nac = "".join(render_station_card(st, medias_nac["g95"]) for st in top_nacional)
     links_prov_html = "".join(
         f'<a class="muni-link" href="provincia/{sp}.html"><span>{html.escape(pi["nombre"])}</span><span class="mono" style="color:var(--cheap);">{len(pi["estaciones"])} est.</span></a>'
@@ -1473,36 +2123,152 @@ def generar_sitio(datos: dict):
     <div class="search-results">{links_prov_html}</div>
   </section>
 </main>
-<footer><div class="wrap">GasolineraHoy España · Fuente oficial: Ministerio para la Transición Ecológica ({html.escape(fecha_api)}).<div class="gh-footer-links" style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:10px;"><a href="aviso-legal.html">Aviso Legal</a><a href="privacidad.html">Privacidad</a><a href="cookies.html">Cookies</a><a href="contacto.html">Contacto</a></div></div></footer>
-<div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos cookies técnicas y de analítica/AdSense para mejorar tu experiencia. <a href="cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
-<script src="assets/app.js?v=20261203v3"></script>
+{footer_html(fecha_api, prefix="")}
+{cookie_banner_html(prefix="")}
+<script src="assets/app.js?v={ASSET_VER}"></script>
 </body></html>"""
     with open(os.path.join(OUT_DIR, "index.html"), "w", encoding="utf-8") as f:
         f.write(html_home)
 
-    # Páginas legales y de contacto
+    # Páginas editoriales, legales y de contacto (cumplimiento completo Google AdSense)
     legal_pages = {
-        "aviso-legal.html": ("Aviso Legal", "<p>GasolineraHoy España muestra precios públicos de carburantes procedentes del Ministerio para la Transición Ecológica (MITECO) con carácter meramente informativo.</p><p>Contacto editorial: <a href='mailto:v3digitales@gmail.com'>v3digitales@gmail.com</a>.</p>"),
-        "privacidad.html": ("Política de Privacidad", "<p>No almacenamos datos personales ni ubicación exacta en servidor. El mapa y el buscador operan en tu navegador.</p><p>Contacto: <a href='mailto:v3digitales@gmail.com'>v3digitales@gmail.com</a>.</p>"),
-        "cookies.html": ("Política de Cookies", "<p>Utilizamos almacenamiento local (<code>localStorage</code>) para recordar tu consentimiento de cookies y preferencias de carburante, además de cookies técnicas/publicitarias si las aceptas.</p>"),
-        "contacto.html": ("Contacto", "<p>Para reportar incidencias de precios o consultas comerciales escribe a <a href='mailto:v3digitales@gmail.com'>v3digitales@gmail.com</a>.</p>"),
+        "sobre-nosotros.html": (
+            "Sobre nosotros",
+            "Metodología, fuente oficial MITERD y transparencia editorial de GasolineraHoy España.",
+            f"""<p><strong>GasolineraHoy España</strong> (<a href="{BASE_URL}/">gasolinashoy.com</a>) es una herramienta gratuita e independiente diseñada para ayudar a los conductores a localizar las estaciones de servicio más económicas de su municipio y provincia en segundos, reduciendo el gasto por depósito sin registros ni aplicaciones pesadas.</p>
+<h2>Fuente oficial de datos (MITERD)</h2>
+<p>Todos los precios publicados proceden directamente del servicio oficial de información de precios de carburantes en estaciones de servicio terrestres del <strong>Ministerio para la Transición Ecológica y el Reto Demográfico (MITERD)</strong>. La actualización del catálogo nacional se realiza de forma automatizada dos veces al día (07:30 y 15:30, hora peninsular española).</p>
+<h2>Metodología y deduplicación</h2>
+<p>Para garantizar la máxima precisión en los rankings y comparativas:</p>
+<ul>
+  <li><strong>Identificador único oficial (IDEESS):</strong> cada estación de servicio se identifica y deduplica estrictamente mediante su código oficial <code>IDEESS</code> asignado por el Ministerio, evitando duplicidades en listados municipales, provinciales y en el ranking nacional.</li>
+  <li><strong>Cálculo de medias reales:</strong> calculamos las medias aritméticas nacionales, provinciales y municipales únicamente sobre estaciones con precio vigente comunicado para cada carburante (Gasolina 95 E5, Gasóleo A, Gasolina 98 E5 y GLP).</li>
+  <li><strong>Cálculo de ahorro personalizado:</strong> la calculadora compara cada estación frente a la media de referencia aplicando la capacidad de depósito seleccionada por el usuario (por defecto, 50 litros).</li>
+</ul>
+<h2>Independencia y financiación</h2>
+<p>El acceso a todas las funcionalidades del comparador es 100 % gratuito. El mantenimiento técnico del proyecto y la infraestructura se financian mediante espacios publicitarios no intrusivos (Google AdSense) y sin alterar nunca el orden objetivo de los precios oficiales.</p>
+<p>¿Has detectado una incidencia en una estación o deseas contactar con el equipo editorial? Escríbenos a <a href="mailto:contacto@gasolinashoy.com">contacto@gasolinashoy.com</a> o visita nuestra <a href="contacto.html">página de contacto</a>.</p>"""
+        ),
+        "contacto.html": (
+            "Contacto",
+            "Contacta con GasolineraHoy España para incidencias de precios, estaciones o consultas editoriales.",
+            """<p>Si deseas comunicarnos una incidencia en los horarios o precios de una estación de servicio, sugerir mejoras o realizar una consulta comercial o de privacidad, puedes escribirnos directamente a <a href="mailto:contacto@gasolinashoy.com"><strong>contacto@gasolinashoy.com</strong></a> o utilizar el siguiente formulario:</p>
+<form id="ghContactForm" class="contact-form">
+  <div class="ctrl">
+    <label for="c-nombre">Nombre</label>
+    <input id="c-nombre" type="text" required placeholder="Tu nombre">
+  </div>
+  <div class="ctrl">
+    <label for="c-email">Correo electrónico</label>
+    <input id="c-email" type="email" required placeholder="tu@correo.com">
+  </div>
+  <div class="ctrl">
+    <label for="c-asunto">Asunto</label>
+    <select id="c-asunto">
+      <option value="Incidencia de precio u horario">Incidencia de precio u horario</option>
+      <option value="Estación faltante o duplicada">Estación faltante o duplicada</option>
+      <option value="Consulta editorial o publicitaria">Consulta editorial o publicitaria</option>
+      <option value="Privacidad y protección de datos">Privacidad y protección de datos</option>
+    </select>
+  </div>
+  <div class="ctrl">
+    <label for="c-mensaje">Mensaje</label>
+    <textarea id="c-mensaje" required placeholder="Describe tu consulta o indica el municipio y estación de servicio..."></textarea>
+  </div>
+  <label class="contact-check">
+    <input type="checkbox" required>
+    <span>He leído y acepto la <a href="privacidad.html">Política de Privacidad</a> para la gestión de esta consulta.</span>
+  </label>
+  <div>
+    <button type="submit" class="btn-maps" style="margin-top:0;cursor:pointer;">Enviar mensaje</button>
+  </div>
+  <div id="c-feedback" class="contact-feedback" hidden></div>
+</form>
+<p style="margin-top:16px;font-size:0.86rem;color:var(--muted);">Nota: los precios oficiales de surtidor son remitidos diariamente por cada estación al Ministerio (MITERD); en caso de discrepancia puntual prevalece siempre el precio marcado en el monolito de la gasolinera.</p>"""
+        ),
+        "aviso-legal.html": (
+            "Aviso Legal",
+            "Aviso Legal y condiciones de uso de GasolineraHoy España.",
+            f"""<p>En cumplimiento de la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Información y de Comercio Electrónico (LSSI-CE), se informa que el sitio web <strong>GasolineraHoy España</strong> (<a href="{BASE_URL}/">https://gasolinashoy.com</a>) es un portal informativo de consulta de precios de carburantes en España.</p>
+<h2>Contacto del titular</h2>
+<p>Correo electrónico de contacto: <a href="mailto:contacto@gasolinashoy.com">contacto@gasolinashoy.com</a>.</p>
+<h2>Carácter informativo de los precios</h2>
+<p>Los precios, ubicaciones y horarios mostrados proceden del registro público oficial del Ministerio para la Transición Ecológica y el Reto Demográfico (MITERD). GasolineraHoy España reproduce dichos datos con carácter meramente informativo y orientativo. El precio vinculante en el momento del repostaje es siempre el exhibido en el surtidor de cada estación de servicio.</p>
+<h2>Propiedad intelectual y enlaces externos</h2>
+<p>El diseño, código fuente y estructura de datos del comparador pertenecen a GasolineraHoy España. Los botones de navegación GPS enlazan con servicios externos de mapas (Google Maps y Apple Maps), sujetos a sus propios términos de uso.</p>
+<h2>Legislación aplicable</h2>
+<p>Las presentes condiciones se rigen por la normativa española vigente.</p>"""
+        ),
+        "privacidad.html": (
+            "Política de Privacidad",
+            "Política de Privacidad de GasolineraHoy España, geolocalización en navegador y Google AdSense.",
+            """<p>En <strong>GasolineraHoy España</strong> respetamos tu privacidad. Este sitio web funciona de forma estática y no requiere registro de usuarios ni almacena bases de datos personales en servidor.</p>
+<h2>1. Responsable y contacto</h2>
+<p>Para cualquier cuestión relacionada con la protección de datos personales puedes dirigirte a <a href="mailto:contacto@gasolinashoy.com">contacto@gasolinashoy.com</a>.</p>
+<h2>2. Datos de ubicación («Cerca de mí»)</h2>
+<p>Si pulsas el botón opcional <em>«Cerca de mí»</em>, tu navegador solicita permiso para leer tus coordenadas aproximadas exclusivamente de forma local (client-side) con el único fin de redirigirte a la página de tu municipio o provincia más cercana. Tus coordenadas nunca se envían ni se almacenan en nuestros servidores.</p>
+<h2>3. Cookies publicitarias de terceros y Google AdSense</h2>
+<p>Este sitio web puede mostrar anuncios gestionados por <strong>Google AdSense</strong> y proveedores publicitarios terceros:</p>
+<ul>
+  <li>Los proveedores terceros, incluido Google, utilizan cookies (como la cookie de DoubleClick / Google AdSense) para publicar anuncios basados en las visitas anteriores del usuario a este sitio web o a otros sitios web en Internet.</li>
+  <li>El uso de cookies publicitarias permite a Google y a sus socios mostrar anuncios personalizados basados en la navegación del usuario, o anuncios no personalizados si el usuario rechaza dichas cookies.</li>
+  <li>Los usuarios pueden inhabilitar la publicidad personalizada en cualquier momento visitando la <a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer">Configuración de anuncios de Google</a> o a través de <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener noreferrer">aboutads.info</a>.</li>
+</ul>
+<h2>4. Derechos del usuario (RGPD)</h2>
+<p>De conformidad con el Reglamento General de Protección de Datos (RGPD) y la LOPDGDD, si nos escribes por correo electrónico puedes ejercer tus derechos de acceso, rectificación, supresión, limitación y oposición escribiendo a <a href="mailto:contacto@gasolinashoy.com">contacto@gasolinashoy.com</a>.</p>"""
+        ),
+        "cookies.html": (
+            "Política de Cookies",
+            "Política de Cookies de GasolineraHoy España y gestión de preferencias de consentimiento.",
+            """<p>Esta Política de Cookies explica qué tecnologías de almacenamiento local y cookies utiliza <strong>GasolineraHoy España</strong> y cómo puedes aceptarlas, rechazarlas o configurarlas en cualquier momento.</p>
+<h2>Tipos de cookies y almacenamiento utilizados</h2>
+<ul>
+  <li><strong>Almacenamiento técnico esencial (<code>localStorage</code>):</strong> guardamos la clave <code>gh_cookie_consent</code> en tu navegador para recordar si has aceptado o rechazado el aviso de cookies y no volver a mostrarlo en cada página.</li>
+  <li><strong>Cookies publicitarias y de medición de terceros (Google AdSense):</strong> si aceptas las cookies en el banner inferior, Google y sus socios pueden utilizar cookies para medir impresiones, limitar la frecuencia y personalizar la publicidad mostrada.</li>
+</ul>
+<h2>Gestionar tu consentimiento</h2>
+<p id="cookie-consent-status" style="font-weight:600;color:#14161B;">Estado actual: comprobando...</p>
+<div style="display:flex;gap:10px;flex-wrap:wrap;margin:12px 0 18px;">
+  <button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar cookies</button>
+  <button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar no esenciales</button>
+  <button type="button" class="fuel-btn" onclick="openGhCookieBanner()">Mostrar banner</button>
+</div>
+<h2>Desactivación desde tu navegador</h2>
+<p>También puedes bloquear o eliminar las cookies desde la configuración de privacidad de Chrome, Safari, Firefox o Microsoft Edge. Para más información sobre el tratamiento de datos publicitarios consulta nuestra <a href="privacidad.html">Política de Privacidad</a>.</p>"""
+        ),
     }
-    for lfile, (ltitle, lbody) in legal_pages.items():
+    for lfile, (ltitle, ldesc, lbody) in legal_pages.items():
         lcanon = f"{BASE_URL}/{lfile}"
-        lhtml = f"""{head_html(f"{ltitle} — GasolineraHoy España", f"{ltitle} de GasolineraHoy España.", lcanon, prefix="")}
+        lhtml = f"""{head_html(f"{ltitle} — GasolineraHoy España", ldesc, lcanon, prefix="")}
 <body>{topbar_html(prefix="")}
-<main class="wrap" style="padding:30px 18px;">
-  <section class="hero">
+<main class="wrap" style="padding:26px 18px;">
+  <article class="legal-card">
     <h1>{ltitle}</h1>
     {lbody}
-    <p style="margin-top:20px;"><a href="index.html">← Volver al buscador nacional</a></p>
-  </section>
+    <p style="margin-top:24px;"><a href="index.html">← Volver al buscador nacional</a></p>
+  </article>
 </main>
-<footer><div class="wrap">GasolineraHoy España · <a href="index.html">Inicio</a></div></footer>
+{footer_html(fecha_api, prefix="")}
+{cookie_banner_html(prefix="")}
+<script src="assets/app.js?v={ASSET_VER}"></script>
 </body></html>"""
         with open(os.path.join(OUT_DIR, lfile), "w", encoding="utf-8") as f:
             f.write(lhtml)
         urls.append(lcanon)
+
+    ads_txt_path = os.path.join(OUT_DIR, "ads.txt")
+    should_write_ads = not os.path.exists(ads_txt_path)
+    if not should_write_ads:
+        with open(ads_txt_path, "r", encoding="utf-8") as f:
+            if "pub-0000000000000000" in f.read():
+                should_write_ads = True
+    if should_write_ads:
+        with open(ads_txt_path, "w", encoding="utf-8") as f:
+            f.write(
+                "# GasolineraHoy (gasolinashoy.com) - Google AdSense ads.txt\n"
+                "# Sustituye pub-0000000000000000 por tu ID de editor real de Google AdSense (ca-pub-XXXXXXXXXXXXXXXX)\n"
+                "google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0\n"
+            )
 
     with open(os.path.join(OUT_DIR, "robots.txt"), "w", encoding="utf-8") as f:
         f.write(f"User-agent: *\nAllow: /\nSitemap: {BASE_URL}/sitemap.xml\n")
@@ -1519,9 +2285,9 @@ def generar_sitio(datos: dict):
             f"{url_items}\n</urlset>\n"
         )
 
-    print(f"[gasolinerahoy] Generadas {len(urls)} páginas HTML (1 portada + {len(top_provincias)} provincias + {len(top_municipios)} municipios) en {OUT_DIR}")
+    print(f"[gasolinerahoy] Generadas {len(urls)} páginas HTML (1 portada + {len(top_provincias)} provincias + {len(top_municipios)} municipios + {len(legal_pages)} páginas legales/editoriales) en {OUT_DIR}")
 
 
 if __name__ == "__main__":
-    with open(os.path.join(BASE_DIR, "cache_estaciones.json"), "r", encoding="utf-8") as f:
-        generar_sitio(json.load(f))
+    from actualizar_precios import descargar_estaciones
+    generar_sitio(descargar_estaciones())

@@ -4,20 +4,20 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Gasolineras baratas en Torrelavega (Cantabria) hoy</title>
-  <meta name="description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Torrelavega. Direcciones, horarios, comparativa provincial y ruta en Google Maps.">
+  <meta name="description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Torrelavega. Direcciones, horarios, comparativa provincial y ruta directa GPS.">
   <link rel="canonical" href="https://gasolinashoy.com/municipio/torrelavega.html">
   <meta property="og:locale" content="es_ES">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Gasolineras baratas en Torrelavega (Cantabria) hoy">
-  <meta property="og:description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Torrelavega. Direcciones, horarios, comparativa provincial y ruta en Google Maps.">
+  <meta property="og:description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Torrelavega. Direcciones, horarios, comparativa provincial y ruta directa GPS.">
   <meta property="og:url" content="https://gasolinashoy.com/municipio/torrelavega.html">
   <meta property="og:site_name" content="GasolineraHoy España">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/style.css?v=20261203v3">
+  <link rel="stylesheet" href="../assets/style.css?v=20261206v1">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://gasolinashoy.com/"}, {"@type": "ListItem", "position": 2, "name": "Cantabria", "item": "https://gasolinashoy.com/provincia/cantabria.html"}, {"@type": "ListItem", "position": 3, "name": "Torrelavega", "item": "https://gasolinashoy.com/municipio/torrelavega.html"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuál es la gasolinera más barata en Torrelavega hoy?", "acceptedAnswer": {"@type": "Answer", "text": "Según el último boletín oficial (02/12/2026 9:03:08), la estación más económica de Torrelavega es BALLENOIL en Paseo Julio Hauzeur, 2."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuál es la gasolinera más barata en Torrelavega hoy?", "acceptedAnswer": {"@type": "Answer", "text": "Según el boletín oficial del MITERD (06/12/2026 7:37:29), la estación más barata de Torrelavega es BALLENOIL, ubicada en Paseo Julio Hauzeur, 2 (Torrelavega), con Gasolina 95 E5 a 1,299 €/L y horario L-D: 24H."}}, {"@type": "Question", "name": "¿Cuánto se ahorra al llenar un depósito de 50 litros en Torrelavega frente a la media nacional?", "acceptedAnswer": {"@type": "Answer", "text": "Repostando Gasolina 95 E5 en la estación más económica de Torrelavega (1,299 €/L frente a la media nacional de 1,464 €/L), ahorras 8,25 € en un depósito de 50 litros. Entre la estación más barata y la más cara de la zona (1,599 €/L) la diferencia alcanza 15,00 €."}}, {"@type": "Question", "name": "¿Cuántas gasolineras 24 horas hay en Torrelavega?", "acceptedAnswer": {"@type": "Answer", "text": "En Torrelavega hay 2 estaciones de servicio abiertas 24 horas de un total de 12 gasolineras activas. La opción 24h más económica es BALLENOIL (Paseo Julio Hauzeur, 2) a 1,299 €/L en Gasolina 95 E5."}}]}</script>
 
 </head>
 <body>
@@ -39,13 +39,14 @@
   <nav class="breadcrumbs"><a href="../index.html">España</a> / <a href="../provincia/cantabria.html">Cantabria</a> / <span>Torrelavega</span></nav>
   <section class="hero" style="padding-top:12px;">
     <h1>Gasolineras más baratas en Torrelavega</h1>
-    <p class="lead">Comparativa en tiempo real frente a la media de Cantabria (02/12/2026 9:03:08).</p>
-    <div id="media-ref" data-g95="1.493" data-gasoleo="1.721" data-g98="1.708" data-glp="1.172"></div>
+    <p class="lead">Comparativa en tiempo real frente a la media de Cantabria (06/12/2026 7:37:29).</p>
+    <div id="media-ref" data-g95="1.473" data-gasoleo="1.704" data-g98="1.694" data-glp="1.172"></div>
   <div class="fuel-tabs" role="tablist" aria-label="Seleccionar carburante">
     <button type="button" class="fuel-btn active" data-fuel="g95">Gasolina 95 E5</button>
     <button type="button" class="fuel-btn" data-fuel="gasoleo">Gasóleo A</button>
     <button type="button" class="fuel-btn" data-fuel="g98">Gasolina 98 E5</button>
     <button type="button" class="fuel-btn" data-fuel="glp">GLP (Autogás)</button>
+    <button type="button" id="filter-24h" class="filter-24h-btn" aria-pressed="false">🕒 Solo 24h</button>
   </div>
   <div class="controls-panel" style="grid-template-columns: 1fr; max-width:340px;">
     
@@ -55,18 +56,66 @@
     </div>
   </div>
     <div class="kpi-strip">
-      <div class="kpi"><div class="lbl">Media Cantabria</div><div class="val mono" id="kpi-media-val">1,493 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media Cantabria</div><div class="val mono" id="kpi-media-val">1,473 €/L</div></div>
       <div class="kpi"><div class="lbl">Estaciones en Torrelavega</div><div class="val mono">12</div></div>
-      <div class="kpi"><div class="lbl">Media nacional 95</div><div class="val mono">1,475 €/L</div></div>
-      <div class="kpi"><div class="lbl">Media nacional Diésel</div><div class="val mono">1,707 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media nacional 95</div><div class="val mono">1,464 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media nacional Diésel</div><div class="val mono">1,693 €/L</div></div>
     </div>
   </section>
   <section style="margin-top:20px;">
     <h2>Estaciones ordenadas por precio</h2>
-    <div class="stations-list"><article class="station-card" data-g95="1.355" data-gasoleo="1.565" data-g98="0.000" data-glp="0.000">
+    <div class="stations-list"><article class="station-card" data-ideess="13683" data-24h="1" data-g95="1.299" data-gasoleo="1.499" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">BALLENOIL</div>
     <div class="station-addr">Paseo Julio Hauzeur, 2 · 39316 Torrelavega (Cantabria)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,299</strong></span>
+      <span>Diésel: <strong class="mono">1,499</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,299 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,174 €/L · Ahorras 8,70 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.351194,-4.057694" data-apple-href="https://maps.apple.com/?daddr=43.351194,-4.057694&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="1015" data-24h="0" data-g95="1.329" data-gasoleo="1.539" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">RUYCOPETROL, S.L.</div>
+    <div class="station-addr">Avda. Fernandez Vallejo, 12 · 39300 Torrelavega (Cantabria)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 07:00-23:00</span>
+      <span>95: <strong class="mono">1,329</strong></span>
+      <span>Diésel: <strong class="mono">1,539</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,329 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,144 €/L · Ahorras 7,20 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.343792,-4.046338" data-apple-href="https://maps.apple.com/?daddr=43.343792,-4.046338&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="14643" data-24h="0" data-g95="1.329" data-gasoleo="1.539" data-g98="1.529" data-glp="0.000">
+  <div>
+    <div class="station-brand">RUYCO PETROL</div>
+    <div class="station-addr">Avenida Solvay, 48 · 39300 Torrelavega (Cantabria)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 07:00-23:00</span>
+      <span>95: <strong class="mono">1,329</strong></span>
+      <span>Diésel: <strong class="mono">1,539</strong></span>
+      <span>98: <strong class="mono">1,529</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,329 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,144 €/L · Ahorras 7,20 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.367667,-4.043472" data-apple-href="https://maps.apple.com/?daddr=43.367667,-4.043472&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="1073" data-24h="1" data-g95="1.355" data-gasoleo="1.565" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">BALLENOIL</div>
+    <div class="station-addr">Avda. Oviedo, 24 (N-634A Km 232,3) · 39300 Torrelavega (Cantabria)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
       <span>95: <strong class="mono">1,355</strong></span>
@@ -76,10 +125,26 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,355 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,138 €/L · Ahorras 6,90 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.351194,-4.057694" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,118 €/L · Ahorras 5,90 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.355972,-4.069472" data-apple-href="https://maps.apple.com/?daddr=43.355972,-4.069472&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.358" data-gasoleo="1.568" data-g98="1.715" data-glp="1.165">
+</article><article class="station-card" data-ideess="14553" data-24h="0" data-g95="1.355" data-gasoleo="1.566" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">NIEVES</div>
+    <div class="station-addr">Barrio Sierrapando, 371 · 39300 Torrelavega (Cantabria)</div>
+    <div class="station-meta">
+      <span>Horario: L-V: 06:30-22:00; S: 09:00-21:30; D: 10:00-16:00</span>
+      <span>95: <strong class="mono">1,355</strong></span>
+      <span>Diésel: <strong class="mono">1,566</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,355 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,118 €/L · Ahorras 5,90 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.342750,-4.029833" data-apple-href="https://maps.apple.com/?daddr=43.342750,-4.029833&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="1008" data-24h="0" data-g95="1.358" data-gasoleo="1.568" data-g98="1.589" data-glp="1.165">
   <div>
     <div class="station-brand">MEROIL</div>
     <div class="station-addr">Avenida Solvay, 85 · 39300 Torrelavega (Cantabria)</div>
@@ -87,127 +152,79 @@
       <span>Horario: L: 06:30-22:30</span>
       <span>95: <strong class="mono">1,358</strong></span>
       <span>Diésel: <strong class="mono">1,568</strong></span>
-      <span>98: <strong class="mono">1,715</strong></span>
+      <span>98: <strong class="mono">1,589</strong></span>
     </div>
   </div>
   <div class="price-box">
     <div class="price-val mono">1,358 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,135 €/L · Ahorras 6,75 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.369667,-4.042861" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,115 €/L · Ahorras 5,75 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.369667,-4.042861" data-apple-href="https://maps.apple.com/?daddr=43.369667,-4.042861&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.359" data-gasoleo="1.569" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">RUYCOPETROL, S.L.</div>
-    <div class="station-addr">Avda. Fernandez Vallejo, 12 · 39300 Torrelavega (Cantabria)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 07:00-23:00</span>
-      <span>95: <strong class="mono">1,359</strong></span>
-      <span>Diésel: <strong class="mono">1,569</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,359 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,134 €/L · Ahorras 6,70 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.343792,-4.046338" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.359" data-gasoleo="1.569" data-g98="1.529" data-glp="0.000">
-  <div>
-    <div class="station-brand">RUYCO PETROL</div>
-    <div class="station-addr">Avenida Solvay, 48 · 39300 Torrelavega (Cantabria)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 07:00-23:00</span>
-      <span>95: <strong class="mono">1,359</strong></span>
-      <span>Diésel: <strong class="mono">1,569</strong></span>
-      <span>98: <strong class="mono">1,529</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,359 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,134 €/L · Ahorras 6,70 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.367667,-4.043472" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.363" data-gasoleo="1.593" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">NIEVES</div>
-    <div class="station-addr">Barrio Sierrapando, 371 · 39300 Torrelavega (Cantabria)</div>
-    <div class="station-meta">
-      <span>Horario: L-V: 06:30-22:00; S: 09:00-21:30; D: 10:00-16:00</span>
-      <span>95: <strong class="mono">1,363</strong></span>
-      <span>Diésel: <strong class="mono">1,593</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,363 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,130 €/L · Ahorras 6,50 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.342750,-4.029833" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.399" data-gasoleo="1.629" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">BALLENOIL</div>
-    <div class="station-addr">Avda. Oviedo, 24 (N-634A Km 232,3) · 39300 Torrelavega (Cantabria)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,399</strong></span>
-      <span>Diésel: <strong class="mono">1,629</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,399 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,094 €/L · Ahorras 4,70 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.355972,-4.069472" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.399" data-gasoleo="1.609" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="14522" data-24h="0" data-g95="1.369" data-gasoleo="1.579" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">GALP</div>
     <div class="station-addr">Avenida Moneche, Sn · 39300 Torrelavega (Cantabria)</div>
     <div class="station-meta">
       <span>Horario: L-D: 07:00-23:00</span>
-      <span>95: <strong class="mono">1,399</strong></span>
-      <span>Diésel: <strong class="mono">1,609</strong></span>
+      <span>95: <strong class="mono">1,369</strong></span>
+      <span>Diésel: <strong class="mono">1,579</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,399 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,094 €/L · Ahorras 4,70 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.359111,-4.065333" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,369 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,104 €/L · Ahorras 5,20 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.359111,-4.065333" data-apple-href="https://maps.apple.com/?daddr=43.359111,-4.065333&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.429" data-gasoleo="1.699" data-g98="1.679" data-glp="0.000">
+</article><article class="station-card" data-ideess="11779" data-24h="0" data-g95="1.469" data-gasoleo="1.709" data-g98="1.689" data-glp="0.000">
   <div>
     <div class="station-brand">CARREFOUR</div>
     <div class="station-addr">Avenida Bilbao, Poligono Los Ochos, S/N · 39300 Torrelavega (Cantabria)</div>
     <div class="station-meta">
       <span>Horario: L-S: 07:00-22:45; D: 09:00-21:00</span>
-      <span>95: <strong class="mono">1,429</strong></span>
-      <span>Diésel: <strong class="mono">1,699</strong></span>
-      <span>98: <strong class="mono">1,679</strong></span>
+      <span>95: <strong class="mono">1,469</strong></span>
+      <span>Diésel: <strong class="mono">1,709</strong></span>
+      <span>98: <strong class="mono">1,689</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,429 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,064 €/L · Ahorras 3,20 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.341167,-4.031000" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,469 €/L</div>
+    <div><span class="badge badge-mid diff-badge">-0,004 €/L vs media</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.341167,-4.031000" data-apple-href="https://maps.apple.com/?daddr=43.341167,-4.031000&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.579" data-gasoleo="1.819" data-g98="1.714" data-glp="0.000">
+</article><article class="station-card" data-ideess="419" data-24h="0" data-g95="1.564" data-gasoleo="1.799" data-g98="1.699" data-glp="0.000">
   <div>
     <div class="station-brand">CEPSA</div>
     <div class="station-addr">Pablo Garnica S/N, Esq. Pintor Pancho Cossio · 39300 Torrelavega (Cantabria)</div>
     <div class="station-meta">
       <span>Horario: L-D: 06:00-22:00</span>
-      <span>95: <strong class="mono">1,579</strong></span>
-      <span>Diésel: <strong class="mono">1,819</strong></span>
-      <span>98: <strong class="mono">1,714</strong></span>
+      <span>95: <strong class="mono">1,564</strong></span>
+      <span>Diésel: <strong class="mono">1,799</strong></span>
+      <span>98: <strong class="mono">1,699</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,579 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,086 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.352139,-4.050667" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,564 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,091 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.352139,-4.050667" data-apple-href="https://maps.apple.com/?daddr=43.352139,-4.050667&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.579" data-gasoleo="1.819" data-g98="1.699" data-glp="0.000">
+</article><article class="station-card" data-ideess="1067" data-24h="0" data-g95="1.565" data-gasoleo="1.809" data-g98="1.675" data-glp="0.000">
+  <div>
+    <div class="station-brand">REPSOL</div>
+    <div class="station-addr">Avenida De Bilbao, 117 / Ctra. N-634 Km 232, 5 · 39317 Torrelavega (Cantabria)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 06:00-00:00</span>
+      <span>95: <strong class="mono">1,565</strong></span>
+      <span>Diésel: <strong class="mono">1,809</strong></span>
+      <span>98: <strong class="mono">1,675</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,565 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,092 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.341000,-4.029417" data-apple-href="https://maps.apple.com/?daddr=43.341000,-4.029417&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="1072" data-24h="0" data-g95="1.579" data-gasoleo="1.819" data-g98="1.699" data-glp="0.000">
   <div>
     <div class="station-brand">CEPSA</div>
     <div class="station-addr">Avenida De Oviedo, 24 · 39300 Torrelavega (Cantabria)</div>
@@ -220,46 +237,57 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,579 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,086 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.356056,-4.069472" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-high diff-badge">+0,106 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.356056,-4.069472" data-apple-href="https://maps.apple.com/?daddr=43.356056,-4.069472&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.579" data-gasoleo="1.825" data-g98="1.689" data-glp="0.000">
-  <div>
-    <div class="station-brand">REPSOL</div>
-    <div class="station-addr">Avenida De Bilbao, 117 / Ctra. N-634 Km 232, 5 · 39317 Torrelavega (Cantabria)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 06:00-00:00</span>
-      <span>95: <strong class="mono">1,579</strong></span>
-      <span>Diésel: <strong class="mono">1,825</strong></span>
-      <span>98: <strong class="mono">1,689</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,579 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,086 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.341000,-4.029417" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.629" data-gasoleo="1.839" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="8143" data-24h="0" data-g95="1.599" data-gasoleo="1.819" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">AREA DE SERVICIO TORRELAVEGA</div>
     <div class="station-addr">Paseo Julio Hauzeur, 6 · 39300 Torrelavega (Cantabria)</div>
     <div class="station-meta">
       <span>Horario: L-S: 06:00-22:00; D: 08:00-22:00</span>
-      <span>95: <strong class="mono">1,629</strong></span>
-      <span>Diésel: <strong class="mono">1,839</strong></span>
+      <span>95: <strong class="mono">1,599</strong></span>
+      <span>Diésel: <strong class="mono">1,819</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,629 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,136 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.351528,-4.058583" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,599 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,126 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.351528,-4.058583" data-apple-href="https://maps.apple.com/?daddr=43.351528,-4.058583&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
 </article></div>
+    <div id="no-24h-msg" class="empty-filter-msg" hidden>No hay estaciones abiertas 24 horas con este carburante en Torrelavega. Pulsa de nuevo <strong>Solo 24h</strong> para ver todas las estaciones.</div>
   </section>
+  <section id="local-summary-block" class="info-section" data-stats="{&quot;g95&quot;: {&quot;min&quot;: 1.299, &quot;max&quot;: 1.599, &quot;avg&quot;: 1.431, &quot;nac&quot;: 1.464}, &quot;gasoleo&quot;: {&quot;min&quot;: 1.499, &quot;max&quot;: 1.819, &quot;avg&quot;: 1.651, &quot;nac&quot;: 1.693}, &quot;g98&quot;: {&quot;min&quot;: 1.529, &quot;max&quot;: 1.699, &quot;avg&quot;: 1.647, &quot;nac&quot;: 1.661}, &quot;glp&quot;: {&quot;min&quot;: 1.165, &quot;max&quot;: 1.165, &quot;avg&quot;: 1.165, &quot;nac&quot;: 1.132}}">
+  <h2>Comparativa y ahorro en Torrelavega</h2>
+  <div class="info-grid">
+    <div class="info-card">
+      <h3>Frente a la media nacional</h3>
+      <div class="info-highlight mono" id="local-comp-val" style="color:var(--cheap);">-0,033 €/L</div>
+      <p id="local-comp-detail">Media local (1,431 €/L) frente a la media nacional (1,464 €/L): un 2,3% más barata.</p>
+    </div>
+    <div class="info-card">
+      <h3>Ahorro con depósito de <span class="js-litros-txt">50</span> L</h3>
+      <div class="info-highlight mono" id="local-save-val" style="color:var(--cheap);">8,25 €</div>
+      <p id="local-save-detail">En la estación más económica (1,299 €/L) ahorras 8,25 € vs la media nacional y hasta 15,00 € frente a la más cara local (1,599 €/L).</p>
+    </div>
+    <div class="info-card">
+      <h3>Estaciones abiertas 24 horas</h3>
+      <div class="info-highlight mono">2 de 12</div>
+      <p>De 12 estaciones registradas en Torrelavega. Más barata 24h: BALLENOIL (1,299 €/L).</p>
+    </div>
+  </div>
+  <h2 style="margin-top:26px;">Preguntas frecuentes en Torrelavega</h2>
+  <div class="faq-grid">
+    <article class="faq-card"><h3>¿Cuál es la gasolinera más barata en Torrelavega hoy?</h3><p>Según el boletín oficial del MITERD (06/12/2026 7:37:29), la estación más barata de Torrelavega es BALLENOIL, ubicada en Paseo Julio Hauzeur, 2 (Torrelavega), con Gasolina 95 E5 a 1,299 €/L y horario L-D: 24H.</p></article>
+    <article class="faq-card"><h3>¿Cuánto se ahorra al llenar un depósito de 50 litros en Torrelavega frente a la media nacional?</h3><p>Repostando Gasolina 95 E5 en la estación más económica de Torrelavega (1,299 €/L frente a la media nacional de 1,464 €/L), ahorras 8,25 € en un depósito de 50 litros. Entre la estación más barata y la más cara de la zona (1,599 €/L) la diferencia alcanza 15,00 €.</p></article>
+    <article class="faq-card"><h3>¿Cuántas gasolineras 24 horas hay en Torrelavega?</h3><p>En Torrelavega hay 2 estaciones de servicio abiertas 24 horas de un total de 12 gasolineras activas. La opción 24h más económica es BALLENOIL (Paseo Julio Hauzeur, 2) a 1,299 €/L en Gasolina 95 E5.</p></article>
+  </div>
+</section>
   <section style="margin-top:32px;"><h2>Municipios cercanos en Cantabria</h2><div class="search-results"><a class="muni-link" href="santander.html"><span>Santander</span><span class="mono" style="color:var(--cheap);">29 est.</span></a><a class="muni-link" href="camargo.html"><span>Camargo</span><span class="mono" style="color:var(--cheap);">11 est.</span></a></div></section>
 </main>
-<footer><div class="wrap">GasolineraHoy · Datos oficiales MITECO (02/12/2026 9:03:08). <a href="../index.html">Buscador nacional</a><div class="gh-footer-links" style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:10px;"><a href="../aviso-legal.html">Aviso Legal</a><a href="../privacidad.html">Privacidad</a><a href="../cookies.html">Cookies</a><a href="../contacto.html">Contacto</a></div></div></footer>
-<div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos cookies técnicas y de analítica/AdSense para mejorar tu experiencia. <a href="../cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
-<script src="../assets/app.js?v=20261203v3"></script>
+<footer><div class="wrap">GasolineraHoy España · Fuente oficial: Ministerio para la Transición Ecológica y el Reto Demográfico (MITERD, 06/12/2026 7:37:29).<div class="gh-footer-links"><a href="../sobre-nosotros.html">Sobre nosotros</a><a href="../contacto.html">Contacto</a><a href="../aviso-legal.html">Aviso Legal</a><a href="../privacidad.html">Privacidad</a><a href="../cookies.html">Cookies</a></div></div></footer>
+<div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos almacenamiento local técnico y cookies publicitarias de terceros (Google AdSense) si las aceptas. <a href="../cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
+<script src="../assets/app.js?v=20261206v1"></script>
 </body></html>

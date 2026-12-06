@@ -4,18 +4,18 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Política de Cookies — GasolineraHoy España</title>
-  <meta name="description" content="Política de Cookies de GasolineraHoy España.">
+  <meta name="description" content="Política de Cookies de GasolineraHoy España y gestión de preferencias de consentimiento.">
   <link rel="canonical" href="https://gasolinashoy.com/cookies.html">
   <meta property="og:locale" content="es_ES">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Política de Cookies — GasolineraHoy España">
-  <meta property="og:description" content="Política de Cookies de GasolineraHoy España.">
+  <meta property="og:description" content="Política de Cookies de GasolineraHoy España y gestión de preferencias de consentimiento.">
   <meta property="og:url" content="https://gasolinashoy.com/cookies.html">
   <meta property="og:site_name" content="GasolineraHoy España">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=20261203v3">
+  <link rel="stylesheet" href="assets/style.css?v=20261206v1">
   
 </head>
 <body><div class="gr-nav-shell" style="padding:14px 18px 0;">
@@ -32,12 +32,28 @@
     <a class="gr-nav-btn" href="index.html#buscador">Comparar ahora <span class="gr-arrow">→</span></a>
   </header>
 </div>
-<main class="wrap" style="padding:30px 18px;">
-  <section class="hero">
+<main class="wrap" style="padding:26px 18px;">
+  <article class="legal-card">
     <h1>Política de Cookies</h1>
-    <p>Utilizamos almacenamiento local (<code>localStorage</code>) para recordar tu consentimiento de cookies y preferencias de carburante, además de cookies técnicas/publicitarias si las aceptas.</p>
-    <p style="margin-top:20px;"><a href="index.html">← Volver al buscador nacional</a></p>
-  </section>
+    <p>Esta Política de Cookies explica qué tecnologías de almacenamiento local y cookies utiliza <strong>GasolineraHoy España</strong> y cómo puedes aceptarlas, rechazarlas o configurarlas en cualquier momento.</p>
+<h2>Tipos de cookies y almacenamiento utilizados</h2>
+<ul>
+  <li><strong>Almacenamiento técnico esencial (<code>localStorage</code>):</strong> guardamos la clave <code>gh_cookie_consent</code> en tu navegador para recordar si has aceptado o rechazado el aviso de cookies y no volver a mostrarlo en cada página.</li>
+  <li><strong>Cookies publicitarias y de medición de terceros (Google AdSense):</strong> si aceptas las cookies en el banner inferior, Google y sus socios pueden utilizar cookies para medir impresiones, limitar la frecuencia y personalizar la publicidad mostrada.</li>
+</ul>
+<h2>Gestionar tu consentimiento</h2>
+<p id="cookie-consent-status" style="font-weight:600;color:#14161B;">Estado actual: comprobando...</p>
+<div style="display:flex;gap:10px;flex-wrap:wrap;margin:12px 0 18px;">
+  <button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar cookies</button>
+  <button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar no esenciales</button>
+  <button type="button" class="fuel-btn" onclick="openGhCookieBanner()">Mostrar banner</button>
+</div>
+<h2>Desactivación desde tu navegador</h2>
+<p>También puedes bloquear o eliminar las cookies desde la configuración de privacidad de Chrome, Safari, Firefox o Microsoft Edge. Para más información sobre el tratamiento de datos publicitarios consulta nuestra <a href="privacidad.html">Política de Privacidad</a>.</p>
+    <p style="margin-top:24px;"><a href="index.html">← Volver al buscador nacional</a></p>
+  </article>
 </main>
-<footer><div class="wrap">GasolineraHoy España · <a href="index.html">Inicio</a></div></footer>
+<footer><div class="wrap">GasolineraHoy España · Fuente oficial: Ministerio para la Transición Ecológica y el Reto Demográfico (MITERD, 06/12/2026 7:37:29).<div class="gh-footer-links"><a href="sobre-nosotros.html">Sobre nosotros</a><a href="contacto.html">Contacto</a><a href="aviso-legal.html">Aviso Legal</a><a href="privacidad.html">Privacidad</a><a href="cookies.html">Cookies</a></div></div></footer>
+<div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos almacenamiento local técnico y cookies publicitarias de terceros (Google AdSense) si las aceptas. <a href="cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
+<script src="assets/app.js?v=20261206v1"></script>
 </body></html>

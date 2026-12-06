@@ -4,20 +4,20 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Gasolineras baratas en Parla (Madrid) hoy</title>
-  <meta name="description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Parla. Direcciones, horarios, comparativa provincial y ruta en Google Maps.">
+  <meta name="description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Parla. Direcciones, horarios, comparativa provincial y ruta directa GPS.">
   <link rel="canonical" href="https://gasolinashoy.com/municipio/parla.html">
   <meta property="og:locale" content="es_ES">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Gasolineras baratas en Parla (Madrid) hoy">
-  <meta property="og:description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Parla. Direcciones, horarios, comparativa provincial y ruta en Google Maps.">
+  <meta property="og:description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Parla. Direcciones, horarios, comparativa provincial y ruta directa GPS.">
   <meta property="og:url" content="https://gasolinashoy.com/municipio/parla.html">
   <meta property="og:site_name" content="GasolineraHoy España">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/style.css?v=20261203v3">
+  <link rel="stylesheet" href="../assets/style.css?v=20261206v1">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://gasolinashoy.com/"}, {"@type": "ListItem", "position": 2, "name": "Madrid", "item": "https://gasolinashoy.com/provincia/madrid.html"}, {"@type": "ListItem", "position": 3, "name": "Parla", "item": "https://gasolinashoy.com/municipio/parla.html"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuál es la gasolinera más barata en Parla hoy?", "acceptedAnswer": {"@type": "Answer", "text": "Según el último boletín oficial (02/12/2026 9:03:08), la estación más económica de Parla es PLENERGY en Calle Nantes, 119."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuál es la gasolinera más barata en Parla hoy?", "acceptedAnswer": {"@type": "Answer", "text": "Según el boletín oficial del MITERD (06/12/2026 7:37:29), la estación más barata de Parla es PLENERGY, ubicada en Calle Nantes, 119 (Parla), con Gasolina 95 E5 a 1,295 €/L y horario L-D: 24H."}}, {"@type": "Question", "name": "¿Cuánto se ahorra al llenar un depósito de 50 litros en Parla frente a la media nacional?", "acceptedAnswer": {"@type": "Answer", "text": "Repostando Gasolina 95 E5 en la estación más económica de Parla (1,295 €/L frente a la media nacional de 1,464 €/L), ahorras 8,45 € en un depósito de 50 litros. Entre la estación más barata y la más cara de la zona (1,535 €/L) la diferencia alcanza 12,00 €."}}, {"@type": "Question", "name": "¿Cuántas gasolineras 24 horas hay en Parla?", "acceptedAnswer": {"@type": "Answer", "text": "En Parla hay 10 estaciones de servicio abiertas 24 horas de un total de 15 gasolineras activas. La opción 24h más económica es PLENERGY (Calle Nantes, 119) a 1,295 €/L en Gasolina 95 E5."}}]}</script>
 
 </head>
 <body>
@@ -39,13 +39,14 @@
   <nav class="breadcrumbs"><a href="../index.html">España</a> / <a href="../provincia/madrid.html">Madrid</a> / <span>Parla</span></nav>
   <section class="hero" style="padding-top:12px;">
     <h1>Gasolineras más baratas en Parla</h1>
-    <p class="lead">Comparativa en tiempo real frente a la media de Madrid (02/12/2026 9:03:08).</p>
-    <div id="media-ref" data-g95="1.479" data-gasoleo="1.718" data-g98="1.689" data-glp="1.135"></div>
+    <p class="lead">Comparativa en tiempo real frente a la media de Madrid (06/12/2026 7:37:29).</p>
+    <div id="media-ref" data-g95="1.471" data-gasoleo="1.705" data-g98="1.681" data-glp="1.134"></div>
   <div class="fuel-tabs" role="tablist" aria-label="Seleccionar carburante">
     <button type="button" class="fuel-btn active" data-fuel="g95">Gasolina 95 E5</button>
     <button type="button" class="fuel-btn" data-fuel="gasoleo">Gasóleo A</button>
     <button type="button" class="fuel-btn" data-fuel="g98">Gasolina 98 E5</button>
     <button type="button" class="fuel-btn" data-fuel="glp">GLP (Autogás)</button>
+    <button type="button" id="filter-24h" class="filter-24h-btn" aria-pressed="false">🕒 Solo 24h</button>
   </div>
   <div class="controls-panel" style="grid-template-columns: 1fr; max-width:340px;">
     
@@ -55,15 +56,15 @@
     </div>
   </div>
     <div class="kpi-strip">
-      <div class="kpi"><div class="lbl">Media Madrid</div><div class="val mono" id="kpi-media-val">1,479 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media Madrid</div><div class="val mono" id="kpi-media-val">1,471 €/L</div></div>
       <div class="kpi"><div class="lbl">Estaciones en Parla</div><div class="val mono">15</div></div>
-      <div class="kpi"><div class="lbl">Media nacional 95</div><div class="val mono">1,475 €/L</div></div>
-      <div class="kpi"><div class="lbl">Media nacional Diésel</div><div class="val mono">1,707 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media nacional 95</div><div class="val mono">1,464 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media nacional Diésel</div><div class="val mono">1,693 €/L</div></div>
     </div>
   </section>
   <section style="margin-top:20px;">
     <h2>Estaciones ordenadas por precio</h2>
-    <div class="stations-list"><article class="station-card" data-g95="1.295" data-gasoleo="1.595" data-g98="0.000" data-glp="0.000">
+    <div class="stations-list"><article class="station-card" data-ideess="13677" data-24h="1" data-g95="1.295" data-gasoleo="1.595" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">PLENERGY</div>
     <div class="station-addr">Calle Nantes, 119 · 28980 Parla (Madrid)</div>
@@ -76,10 +77,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,295 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,184 €/L · Ahorras 9,20 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.236861,-3.750028" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,176 €/L · Ahorras 8,80 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.236861,-3.750028" data-apple-href="https://maps.apple.com/?daddr=40.236861,-3.750028&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.295" data-gasoleo="1.595" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="14973" data-24h="1" data-g95="1.295" data-gasoleo="1.595" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">G.P.S. OIL</div>
     <div class="station-addr">Avenida Cerro Del Rubal, 1 · 28980 Parla (Madrid)</div>
@@ -92,10 +93,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,295 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,184 €/L · Ahorras 9,20 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.237583,-3.757778" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,176 €/L · Ahorras 8,80 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.237583,-3.757778" data-apple-href="https://maps.apple.com/?daddr=40.237583,-3.757778&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.295" data-gasoleo="1.595" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="13537" data-24h="1" data-g95="1.295" data-gasoleo="1.595" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">SERVIFACIL</div>
     <div class="station-addr">Avenida Cerro Del Rubal, 12 · 28983 Parla (Madrid)</div>
@@ -108,10 +109,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,295 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,184 €/L · Ahorras 9,20 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.236639,-3.757111" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,176 €/L · Ahorras 8,80 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.236639,-3.757111" data-apple-href="https://maps.apple.com/?daddr=40.236639,-3.757111&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.295" data-gasoleo="1.595" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="15222" data-24h="1" data-g95="1.295" data-gasoleo="1.595" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">BALLENOIL</div>
     <div class="station-addr">Avenida Cerro Del Rubal, 7 · 28983 Parla (Madrid)</div>
@@ -124,10 +125,26 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,295 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,184 €/L · Ahorras 9,20 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.237583,-3.756417" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,176 €/L · Ahorras 8,80 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.237583,-3.756417" data-apple-href="https://maps.apple.com/?daddr=40.237583,-3.756417&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.299" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="14343" data-24h="1" data-g95="1.299" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">BALLENOIL</div>
+    <div class="station-addr">Calle Real, 125 · 28980 Parla (Madrid)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,299</strong></span>
+      <span>Diésel: <strong class="mono">1,599</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,299 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,172 €/L · Ahorras 8,60 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.249139,-3.766333" data-apple-href="https://maps.apple.com/?daddr=40.249139,-3.766333&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="13704" data-24h="1" data-g95="1.299" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">PETROPRIX</div>
     <div class="station-addr">Avenida Ronda (De), S/N · 28980 Parla (Madrid)</div>
@@ -140,10 +157,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,299 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,180 €/L · Ahorras 9,00 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.229944,-3.782278" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,172 €/L · Ahorras 8,60 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.229944,-3.782278" data-apple-href="https://maps.apple.com/?daddr=40.229944,-3.782278&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.299" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="12780" data-24h="1" data-g95="1.299" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">BALLENOIL</div>
     <div class="station-addr">Calle Toledo Cv Via De Ronda, Sn · 28980 Parla (Madrid)</div>
@@ -156,10 +173,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,299 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,180 €/L · Ahorras 9,00 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.227667,-3.778722" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,172 €/L · Ahorras 8,60 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.227667,-3.778722" data-apple-href="https://maps.apple.com/?daddr=40.227667,-3.778722&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.299" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="15716" data-24h="1" data-g95="1.299" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">PLENERGY</div>
     <div class="station-addr">Calle Toledo, 40 · 28983 Parla (Madrid)</div>
@@ -172,10 +189,26 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,299 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,180 €/L · Ahorras 9,00 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.228694,-3.778083" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,172 €/L · Ahorras 8,60 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.228694,-3.778083" data-apple-href="https://maps.apple.com/?daddr=40.228694,-3.778083&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.359" data-gasoleo="1.659" data-g98="0.000" data-glp="1.119">
+</article><article class="station-card" data-ideess="16286" data-24h="1" data-g95="1.299" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">PETROPRIX</div>
+    <div class="station-addr">Avenida John Deere, 5 · 28983 Parla (Madrid)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,299</strong></span>
+      <span>Diésel: <strong class="mono">1,599</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,299 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,172 €/L · Ahorras 8,60 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.245056,-3.789139" data-apple-href="https://maps.apple.com/?daddr=40.245056,-3.789139&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="3068" data-24h="0" data-g95="1.359" data-gasoleo="1.659" data-g98="0.000" data-glp="1.119">
   <div>
     <div class="station-brand">GALP</div>
     <div class="station-addr">Calle Buenavista, 2 · 28980 Parla (Madrid)</div>
@@ -188,126 +221,121 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,359 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,120 €/L · Ahorras 6,00 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.251194,-3.763778" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,112 €/L · Ahorras 5,60 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.251194,-3.763778" data-apple-href="https://maps.apple.com/?daddr=40.251194,-3.763778&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.399" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">BALLENOIL</div>
-    <div class="station-addr">Calle Real, 125 · 28980 Parla (Madrid)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,399</strong></span>
-      <span>Diésel: <strong class="mono">1,599</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,399 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,080 €/L · Ahorras 4,00 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.249139,-3.766333" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.399" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">PETROPRIX</div>
-    <div class="station-addr">Avenida John Deere, 5 · 28983 Parla (Madrid)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,399</strong></span>
-      <span>Diésel: <strong class="mono">1,599</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,399 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,080 €/L · Ahorras 4,00 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.245056,-3.789139" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.419" data-gasoleo="1.699" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="3111" data-24h="0" data-g95="1.419" data-gasoleo="1.689" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">ATENOIL</div>
     <div class="station-addr">Carretera Pinto-Parla Km. 1 · 28980 Parla (Madrid)</div>
     <div class="station-meta">
       <span>Horario: L-D: 06:00-23:00</span>
       <span>95: <strong class="mono">1,419</strong></span>
-      <span>Diésel: <strong class="mono">1,699</strong></span>
+      <span>Diésel: <strong class="mono">1,689</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
     <div class="price-val mono">1,419 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,060 €/L · Ahorras 3,00 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.240528,-3.752806" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,052 €/L · Ahorras 2,60 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.240528,-3.752806" data-apple-href="https://maps.apple.com/?daddr=40.240528,-3.752806&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.469" data-gasoleo="1.729" data-g98="1.609" data-glp="1.099">
+</article><article class="station-card" data-ideess="8452" data-24h="1" data-g95="1.439" data-gasoleo="1.699" data-g98="1.579" data-glp="1.099">
   <div>
     <div class="station-brand">SHELL</div>
     <div class="station-addr">Avenida De Las Lagunas, 1 · 28980 Parla (Madrid)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,469</strong></span>
-      <span>Diésel: <strong class="mono">1,729</strong></span>
-      <span>98: <strong class="mono">1,609</strong></span>
+      <span>95: <strong class="mono">1,439</strong></span>
+      <span>Diésel: <strong class="mono">1,699</strong></span>
+      <span>98: <strong class="mono">1,579</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,469 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,010 €/L · Ahorras 0,50 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.243528,-3.777833" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,439 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,032 €/L · Ahorras 1,60 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.243528,-3.777833" data-apple-href="https://maps.apple.com/?daddr=40.243528,-3.777833&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.535" data-gasoleo="1.809" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="3110" data-24h="0" data-g95="1.525" data-gasoleo="1.819" data-g98="1.685" data-glp="0.000">
+  <div>
+    <div class="station-brand">REPSOL</div>
+    <div class="station-addr">Cr Parla-Pinto, Km.  0.15 · 28980 Parla (Madrid)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 06:00-22:00</span>
+      <span>95: <strong class="mono">1,525</strong></span>
+      <span>Diésel: <strong class="mono">1,819</strong></span>
+      <span>98: <strong class="mono">1,685</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,525 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,054 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.247083,-3.765111" data-apple-href="https://maps.apple.com/?daddr=40.247083,-3.765111&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="4322" data-24h="0" data-g95="1.535" data-gasoleo="1.815" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">REPSOL</div>
     <div class="station-addr">Calle Real, S/N · 28980 Parla (Madrid)</div>
     <div class="station-meta">
       <span>Horario: L-D: 06:00-22:00</span>
       <span>95: <strong class="mono">1,535</strong></span>
-      <span>Diésel: <strong class="mono">1,809</strong></span>
+      <span>Diésel: <strong class="mono">1,815</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
     <div class="price-val mono">1,535 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,056 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.230861,-3.776083" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-high diff-badge">+0,064 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.230861,-3.776083" data-apple-href="https://maps.apple.com/?daddr=40.230861,-3.776083&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.535" data-gasoleo="1.815" data-g98="1.695" data-glp="0.000">
-  <div>
-    <div class="station-brand">REPSOL</div>
-    <div class="station-addr">Cr Parla-Pinto, Km.  0.15 · 28980 Parla (Madrid)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 06:00-22:00</span>
-      <span>95: <strong class="mono">1,535</strong></span>
-      <span>Diésel: <strong class="mono">1,815</strong></span>
-      <span>98: <strong class="mono">1,695</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,535 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,056 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.247083,-3.765111" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.545" data-gasoleo="1.825" data-g98="1.655" data-glp="1.219">
+</article><article class="station-card" data-ideess="4622" data-24h="0" data-g95="1.535" data-gasoleo="1.829" data-g98="1.645" data-glp="1.219">
   <div>
     <div class="station-brand">REPSOL</div>
     <div class="station-addr">Calle Londres, 43 · 28980 Parla (Madrid)</div>
     <div class="station-meta">
       <span>Horario: L-D: 06:00-22:00</span>
-      <span>95: <strong class="mono">1,545</strong></span>
-      <span>Diésel: <strong class="mono">1,825</strong></span>
-      <span>98: <strong class="mono">1,655</strong></span>
+      <span>95: <strong class="mono">1,535</strong></span>
+      <span>Diésel: <strong class="mono">1,829</strong></span>
+      <span>98: <strong class="mono">1,645</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,545 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,066 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.238694,-3.754139" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,535 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,064 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.238694,-3.754139" data-apple-href="https://maps.apple.com/?daddr=40.238694,-3.754139&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
 </article></div>
+    <div id="no-24h-msg" class="empty-filter-msg" hidden>No hay estaciones abiertas 24 horas con este carburante en Parla. Pulsa de nuevo <strong>Solo 24h</strong> para ver todas las estaciones.</div>
   </section>
-  <section style="margin-top:32px;"><h2>Municipios cercanos en Madrid</h2><div class="search-results"><a class="muni-link" href="madrid.html"><span>Madrid</span><span class="mono" style="color:var(--cheap);">227 est.</span></a><a class="muni-link" href="alcala-de-henares.html"><span>Alcalá De Henares</span><span class="mono" style="color:var(--cheap);">31 est.</span></a><a class="muni-link" href="alcorcon.html"><span>Alcorcón</span><span class="mono" style="color:var(--cheap);">30 est.</span></a><a class="muni-link" href="leganes.html"><span>Leganés</span><span class="mono" style="color:var(--cheap);">30 est.</span></a><a class="muni-link" href="torrejon-de-ardoz.html"><span>Torrejón De Ardoz</span><span class="mono" style="color:var(--cheap);">28 est.</span></a><a class="muni-link" href="getafe.html"><span>Getafe</span><span class="mono" style="color:var(--cheap);">25 est.</span></a><a class="muni-link" href="fuenlabrada.html"><span>Fuenlabrada</span><span class="mono" style="color:var(--cheap);">24 est.</span></a><a class="muni-link" href="alcobendas.html"><span>Alcobendas</span><span class="mono" style="color:var(--cheap);">23 est.</span></a><a class="muni-link" href="mostoles.html"><span>Móstoles</span><span class="mono" style="color:var(--cheap);">23 est.</span></a><a class="muni-link" href="valdemoro.html"><span>Valdemoro</span><span class="mono" style="color:var(--cheap);">18 est.</span></a><a class="muni-link" href="san-sebastian-de-los-reyes.html"><span>San Sebastián De Los Reyes</span><span class="mono" style="color:var(--cheap);">17 est.</span></a><a class="muni-link" href="rivas-vaciamadrid.html"><span>Rivas-Vaciamadrid</span><span class="mono" style="color:var(--cheap);">16 est.</span></a></div></section>
+  <section id="local-summary-block" class="info-section" data-stats="{&quot;g95&quot;: {&quot;min&quot;: 1.295, &quot;max&quot;: 1.535, &quot;avg&quot;: 1.366, &quot;nac&quot;: 1.464}, &quot;gasoleo&quot;: {&quot;min&quot;: 1.595, &quot;max&quot;: 1.829, &quot;avg&quot;: 1.659, &quot;nac&quot;: 1.693}, &quot;g98&quot;: {&quot;min&quot;: 1.579, &quot;max&quot;: 1.685, &quot;avg&quot;: 1.636, &quot;nac&quot;: 1.661}, &quot;glp&quot;: {&quot;min&quot;: 1.099, &quot;max&quot;: 1.219, &quot;avg&quot;: 1.146, &quot;nac&quot;: 1.132}}">
+  <h2>Comparativa y ahorro en Parla</h2>
+  <div class="info-grid">
+    <div class="info-card">
+      <h3>Frente a la media nacional</h3>
+      <div class="info-highlight mono" id="local-comp-val" style="color:var(--cheap);">-0,098 €/L</div>
+      <p id="local-comp-detail">Media local (1,366 €/L) frente a la media nacional (1,464 €/L): un 6,7% más barata.</p>
+    </div>
+    <div class="info-card">
+      <h3>Ahorro con depósito de <span class="js-litros-txt">50</span> L</h3>
+      <div class="info-highlight mono" id="local-save-val" style="color:var(--cheap);">8,45 €</div>
+      <p id="local-save-detail">En la estación más económica (1,295 €/L) ahorras 8,45 € vs la media nacional y hasta 12,00 € frente a la más cara local (1,535 €/L).</p>
+    </div>
+    <div class="info-card">
+      <h3>Estaciones abiertas 24 horas</h3>
+      <div class="info-highlight mono">10 de 15</div>
+      <p>De 15 estaciones registradas en Parla. Más barata 24h: PLENERGY (1,295 €/L).</p>
+    </div>
+  </div>
+  <h2 style="margin-top:26px;">Preguntas frecuentes en Parla</h2>
+  <div class="faq-grid">
+    <article class="faq-card"><h3>¿Cuál es la gasolinera más barata en Parla hoy?</h3><p>Según el boletín oficial del MITERD (06/12/2026 7:37:29), la estación más barata de Parla es PLENERGY, ubicada en Calle Nantes, 119 (Parla), con Gasolina 95 E5 a 1,295 €/L y horario L-D: 24H.</p></article>
+    <article class="faq-card"><h3>¿Cuánto se ahorra al llenar un depósito de 50 litros en Parla frente a la media nacional?</h3><p>Repostando Gasolina 95 E5 en la estación más económica de Parla (1,295 €/L frente a la media nacional de 1,464 €/L), ahorras 8,45 € en un depósito de 50 litros. Entre la estación más barata y la más cara de la zona (1,535 €/L) la diferencia alcanza 12,00 €.</p></article>
+    <article class="faq-card"><h3>¿Cuántas gasolineras 24 horas hay en Parla?</h3><p>En Parla hay 10 estaciones de servicio abiertas 24 horas de un total de 15 gasolineras activas. La opción 24h más económica es PLENERGY (Calle Nantes, 119) a 1,295 €/L en Gasolina 95 E5.</p></article>
+  </div>
+</section>
+  <section style="margin-top:32px;"><h2>Municipios cercanos en Madrid</h2><div class="search-results"><a class="muni-link" href="madrid.html"><span>Madrid</span><span class="mono" style="color:var(--cheap);">227 est.</span></a><a class="muni-link" href="alcala-de-henares.html"><span>Alcalá De Henares</span><span class="mono" style="color:var(--cheap);">31 est.</span></a><a class="muni-link" href="alcorcon.html"><span>Alcorcón</span><span class="mono" style="color:var(--cheap);">30 est.</span></a><a class="muni-link" href="leganes.html"><span>Leganés</span><span class="mono" style="color:var(--cheap);">30 est.</span></a><a class="muni-link" href="torrejon-de-ardoz.html"><span>Torrejón De Ardoz</span><span class="mono" style="color:var(--cheap);">28 est.</span></a><a class="muni-link" href="getafe.html"><span>Getafe</span><span class="mono" style="color:var(--cheap);">26 est.</span></a><a class="muni-link" href="fuenlabrada.html"><span>Fuenlabrada</span><span class="mono" style="color:var(--cheap);">24 est.</span></a><a class="muni-link" href="alcobendas.html"><span>Alcobendas</span><span class="mono" style="color:var(--cheap);">23 est.</span></a><a class="muni-link" href="mostoles.html"><span>Móstoles</span><span class="mono" style="color:var(--cheap);">23 est.</span></a><a class="muni-link" href="valdemoro.html"><span>Valdemoro</span><span class="mono" style="color:var(--cheap);">18 est.</span></a><a class="muni-link" href="san-sebastian-de-los-reyes.html"><span>San Sebastián De Los Reyes</span><span class="mono" style="color:var(--cheap);">17 est.</span></a><a class="muni-link" href="rivas-vaciamadrid.html"><span>Rivas-Vaciamadrid</span><span class="mono" style="color:var(--cheap);">16 est.</span></a></div></section>
 </main>
-<footer><div class="wrap">GasolineraHoy · Datos oficiales MITECO (02/12/2026 9:03:08). <a href="../index.html">Buscador nacional</a><div class="gh-footer-links" style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:10px;"><a href="../aviso-legal.html">Aviso Legal</a><a href="../privacidad.html">Privacidad</a><a href="../cookies.html">Cookies</a><a href="../contacto.html">Contacto</a></div></div></footer>
-<div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos cookies técnicas y de analítica/AdSense para mejorar tu experiencia. <a href="../cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
-<script src="../assets/app.js?v=20261203v3"></script>
+<footer><div class="wrap">GasolineraHoy España · Fuente oficial: Ministerio para la Transición Ecológica y el Reto Demográfico (MITERD, 06/12/2026 7:37:29).<div class="gh-footer-links"><a href="../sobre-nosotros.html">Sobre nosotros</a><a href="../contacto.html">Contacto</a><a href="../aviso-legal.html">Aviso Legal</a><a href="../privacidad.html">Privacidad</a><a href="../cookies.html">Cookies</a></div></div></footer>
+<div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos almacenamiento local técnico y cookies publicitarias de terceros (Google AdSense) si las aceptas. <a href="../cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
+<script src="../assets/app.js?v=20261206v1"></script>
 </body></html>

@@ -4,20 +4,20 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Gasolineras baratas en Getafe (Madrid) hoy</title>
-  <meta name="description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Getafe. Direcciones, horarios, comparativa provincial y ruta en Google Maps.">
+  <meta name="description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Getafe. Direcciones, horarios, comparativa provincial y ruta directa GPS.">
   <link rel="canonical" href="https://gasolinashoy.com/municipio/getafe.html">
   <meta property="og:locale" content="es_ES">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Gasolineras baratas en Getafe (Madrid) hoy">
-  <meta property="og:description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Getafe. Direcciones, horarios, comparativa provincial y ruta en Google Maps.">
+  <meta property="og:description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Getafe. Direcciones, horarios, comparativa provincial y ruta directa GPS.">
   <meta property="og:url" content="https://gasolinashoy.com/municipio/getafe.html">
   <meta property="og:site_name" content="GasolineraHoy España">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/style.css?v=20261203v3">
+  <link rel="stylesheet" href="../assets/style.css?v=20261206v1">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://gasolinashoy.com/"}, {"@type": "ListItem", "position": 2, "name": "Madrid", "item": "https://gasolinashoy.com/provincia/madrid.html"}, {"@type": "ListItem", "position": 3, "name": "Getafe", "item": "https://gasolinashoy.com/municipio/getafe.html"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuál es la gasolinera más barata en Getafe hoy?", "acceptedAnswer": {"@type": "Answer", "text": "Según el último boletín oficial (02/12/2026 9:03:08), la estación más económica de Getafe es BALLENOIL en Carretera Madrid Toledo Km. 12."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuál es la gasolinera más barata en Getafe hoy?", "acceptedAnswer": {"@type": "Answer", "text": "Según el boletín oficial del MITERD (06/12/2026 7:37:29), la estación más barata de Getafe es GASOLINERA GETAFE, ubicada en Avda Arcas De Agua Sn (Getafe), con Gasolina 95 E5 a 1,279 €/L y horario L-D: 06:30-22:30."}}, {"@type": "Question", "name": "¿Cuánto se ahorra al llenar un depósito de 50 litros en Getafe frente a la media nacional?", "acceptedAnswer": {"@type": "Answer", "text": "Repostando Gasolina 95 E5 en la estación más económica de Getafe (1,279 €/L frente a la media nacional de 1,464 €/L), ahorras 9,25 € en un depósito de 50 litros. Entre la estación más barata y la más cara de la zona (1,659 €/L) la diferencia alcanza 19,00 €."}}, {"@type": "Question", "name": "¿Cuántas gasolineras 24 horas hay en Getafe?", "acceptedAnswer": {"@type": "Answer", "text": "En Getafe hay 13 estaciones de servicio abiertas 24 horas de un total de 26 gasolineras activas. La opción 24h más económica es BALLENOIL (Carretera Madrid Toledo Km. 12) a 1,295 €/L en Gasolina 95 E5."}}]}</script>
 
 </head>
 <body>
@@ -39,13 +39,14 @@
   <nav class="breadcrumbs"><a href="../index.html">España</a> / <a href="../provincia/madrid.html">Madrid</a> / <span>Getafe</span></nav>
   <section class="hero" style="padding-top:12px;">
     <h1>Gasolineras más baratas en Getafe</h1>
-    <p class="lead">Comparativa en tiempo real frente a la media de Madrid (02/12/2026 9:03:08).</p>
-    <div id="media-ref" data-g95="1.479" data-gasoleo="1.718" data-g98="1.689" data-glp="1.135"></div>
+    <p class="lead">Comparativa en tiempo real frente a la media de Madrid (06/12/2026 7:37:29).</p>
+    <div id="media-ref" data-g95="1.471" data-gasoleo="1.705" data-g98="1.681" data-glp="1.134"></div>
   <div class="fuel-tabs" role="tablist" aria-label="Seleccionar carburante">
     <button type="button" class="fuel-btn active" data-fuel="g95">Gasolina 95 E5</button>
     <button type="button" class="fuel-btn" data-fuel="gasoleo">Gasóleo A</button>
     <button type="button" class="fuel-btn" data-fuel="g98">Gasolina 98 E5</button>
     <button type="button" class="fuel-btn" data-fuel="glp">GLP (Autogás)</button>
+    <button type="button" id="filter-24h" class="filter-24h-btn" aria-pressed="false">🕒 Solo 24h</button>
   </div>
   <div class="controls-panel" style="grid-template-columns: 1fr; max-width:340px;">
     
@@ -55,15 +56,31 @@
     </div>
   </div>
     <div class="kpi-strip">
-      <div class="kpi"><div class="lbl">Media Madrid</div><div class="val mono" id="kpi-media-val">1,479 €/L</div></div>
-      <div class="kpi"><div class="lbl">Estaciones en Getafe</div><div class="val mono">25</div></div>
-      <div class="kpi"><div class="lbl">Media nacional 95</div><div class="val mono">1,475 €/L</div></div>
-      <div class="kpi"><div class="lbl">Media nacional Diésel</div><div class="val mono">1,707 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media Madrid</div><div class="val mono" id="kpi-media-val">1,471 €/L</div></div>
+      <div class="kpi"><div class="lbl">Estaciones en Getafe</div><div class="val mono">26</div></div>
+      <div class="kpi"><div class="lbl">Media nacional 95</div><div class="val mono">1,464 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media nacional Diésel</div><div class="val mono">1,693 €/L</div></div>
     </div>
   </section>
   <section style="margin-top:20px;">
     <h2>Estaciones ordenadas por precio</h2>
-    <div class="stations-list"><article class="station-card" data-g95="1.295" data-gasoleo="1.595" data-g98="0.000" data-glp="0.000">
+    <div class="stations-list"><article class="station-card" data-ideess="11313" data-24h="0" data-g95="1.279" data-gasoleo="1.499" data-g98="0.000" data-glp="0.999">
+  <div>
+    <div class="station-brand">GASOLINERA GETAFE</div>
+    <div class="station-addr">Avda Arcas De Agua Sn · 28905 Getafe (Madrid)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 06:30-22:30</span>
+      <span>95: <strong class="mono">1,279</strong></span>
+      <span>Diésel: <strong class="mono">1,499</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,279 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,192 €/L · Ahorras 9,60 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.294583,-3.744833" data-apple-href="https://maps.apple.com/?daddr=40.294583,-3.744833&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="4681" data-24h="1" data-g95="1.295" data-gasoleo="1.595" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">BALLENOIL</div>
     <div class="station-addr">Carretera Madrid Toledo Km. 12 · 28901 Getafe (Madrid)</div>
@@ -76,42 +93,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,295 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,184 €/L · Ahorras 9,20 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.327389,-3.725889" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,176 €/L · Ahorras 8,80 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.327389,-3.725889" data-apple-href="https://maps.apple.com/?daddr=40.327389,-3.725889&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.299" data-gasoleo="1.499" data-g98="0.000" data-glp="0.999">
-  <div>
-    <div class="station-brand">GASOLINERA GETAFE</div>
-    <div class="station-addr">Avda Arcas De Agua Sn · 28905 Getafe (Madrid)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 06:30-22:30</span>
-      <span>95: <strong class="mono">1,299</strong></span>
-      <span>Diésel: <strong class="mono">1,499</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,299 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,180 €/L · Ahorras 9,00 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.294583,-3.744833" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.332" data-gasoleo="1.621" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">COSTCO</div>
-    <div class="station-addr">Calle Agustin De Betancourt, 17 · 28906 Getafe (Madrid)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 06:00-23:00</span>
-      <span>95: <strong class="mono">1,332</strong></span>
-      <span>Diésel: <strong class="mono">1,621</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,332 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,147 €/L · Ahorras 7,35 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.283111,-3.686667" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.349" data-gasoleo="1.549" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="16080" data-24h="1" data-g95="1.349" data-gasoleo="1.549" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">BALLENOIL</div>
     <div class="station-addr">Calle Isas Cies, 1 · 28905 Getafe (Madrid)</div>
@@ -124,10 +109,26 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,349 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,130 €/L · Ahorras 6,50 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.281056,-3.750917" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,122 €/L · Ahorras 6,10 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.281056,-3.750917" data-apple-href="https://maps.apple.com/?daddr=40.281056,-3.750917&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.399" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="13253" data-24h="0" data-g95="1.366" data-gasoleo="1.644" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">COSTCO</div>
+    <div class="station-addr">Calle Agustin De Betancourt, 17 · 28906 Getafe (Madrid)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 06:00-23:00</span>
+      <span>95: <strong class="mono">1,366</strong></span>
+      <span>Diésel: <strong class="mono">1,644</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,366 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,105 €/L · Ahorras 5,25 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.283111,-3.686667" data-apple-href="https://maps.apple.com/?daddr=40.283111,-3.686667&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="14607" data-24h="1" data-g95="1.399" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">PETROPRIX</div>
     <div class="station-addr">Calle Herreros, 1 · 28909 Getafe (Madrid)</div>
@@ -140,10 +141,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,399 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,080 €/L · Ahorras 4,00 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.309250,-3.701222" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,072 €/L · Ahorras 3,60 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.309250,-3.701222" data-apple-href="https://maps.apple.com/?daddr=40.309250,-3.701222&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.399" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="15152" data-24h="1" data-g95="1.399" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">GASEXPRESS GETAFE</div>
     <div class="station-addr">Avenida Rio Guadalquivir, 20 · 28906 Getafe (Madrid)</div>
@@ -156,10 +157,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,399 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,080 €/L · Ahorras 4,00 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.270528,-3.695944" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,072 €/L · Ahorras 3,60 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.270528,-3.695944" data-apple-href="https://maps.apple.com/?daddr=40.270528,-3.695944&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.399" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="13261" data-24h="1" data-g95="1.399" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">BALLENOIL</div>
     <div class="station-addr">Calle Franklin, 1 · 28906 Getafe (Madrid)</div>
@@ -172,10 +173,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,399 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,080 €/L · Ahorras 4,00 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.302861,-3.695889" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,072 €/L · Ahorras 3,60 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.302861,-3.695889" data-apple-href="https://maps.apple.com/?daddr=40.302861,-3.695889&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.399" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="15485" data-24h="1" data-g95="1.399" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">BALLENOIL</div>
     <div class="station-addr">Calle Fundidores, 24 · 28906 Getafe (Madrid)</div>
@@ -188,286 +189,329 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,399 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,080 €/L · Ahorras 4,00 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.311389,-3.699528" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,072 €/L · Ahorras 3,60 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.311389,-3.699528" data-apple-href="https://maps.apple.com/?daddr=40.311389,-3.699528&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.444" data-gasoleo="1.599" data-g98="1.584" data-glp="0.000">
+</article><article class="station-card" data-ideess="8446" data-24h="1" data-g95="1.444" data-gasoleo="1.579" data-g98="1.584" data-glp="0.000">
   <div>
     <div class="station-brand">SHELL</div>
     <div class="station-addr">Calle Felipe Calleja, S/N · 28904 Getafe (Madrid)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
       <span>95: <strong class="mono">1,444</strong></span>
-      <span>Diésel: <strong class="mono">1,599</strong></span>
+      <span>Diésel: <strong class="mono">1,579</strong></span>
       <span>98: <strong class="mono">1,584</strong></span>
     </div>
   </div>
   <div class="price-box">
     <div class="price-val mono">1,444 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,035 €/L · Ahorras 1,75 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.311111,-3.736639" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,027 €/L · Ahorras 1,35 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.311111,-3.736639" data-apple-href="https://maps.apple.com/?daddr=40.311111,-3.736639&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.499" data-gasoleo="1.749" data-g98="1.669" data-glp="0.000">
+</article><article class="station-card" data-ideess="13483" data-24h="0" data-g95="1.489" data-gasoleo="1.684" data-g98="1.688" data-glp="0.000">
+  <div>
+    <div class="station-brand">CONFORT AUTO</div>
+    <div class="station-addr">Calle Diesel, 9 · 28909 Getafe (Madrid)</div>
+    <div class="station-meta">
+      <span>Horario: L-V: 06:00-22:00; S: 08:00-13:00</span>
+      <span>95: <strong class="mono">1,489</strong></span>
+      <span>Diésel: <strong class="mono">1,684</strong></span>
+      <span>98: <strong class="mono">1,688</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,489 €/L</div>
+    <div><span class="badge badge-mid diff-badge">+0,018 €/L vs media</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.297083,-3.702306" data-apple-href="https://maps.apple.com/?daddr=40.297083,-3.702306&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="14468" data-24h="0" data-g95="1.499" data-gasoleo="1.789" data-g98="1.619" data-glp="0.000">
   <div>
     <div class="station-brand">CARREFOUR</div>
     <div class="station-addr">Avenida Río Guadalquivir, 13 · 28906 Getafe (Madrid)</div>
     <div class="station-meta">
       <span>Horario: L-D: 08:00-01:00</span>
       <span>95: <strong class="mono">1,499</strong></span>
-      <span>Diésel: <strong class="mono">1,749</strong></span>
-      <span>98: <strong class="mono">1,669</strong></span>
+      <span>Diésel: <strong class="mono">1,789</strong></span>
+      <span>98: <strong class="mono">1,619</strong></span>
     </div>
   </div>
   <div class="price-box">
     <div class="price-val mono">1,499 €/L</div>
-    <div><span class="badge badge-mid diff-badge">+0,020 €/L vs media</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.271444,-3.696639" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-mid diff-badge">+0,028 €/L vs media</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.271444,-3.696639" data-apple-href="https://maps.apple.com/?daddr=40.271444,-3.696639&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.499" data-gasoleo="1.699" data-g98="1.698" data-glp="0.000">
-  <div>
-    <div class="station-brand">CONFORT AUTO</div>
-    <div class="station-addr">Calle Diesel, 9 · 28909 Getafe (Madrid)</div>
-    <div class="station-meta">
-      <span>Horario: L-V: 06:00-22:00; S: 08:00-13:00</span>
-      <span>95: <strong class="mono">1,499</strong></span>
-      <span>Diésel: <strong class="mono">1,699</strong></span>
-      <span>98: <strong class="mono">1,698</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,499 €/L</div>
-    <div><span class="badge badge-mid diff-badge">+0,020 €/L vs media</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.297083,-3.702306" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.535" data-gasoleo="1.805" data-g98="1.695" data-glp="0.000">
+</article><article class="station-card" data-ideess="4604" data-24h="0" data-g95="1.525" data-gasoleo="1.809" data-g98="1.685" data-glp="0.000">
   <div>
     <div class="station-brand">REPSOL</div>
     <div class="station-addr">Poligono Centro Logistico De Abastecimiento-Parcela, 13 · 28906 Getafe (Madrid)</div>
     <div class="station-meta">
       <span>Horario: L-V: 06:00-22:00</span>
-      <span>95: <strong class="mono">1,535</strong></span>
-      <span>Diésel: <strong class="mono">1,805</strong></span>
-      <span>98: <strong class="mono">1,695</strong></span>
+      <span>95: <strong class="mono">1,525</strong></span>
+      <span>Diésel: <strong class="mono">1,809</strong></span>
+      <span>98: <strong class="mono">1,685</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,535 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,056 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.276389,-3.699444" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,525 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,054 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.276389,-3.699444" data-apple-href="https://maps.apple.com/?daddr=40.276389,-3.699444&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.549" data-gasoleo="1.839" data-g98="1.659" data-glp="0.000">
+</article><article class="station-card" data-ideess="10109" data-24h="1" data-g95="1.549" data-gasoleo="1.829" data-g98="1.659" data-glp="0.000">
   <div>
     <div class="station-brand">REPSOL NASSICA 365</div>
     <div class="station-addr">Avenida Rio Guadalquivir, 11 · 28909 Getafe (Madrid)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
       <span>95: <strong class="mono">1,549</strong></span>
-      <span>Diésel: <strong class="mono">1,839</strong></span>
+      <span>Diésel: <strong class="mono">1,829</strong></span>
       <span>98: <strong class="mono">1,659</strong></span>
     </div>
   </div>
   <div class="price-box">
     <div class="price-val mono">1,549 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,070 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.271500,-3.701417" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-high diff-badge">+0,078 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.271500,-3.701417" data-apple-href="https://maps.apple.com/?daddr=40.271500,-3.701417&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.555" data-gasoleo="1.805" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="13349" data-24h="0" data-g95="1.555" data-gasoleo="1.783" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">GASOLEOS GETAFE, S.L.</div>
     <div class="station-addr">Calle Pitagoras, 1 · 28906 Getafe (Madrid)</div>
     <div class="station-meta">
       <span>Horario: L-V: 08:00-19:00; S: 10:00-13:00</span>
       <span>95: <strong class="mono">1,555</strong></span>
-      <span>Diésel: <strong class="mono">1,805</strong></span>
+      <span>Diésel: <strong class="mono">1,783</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
     <div class="price-val mono">1,555 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,076 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.297694,-3.704889" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-high diff-badge">+0,084 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.297694,-3.704889" data-apple-href="https://maps.apple.com/?daddr=40.297694,-3.704889&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.559" data-gasoleo="1.789" data-g98="1.699" data-glp="0.000">
-  <div>
-    <div class="station-brand">BP GETAFE - M406</div>
-    <div class="station-addr">Cr  M-406 Km 10 · 28905 Getafe (Madrid)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,559</strong></span>
-      <span>Diésel: <strong class="mono">1,789</strong></span>
-      <span>98: <strong class="mono">1,699</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,559 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,080 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.314444,-3.740361" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.559" data-gasoleo="1.789" data-g98="1.699" data-glp="0.000">
-  <div>
-    <div class="station-brand">BP A42 CABANAS MI</div>
-    <div class="station-addr">Carrera A-42, 13 · 28903 Getafe (Madrid)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 06:00-22:00</span>
-      <span>95: <strong class="mono">1,559</strong></span>
-      <span>Diésel: <strong class="mono">1,789</strong></span>
-      <span>98: <strong class="mono">1,699</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,559 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,080 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.303194,-3.738500" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.559" data-gasoleo="1.789" data-g98="1.699" data-glp="0.000">
-  <div>
-    <div class="station-brand">BP A42 CABANAS MD</div>
-    <div class="station-addr">Carretera A-42 Km. 13 · 28903 Getafe (Madrid)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,559</strong></span>
-      <span>Diésel: <strong class="mono">1,789</strong></span>
-      <span>98: <strong class="mono">1,699</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,559 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,080 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.303000,-3.739556" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.559" data-gasoleo="1.789" data-g98="1.699" data-glp="0.000">
-  <div>
-    <div class="station-brand">BP GETAFE - PG SAN MARCOS</div>
-    <div class="station-addr">Cl Diesel C/V Pº John Lennon, S.N. · 28906 Getafe (Madrid)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,559</strong></span>
-      <span>Diésel: <strong class="mono">1,789</strong></span>
-      <span>98: <strong class="mono">1,699</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,559 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,080 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.303306,-3.702361" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.569" data-gasoleo="1.719" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="4550" data-24h="0" data-g95="1.559" data-gasoleo="1.699" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">REPSOL</div>
     <div class="station-addr">Calle Madrid, 143 · 28905 Getafe (Madrid)</div>
     <div class="station-meta">
       <span>Horario: L-V: 06:00-23:00; S-D: 07:00-23:00</span>
-      <span>95: <strong class="mono">1,569</strong></span>
-      <span>Diésel: <strong class="mono">1,719</strong></span>
+      <span>95: <strong class="mono">1,559</strong></span>
+      <span>Diésel: <strong class="mono">1,699</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,569 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,090 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.320806,-3.726472" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,559 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,088 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.320806,-3.726472" data-apple-href="https://maps.apple.com/?daddr=40.320806,-3.726472&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.569" data-gasoleo="1.799" data-g98="0.000" data-glp="1.090">
-  <div>
-    <div class="station-brand">MOEVE</div>
-    <div class="station-addr">Avenida De Las Trece Rosas, 6 · 28903 Getafe (Madrid)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 06:00-23:59</span>
-      <span>95: <strong class="mono">1,569</strong></span>
-      <span>Diésel: <strong class="mono">1,799</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,569 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,090 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.323167,-3.732917" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.574" data-gasoleo="1.799" data-g98="1.659" data-glp="0.000">
-  <div>
-    <div class="station-brand">MOEVE</div>
-    <div class="station-addr">Carretera Madrid-Toledo Km. 10 · 28901 Getafe (Madrid)</div>
-    <div class="station-meta">
-      <span>Horario: L-V: 06:00-23:59; S-D: 07:00-23:00</span>
-      <span>95: <strong class="mono">1,574</strong></span>
-      <span>Diésel: <strong class="mono">1,799</strong></span>
-      <span>98: <strong class="mono">1,659</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,574 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,095 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.329278,-3.725694" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.574" data-gasoleo="1.794" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="4485" data-24h="1" data-g95="1.559" data-gasoleo="1.774" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">MOEVE</div>
     <div class="station-addr">Autovia A-4 Km. 14,3 · 28906 Getafe (Madrid)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,574</strong></span>
-      <span>Diésel: <strong class="mono">1,794</strong></span>
+      <span>95: <strong class="mono">1,559</strong></span>
+      <span>Diésel: <strong class="mono">1,774</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,574 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,095 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.297028,-3.692278" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,559 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,088 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.297028,-3.692278" data-apple-href="https://maps.apple.com/?daddr=40.297028,-3.692278&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.584" data-gasoleo="1.819" data-g98="1.705" data-glp="0.000">
+</article><article class="station-card" data-ideess="11792" data-24h="0" data-g95="1.564" data-gasoleo="1.779" data-g98="0.000" data-glp="1.090">
   <div>
     <div class="station-brand">MOEVE</div>
-    <div class="station-addr">Carretera Madrid - Cadiz Km. 12,5 · 28903 Getafe (Madrid)</div>
+    <div class="station-addr">Avenida De Las Trece Rosas, 6 · 28903 Getafe (Madrid)</div>
     <div class="station-meta">
-      <span>Horario: L-V: 06:00-23:59; S-D: 06:00-22:00</span>
-      <span>95: <strong class="mono">1,584</strong></span>
-      <span>Diésel: <strong class="mono">1,819</strong></span>
+      <span>Horario: L-D: 06:00-23:59</span>
+      <span>95: <strong class="mono">1,564</strong></span>
+      <span>Diésel: <strong class="mono">1,779</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,564 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,093 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.323167,-3.732917" data-apple-href="https://maps.apple.com/?daddr=40.323167,-3.732917&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="3134" data-24h="1" data-g95="1.565" data-gasoleo="1.779" data-g98="1.705" data-glp="0.000">
+  <div>
+    <div class="station-brand">BP GETAFE - M406</div>
+    <div class="station-addr">Cr  M-406 Km 10 · 28905 Getafe (Madrid)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,565</strong></span>
+      <span>Diésel: <strong class="mono">1,779</strong></span>
       <span>98: <strong class="mono">1,705</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,584 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,105 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.315194,-3.692417" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,565 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,094 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.314444,-3.740361" data-apple-href="https://maps.apple.com/?daddr=40.314444,-3.740361&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="0.000" data-gasoleo="1.624" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="4321" data-24h="0" data-g95="1.565" data-gasoleo="1.779" data-g98="1.705" data-glp="0.000">
+  <div>
+    <div class="station-brand">BP A42 CABANAS MI</div>
+    <div class="station-addr">Carrera A-42, 13 · 28903 Getafe (Madrid)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 06:00-22:00</span>
+      <span>95: <strong class="mono">1,565</strong></span>
+      <span>Diésel: <strong class="mono">1,779</strong></span>
+      <span>98: <strong class="mono">1,705</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,565 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,094 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.303194,-3.738500" data-apple-href="https://maps.apple.com/?daddr=40.303194,-3.738500&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="4583" data-24h="1" data-g95="1.565" data-gasoleo="1.779" data-g98="1.705" data-glp="0.000">
+  <div>
+    <div class="station-brand">BP A42 CABANAS MD</div>
+    <div class="station-addr">Carretera A-42 Km. 13 · 28903 Getafe (Madrid)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,565</strong></span>
+      <span>Diésel: <strong class="mono">1,779</strong></span>
+      <span>98: <strong class="mono">1,705</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,565 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,094 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.303000,-3.739556" data-apple-href="https://maps.apple.com/?daddr=40.303000,-3.739556&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="4608" data-24h="1" data-g95="1.565" data-gasoleo="1.779" data-g98="1.705" data-glp="0.000">
+  <div>
+    <div class="station-brand">BP GETAFE - PG SAN MARCOS</div>
+    <div class="station-addr">Cl Diesel C/V Pº John Lennon, S.N. · 28906 Getafe (Madrid)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,565</strong></span>
+      <span>Diésel: <strong class="mono">1,779</strong></span>
+      <span>98: <strong class="mono">1,705</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,565 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,094 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.303306,-3.702361" data-apple-href="https://maps.apple.com/?daddr=40.303306,-3.702361&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="4682" data-24h="0" data-g95="1.569" data-gasoleo="1.769" data-g98="1.654" data-glp="0.000">
+  <div>
+    <div class="station-brand">MOEVE</div>
+    <div class="station-addr">Carretera Madrid-Toledo Km. 10 · 28901 Getafe (Madrid)</div>
+    <div class="station-meta">
+      <span>Horario: L-V: 06:00-23:59; S-D: 07:00-23:00</span>
+      <span>95: <strong class="mono">1,569</strong></span>
+      <span>Diésel: <strong class="mono">1,769</strong></span>
+      <span>98: <strong class="mono">1,654</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,569 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,098 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.329278,-3.725694" data-apple-href="https://maps.apple.com/?daddr=40.329278,-3.725694&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="13073" data-24h="0" data-g95="0.000" data-gasoleo="1.579" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">ESTEBA RIVAS</div>
     <div class="station-addr">Calle Eratostenes, 15 · 28906 Getafe (Madrid)</div>
     <div class="station-meta">
       <span>Horario: L-V: 08:00-19:00</span>
       <span>95: <strong class="mono">—</strong></span>
-      <span>Diésel: <strong class="mono">1,624</strong></span>
+      <span>Diésel: <strong class="mono">1,579</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,624 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,145 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.295417,-3.696389" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,579 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,108 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.295417,-3.696389" data-apple-href="https://maps.apple.com/?daddr=40.295417,-3.696389&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="0.000" data-gasoleo="1.814" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="4760" data-24h="0" data-g95="1.594" data-gasoleo="1.809" data-g98="1.715" data-glp="0.000">
+  <div>
+    <div class="station-brand">MOEVE</div>
+    <div class="station-addr">Carretera Madrid - Cadiz Km. 12,5 · 28903 Getafe (Madrid)</div>
+    <div class="station-meta">
+      <span>Horario: L-V: 06:00-23:59; S-D: 06:00-22:00</span>
+      <span>95: <strong class="mono">1,594</strong></span>
+      <span>Diésel: <strong class="mono">1,809</strong></span>
+      <span>98: <strong class="mono">1,715</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,594 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,123 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.315194,-3.692417" data-apple-href="https://maps.apple.com/?daddr=40.315194,-3.692417&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="4552" data-24h="0" data-g95="1.659" data-gasoleo="1.899" data-g98="1.789" data-glp="0.000">
+  <div>
+    <div class="station-brand">BALLENOIL</div>
+    <div class="station-addr">Calle Calvario, 10 · 28901 Getafe (Madrid)</div>
+    <div class="station-meta">
+      <span>Horario: L-V: 06:00-23:00; S: 07:30-23:00; D: 08:00-21:00</span>
+      <span>95: <strong class="mono">1,659</strong></span>
+      <span>Diésel: <strong class="mono">1,899</strong></span>
+      <span>98: <strong class="mono">1,789</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,659 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,188 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.304111,-3.726139" data-apple-href="https://maps.apple.com/?daddr=40.304111,-3.726139&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="16202" data-24h="1" data-g95="0.000" data-gasoleo="1.794" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">MOEVE</div>
     <div class="station-addr">Poligono Eq-1 Del Sector Up-C Los Gavilanes, S/N · 28909 Getafe (Madrid)</div>
     <div class="station-meta">
       <span>Horario: L-D: 00:00-23:59</span>
       <span>95: <strong class="mono">—</strong></span>
-      <span>Diésel: <strong class="mono">1,814</strong></span>
+      <span>Diésel: <strong class="mono">1,794</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,814 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,335 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.285000,-3.671917" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,794 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,323 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.285000,-3.671917" data-apple-href="https://maps.apple.com/?daddr=40.285000,-3.671917&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
 </article></div>
+    <div id="no-24h-msg" class="empty-filter-msg" hidden>No hay estaciones abiertas 24 horas con este carburante en Getafe. Pulsa de nuevo <strong>Solo 24h</strong> para ver todas las estaciones.</div>
   </section>
+  <section id="local-summary-block" class="info-section" data-stats="{&quot;g95&quot;: {&quot;min&quot;: 1.279, &quot;max&quot;: 1.659, &quot;avg&quot;: 1.488, &quot;nac&quot;: 1.464}, &quot;gasoleo&quot;: {&quot;min&quot;: 1.499, &quot;max&quot;: 1.899, &quot;avg&quot;: 1.707, &quot;nac&quot;: 1.693}, &quot;g98&quot;: {&quot;min&quot;: 1.584, &quot;max&quot;: 1.789, &quot;avg&quot;: 1.684, &quot;nac&quot;: 1.661}, &quot;glp&quot;: {&quot;min&quot;: 0.999, &quot;max&quot;: 1.09, &quot;avg&quot;: 1.044, &quot;nac&quot;: 1.132}}">
+  <h2>Comparativa y ahorro en Getafe</h2>
+  <div class="info-grid">
+    <div class="info-card">
+      <h3>Frente a la media nacional</h3>
+      <div class="info-highlight mono" id="local-comp-val" style="color:var(--high);">+0,024 €/L</div>
+      <p id="local-comp-detail">Media local (1,488 €/L) frente a la media nacional (1,464 €/L): un 1,6% más cara.</p>
+    </div>
+    <div class="info-card">
+      <h3>Ahorro con depósito de <span class="js-litros-txt">50</span> L</h3>
+      <div class="info-highlight mono" id="local-save-val" style="color:var(--cheap);">9,25 €</div>
+      <p id="local-save-detail">En la estación más económica (1,279 €/L) ahorras 9,25 € vs la media nacional y hasta 19,00 € frente a la más cara local (1,659 €/L).</p>
+    </div>
+    <div class="info-card">
+      <h3>Estaciones abiertas 24 horas</h3>
+      <div class="info-highlight mono">13 de 26</div>
+      <p>De 26 estaciones registradas en Getafe. Más barata 24h: BALLENOIL (1,295 €/L).</p>
+    </div>
+  </div>
+  <h2 style="margin-top:26px;">Preguntas frecuentes en Getafe</h2>
+  <div class="faq-grid">
+    <article class="faq-card"><h3>¿Cuál es la gasolinera más barata en Getafe hoy?</h3><p>Según el boletín oficial del MITERD (06/12/2026 7:37:29), la estación más barata de Getafe es GASOLINERA GETAFE, ubicada en Avda Arcas De Agua Sn (Getafe), con Gasolina 95 E5 a 1,279 €/L y horario L-D: 06:30-22:30.</p></article>
+    <article class="faq-card"><h3>¿Cuánto se ahorra al llenar un depósito de 50 litros en Getafe frente a la media nacional?</h3><p>Repostando Gasolina 95 E5 en la estación más económica de Getafe (1,279 €/L frente a la media nacional de 1,464 €/L), ahorras 9,25 € en un depósito de 50 litros. Entre la estación más barata y la más cara de la zona (1,659 €/L) la diferencia alcanza 19,00 €.</p></article>
+    <article class="faq-card"><h3>¿Cuántas gasolineras 24 horas hay en Getafe?</h3><p>En Getafe hay 13 estaciones de servicio abiertas 24 horas de un total de 26 gasolineras activas. La opción 24h más económica es BALLENOIL (Carretera Madrid Toledo Km. 12) a 1,295 €/L en Gasolina 95 E5.</p></article>
+  </div>
+</section>
   <section style="margin-top:32px;"><h2>Municipios cercanos en Madrid</h2><div class="search-results"><a class="muni-link" href="madrid.html"><span>Madrid</span><span class="mono" style="color:var(--cheap);">227 est.</span></a><a class="muni-link" href="alcala-de-henares.html"><span>Alcalá De Henares</span><span class="mono" style="color:var(--cheap);">31 est.</span></a><a class="muni-link" href="alcorcon.html"><span>Alcorcón</span><span class="mono" style="color:var(--cheap);">30 est.</span></a><a class="muni-link" href="leganes.html"><span>Leganés</span><span class="mono" style="color:var(--cheap);">30 est.</span></a><a class="muni-link" href="torrejon-de-ardoz.html"><span>Torrejón De Ardoz</span><span class="mono" style="color:var(--cheap);">28 est.</span></a><a class="muni-link" href="fuenlabrada.html"><span>Fuenlabrada</span><span class="mono" style="color:var(--cheap);">24 est.</span></a><a class="muni-link" href="alcobendas.html"><span>Alcobendas</span><span class="mono" style="color:var(--cheap);">23 est.</span></a><a class="muni-link" href="mostoles.html"><span>Móstoles</span><span class="mono" style="color:var(--cheap);">23 est.</span></a><a class="muni-link" href="valdemoro.html"><span>Valdemoro</span><span class="mono" style="color:var(--cheap);">18 est.</span></a><a class="muni-link" href="san-sebastian-de-los-reyes.html"><span>San Sebastián De Los Reyes</span><span class="mono" style="color:var(--cheap);">17 est.</span></a><a class="muni-link" href="rivas-vaciamadrid.html"><span>Rivas-Vaciamadrid</span><span class="mono" style="color:var(--cheap);">16 est.</span></a><a class="muni-link" href="parla.html"><span>Parla</span><span class="mono" style="color:var(--cheap);">15 est.</span></a></div></section>
 </main>
-<footer><div class="wrap">GasolineraHoy · Datos oficiales MITECO (02/12/2026 9:03:08). <a href="../index.html">Buscador nacional</a><div class="gh-footer-links" style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:10px;"><a href="../aviso-legal.html">Aviso Legal</a><a href="../privacidad.html">Privacidad</a><a href="../cookies.html">Cookies</a><a href="../contacto.html">Contacto</a></div></div></footer>
-<div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos cookies técnicas y de analítica/AdSense para mejorar tu experiencia. <a href="../cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
-<script src="../assets/app.js?v=20261203v3"></script>
+<footer><div class="wrap">GasolineraHoy España · Fuente oficial: Ministerio para la Transición Ecológica y el Reto Demográfico (MITERD, 06/12/2026 7:37:29).<div class="gh-footer-links"><a href="../sobre-nosotros.html">Sobre nosotros</a><a href="../contacto.html">Contacto</a><a href="../aviso-legal.html">Aviso Legal</a><a href="../privacidad.html">Privacidad</a><a href="../cookies.html">Cookies</a></div></div></footer>
+<div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos almacenamiento local técnico y cookies publicitarias de terceros (Google AdSense) si las aceptas. <a href="../cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
+<script src="../assets/app.js?v=20261206v1"></script>
 </body></html>

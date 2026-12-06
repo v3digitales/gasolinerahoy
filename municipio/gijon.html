@@ -4,20 +4,20 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Gasolineras baratas en Gijón (Asturias) hoy</title>
-  <meta name="description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Gijón. Direcciones, horarios, comparativa provincial y ruta en Google Maps.">
+  <meta name="description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Gijón. Direcciones, horarios, comparativa provincial y ruta directa GPS.">
   <link rel="canonical" href="https://gasolinashoy.com/municipio/gijon.html">
   <meta property="og:locale" content="es_ES">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Gasolineras baratas en Gijón (Asturias) hoy">
-  <meta property="og:description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Gijón. Direcciones, horarios, comparativa provincial y ruta en Google Maps.">
+  <meta property="og:description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Gijón. Direcciones, horarios, comparativa provincial y ruta directa GPS.">
   <meta property="og:url" content="https://gasolinashoy.com/municipio/gijon.html">
   <meta property="og:site_name" content="GasolineraHoy España">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/style.css?v=20261203v3">
+  <link rel="stylesheet" href="../assets/style.css?v=20261206v1">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://gasolinashoy.com/"}, {"@type": "ListItem", "position": 2, "name": "Asturias", "item": "https://gasolinashoy.com/provincia/asturias.html"}, {"@type": "ListItem", "position": 3, "name": "Gijón", "item": "https://gasolinashoy.com/municipio/gijon.html"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuál es la gasolinera más barata en Gijón hoy?", "acceptedAnswer": {"@type": "Answer", "text": "Según el último boletín oficial (02/12/2026 9:03:08), la estación más económica de Gijón es BALLENOIL en Avenida Eduardo Castro, 92."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuál es la gasolinera más barata en Gijón hoy?", "acceptedAnswer": {"@type": "Answer", "text": "Según el boletín oficial del MITERD (06/12/2026 7:37:29), la estación más barata de Gijón es ALCAMPO, ubicada en Autopista As -2 Km. 22 (Gijón), con Gasolina 95 E5 a 1,429 €/L y horario L-D: 24H."}}, {"@type": "Question", "name": "¿Cuánto se ahorra al llenar un depósito de 50 litros en Gijón frente a la media nacional?", "acceptedAnswer": {"@type": "Answer", "text": "Repostando Gasolina 95 E5 en la estación más económica de Gijón (1,429 €/L frente a la media nacional de 1,464 €/L), ahorras 1,75 € en un depósito de 50 litros. Entre la estación más barata y la más cara de la zona (1,659 €/L) la diferencia alcanza 11,50 €."}}, {"@type": "Question", "name": "¿Cuántas gasolineras 24 horas hay en Gijón?", "acceptedAnswer": {"@type": "Answer", "text": "En Gijón hay 15 estaciones de servicio abiertas 24 horas de un total de 38 gasolineras activas. La opción 24h más económica es ALCAMPO (Autopista As -2 Km. 22) a 1,429 €/L en Gasolina 95 E5."}}]}</script>
 
 </head>
 <body>
@@ -39,13 +39,14 @@
   <nav class="breadcrumbs"><a href="../index.html">España</a> / <a href="../provincia/asturias.html">Asturias</a> / <span>Gijón</span></nav>
   <section class="hero" style="padding-top:12px;">
     <h1>Gasolineras más baratas en Gijón</h1>
-    <p class="lead">Comparativa en tiempo real frente a la media de Asturias (02/12/2026 9:03:08).</p>
-    <div id="media-ref" data-g95="1.541" data-gasoleo="1.764" data-g98="1.693" data-glp="1.217"></div>
+    <p class="lead">Comparativa en tiempo real frente a la media de Asturias (06/12/2026 7:37:29).</p>
+    <div id="media-ref" data-g95="1.527" data-gasoleo="1.751" data-g98="1.679" data-glp="1.216"></div>
   <div class="fuel-tabs" role="tablist" aria-label="Seleccionar carburante">
     <button type="button" class="fuel-btn active" data-fuel="g95">Gasolina 95 E5</button>
     <button type="button" class="fuel-btn" data-fuel="gasoleo">Gasóleo A</button>
     <button type="button" class="fuel-btn" data-fuel="g98">Gasolina 98 E5</button>
     <button type="button" class="fuel-btn" data-fuel="glp">GLP (Autogás)</button>
+    <button type="button" id="filter-24h" class="filter-24h-btn" aria-pressed="false">🕒 Solo 24h</button>
   </div>
   <div class="controls-panel" style="grid-template-columns: 1fr; max-width:340px;">
     
@@ -55,15 +56,111 @@
     </div>
   </div>
     <div class="kpi-strip">
-      <div class="kpi"><div class="lbl">Media Asturias</div><div class="val mono" id="kpi-media-val">1,541 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media Asturias</div><div class="val mono" id="kpi-media-val">1,527 €/L</div></div>
       <div class="kpi"><div class="lbl">Estaciones en Gijón</div><div class="val mono">38</div></div>
-      <div class="kpi"><div class="lbl">Media nacional 95</div><div class="val mono">1,475 €/L</div></div>
-      <div class="kpi"><div class="lbl">Media nacional Diésel</div><div class="val mono">1,707 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media nacional 95</div><div class="val mono">1,464 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media nacional Diésel</div><div class="val mono">1,693 €/L</div></div>
     </div>
   </section>
   <section style="margin-top:20px;">
     <h2>Estaciones ordenadas por precio</h2>
-    <div class="stations-list"><article class="station-card" data-g95="1.449" data-gasoleo="1.659" data-g98="0.000" data-glp="0.000">
+    <div class="stations-list"><article class="station-card" data-ideess="926" data-24h="1" data-g95="1.429" data-gasoleo="1.639" data-g98="1.669" data-glp="0.000">
+  <div>
+    <div class="station-brand">ALCAMPO</div>
+    <div class="station-addr">Autopista As -2 Km. 22 · 33211 Gijón (Asturias)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,429</strong></span>
+      <span>Diésel: <strong class="mono">1,639</strong></span>
+      <span>98: <strong class="mono">1,669</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,429 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,098 €/L · Ahorras 4,90 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.511556,-5.691167" data-apple-href="https://maps.apple.com/?daddr=43.511556,-5.691167&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="886" data-24h="1" data-g95="1.429" data-gasoleo="1.639" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">EASYGAS</div>
+    <div class="station-addr">Calle Nicolas Copernico, 311 · 33211 Gijón (Asturias)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,429</strong></span>
+      <span>Diésel: <strong class="mono">1,639</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,429 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,098 €/L · Ahorras 4,90 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.508333,-5.689361" data-apple-href="https://maps.apple.com/?daddr=43.508333,-5.689361&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="14613" data-24h="1" data-g95="1.429" data-gasoleo="1.639" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">BALLENOIL</div>
+    <div class="station-addr">Avenida Campones, 14 · 33211 Gijón (Asturias)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,429</strong></span>
+      <span>Diésel: <strong class="mono">1,639</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,429 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,098 €/L · Ahorras 4,90 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.534972,-5.690167" data-apple-href="https://maps.apple.com/?daddr=43.534972,-5.690167&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="13209" data-24h="1" data-g95="1.429" data-gasoleo="1.639" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">BALLENOIL</div>
+    <div class="station-addr">Avenida Roces, N · 33211 Gijón (Asturias)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,429</strong></span>
+      <span>Diésel: <strong class="mono">1,639</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,429 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,098 €/L · Ahorras 4,90 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.508861,-5.677944" data-apple-href="https://maps.apple.com/?daddr=43.508861,-5.677944&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="12184" data-24h="1" data-g95="1.429" data-gasoleo="1.639" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">LA COOPERATIVA</div>
+    <div class="station-addr">Poligono De Roces, Nº 5 - Carretera Carbonera,, 2230 · 33211 Gijón (Asturias)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,429</strong></span>
+      <span>Diésel: <strong class="mono">1,639</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,429 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,098 €/L · Ahorras 4,90 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.507444,-5.680167" data-apple-href="https://maps.apple.com/?daddr=43.507444,-5.680167&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="16169" data-24h="1" data-g95="1.429" data-gasoleo="1.639" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">PETROPRIX</div>
+    <div class="station-addr">Avenida De Los Campones, 2 · 33211 Gijón (Asturias)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,429</strong></span>
+      <span>Diésel: <strong class="mono">1,639</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,429 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,098 €/L · Ahorras 4,90 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.535667,-5.689361" data-apple-href="https://maps.apple.com/?daddr=43.535667,-5.689361&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="14141" data-24h="1" data-g95="1.449" data-gasoleo="1.659" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">BALLENOIL</div>
     <div class="station-addr">Avenida Eduardo Castro, 92 · 33212 Gijón (Asturias)</div>
@@ -76,106 +173,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,449 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,092 €/L · Ahorras 4,60 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.544917,-5.696972" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,078 €/L · Ahorras 3,90 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.544917,-5.696972" data-apple-href="https://maps.apple.com/?daddr=43.544917,-5.696972&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.449" data-gasoleo="1.659" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">LA COOPERATIVA</div>
-    <div class="station-addr">Poligono De Roces, Nº 5 - Carretera Carbonera,, 2230 · 33211 Gijón (Asturias)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,449</strong></span>
-      <span>Diésel: <strong class="mono">1,659</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,449 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,092 €/L · Ahorras 4,60 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.507444,-5.680167" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.449" data-gasoleo="1.659" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">EASYGAS</div>
-    <div class="station-addr">Calle Nicolas Copernico, 311 · 33211 Gijón (Asturias)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,449</strong></span>
-      <span>Diésel: <strong class="mono">1,659</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,449 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,092 €/L · Ahorras 4,60 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.508333,-5.689361" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.449" data-gasoleo="1.659" data-g98="1.555" data-glp="0.000">
-  <div>
-    <div class="station-brand">ALCAMPO</div>
-    <div class="station-addr">Autopista As -2 Km. 22 · 33211 Gijón (Asturias)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,449</strong></span>
-      <span>Diésel: <strong class="mono">1,659</strong></span>
-      <span>98: <strong class="mono">1,555</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,449 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,092 €/L · Ahorras 4,60 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.511556,-5.691167" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.449" data-gasoleo="1.659" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">BALLENOIL</div>
-    <div class="station-addr">Avenida Roces, N · 33211 Gijón (Asturias)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,449</strong></span>
-      <span>Diésel: <strong class="mono">1,659</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,449 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,092 €/L · Ahorras 4,60 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.508861,-5.677944" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.449" data-gasoleo="1.659" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">BALLENOIL</div>
-    <div class="station-addr">Avenida Campones, 14 · 33211 Gijón (Asturias)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,449</strong></span>
-      <span>Diésel: <strong class="mono">1,659</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,449 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,092 €/L · Ahorras 4,60 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.534972,-5.690167" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.449" data-gasoleo="1.659" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">PETROPRIX</div>
-    <div class="station-addr">Avenida De Los Campones, 2 · 33211 Gijón (Asturias)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,449</strong></span>
-      <span>Diésel: <strong class="mono">1,659</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,449 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,092 €/L · Ahorras 4,60 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.535667,-5.689361" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.449" data-gasoleo="1.659" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="14047" data-24h="1" data-g95="1.449" data-gasoleo="1.659" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">DST</div>
     <div class="station-addr">Calle Jose Llama Fernandez, 7 · 33213 Gijón (Asturias)</div>
@@ -188,10 +189,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,449 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,092 €/L · Ahorras 4,60 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.514111,-5.726222" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,078 €/L · Ahorras 3,90 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.514111,-5.726222" data-apple-href="https://maps.apple.com/?daddr=43.514111,-5.726222&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.469" data-gasoleo="1.679" data-g98="1.669" data-glp="0.000">
+</article><article class="station-card" data-ideess="865" data-24h="1" data-g95="1.469" data-gasoleo="1.679" data-g98="1.669" data-glp="0.000">
   <div>
     <div class="station-brand">Q8</div>
     <div class="station-addr">Avenida De La Metalurgia, S/N · 33211 Gijón (Asturias)</div>
@@ -204,10 +205,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,469 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,072 €/L · Ahorras 3,60 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.525361,-5.711889" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,058 €/L · Ahorras 2,90 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.525361,-5.711889" data-apple-href="https://maps.apple.com/?daddr=43.525361,-5.711889&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.475" data-gasoleo="1.675" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="12814" data-24h="1" data-g95="1.475" data-gasoleo="1.675" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">LA ESTRELLA DE QATAR</div>
     <div class="station-addr">Zona Calle Manuel Vigil Montoto, 80 · 33691 Gijón (Asturias)</div>
@@ -220,10 +221,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,475 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,066 €/L · Ahorras 3,30 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.536861,-5.716111" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,052 €/L · Ahorras 2,60 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.536861,-5.716111" data-apple-href="https://maps.apple.com/?daddr=43.536861,-5.716111&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.509" data-gasoleo="1.719" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="14293" data-24h="0" data-g95="1.509" data-gasoleo="1.719" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">GALP</div>
     <div class="station-addr">Poligono Centro De Almacenamiento Galp Musel Gijón, Sn · 33212 Gijón (Asturias)</div>
@@ -236,90 +237,154 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,509 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,032 €/L · Ahorras 1,60 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.547972,-5.694139" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,018 €/L · Ahorras 0,90 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.547972,-5.694139" data-apple-href="https://maps.apple.com/?daddr=43.547972,-5.694139&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.529" data-gasoleo="1.769" data-g98="0.000" data-glp="1.069">
+</article><article class="station-card" data-ideess="13690" data-24h="0" data-g95="1.529" data-gasoleo="1.729" data-g98="0.000" data-glp="0.000">
   <div>
-    <div class="station-brand">Q8</div>
-    <div class="station-addr">Calleja, Callejón Joaquin Alonso Diaz, 33 · 33394 Gijón (Asturias)</div>
+    <div class="station-brand">OILMARAÑA</div>
+    <div class="station-addr">Camino Del Fontan, 590 · 33392 Gijón (Asturias)</div>
     <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
+      <span>Horario: L-V: 07:30-20:00; S: 08:00-14:00</span>
       <span>95: <strong class="mono">1,529</strong></span>
-      <span>Diésel: <strong class="mono">1,769</strong></span>
+      <span>Diésel: <strong class="mono">1,729</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
     <div class="price-val mono">1,529 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,012 €/L · Ahorras 0,60 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.522278,-5.715472" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-mid diff-badge">+0,002 €/L vs media</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.495861,-5.710583" data-apple-href="https://maps.apple.com/?daddr=43.495861,-5.710583&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.559" data-gasoleo="1.799" data-g98="1.669" data-glp="0.000">
+</article><article class="station-card" data-ideess="14980" data-24h="1" data-g95="1.539" data-gasoleo="1.759" data-g98="0.000" data-glp="1.069">
   <div>
-    <div class="station-brand">REPSOL</div>
-    <div class="station-addr">Carretera As-248 Km. 3,600 · 33391 Gijón (Asturias)</div>
+    <div class="station-brand">Q8</div>
+    <div class="station-addr">Calleja, Callejón Joaquin Alonso Diaz, 33 · 33394 Gijón (Asturias)</div>
     <div class="station-meta">
-      <span>Horario: L-D: 06:00-22:00</span>
-      <span>95: <strong class="mono">1,559</strong></span>
-      <span>Diésel: <strong class="mono">1,799</strong></span>
-      <span>98: <strong class="mono">1,669</strong></span>
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,539</strong></span>
+      <span>Diésel: <strong class="mono">1,759</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,559 €/L</div>
-    <div><span class="badge badge-mid diff-badge">+0,018 €/L vs media</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.507750,-5.658528" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,539 €/L</div>
+    <div><span class="badge badge-mid diff-badge">+0,012 €/L vs media</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.522278,-5.715472" data-apple-href="https://maps.apple.com/?daddr=43.522278,-5.715472&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.569" data-gasoleo="1.749" data-g98="1.709" data-glp="0.000">
+</article><article class="station-card" data-ideess="876" data-24h="0" data-g95="1.549" data-gasoleo="1.749" data-g98="1.689" data-glp="0.000">
   <div>
     <div class="station-brand">SHELL</div>
     <div class="station-addr">Avenida De Los Campones, 13 · 33211 Gijón (Asturias)</div>
     <div class="station-meta">
       <span>Horario: L-D: 07:00-23:00</span>
-      <span>95: <strong class="mono">1,569</strong></span>
+      <span>95: <strong class="mono">1,549</strong></span>
       <span>Diésel: <strong class="mono">1,749</strong></span>
-      <span>98: <strong class="mono">1,709</strong></span>
+      <span>98: <strong class="mono">1,689</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,569 €/L</div>
-    <div><span class="badge badge-mid diff-badge">+0,028 €/L vs media</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.533833,-5.691222" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,549 €/L</div>
+    <div><span class="badge badge-mid diff-badge">+0,022 €/L vs media</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.533833,-5.691222" data-apple-href="https://maps.apple.com/?daddr=43.533833,-5.691222&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.579" data-gasoleo="1.749" data-g98="1.719" data-glp="0.000">
+</article><article class="station-card" data-ideess="12147" data-24h="0" data-g95="1.549" data-gasoleo="1.749" data-g98="1.689" data-glp="0.000">
   <div>
     <div class="station-brand">SHELL</div>
     <div class="station-addr">Carretera As-19 Km. S/N · 33211 Gijón (Asturias)</div>
     <div class="station-meta">
       <span>Horario: L-D: 06:00-00:00</span>
-      <span>95: <strong class="mono">1,579</strong></span>
+      <span>95: <strong class="mono">1,549</strong></span>
       <span>Diésel: <strong class="mono">1,749</strong></span>
-      <span>98: <strong class="mono">1,719</strong></span>
+      <span>98: <strong class="mono">1,689</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,579 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,038 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.537500,-5.712250" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,549 €/L</div>
+    <div><span class="badge badge-mid diff-badge">+0,022 €/L vs media</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.537500,-5.712250" data-apple-href="https://maps.apple.com/?daddr=43.537500,-5.712250&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.579" data-gasoleo="1.799" data-g98="1.689" data-glp="0.000">
+</article><article class="station-card" data-ideess="904" data-24h="0" data-g95="1.549" data-gasoleo="1.769" data-g98="1.659" data-glp="0.000">
   <div>
-    <div class="station-brand">CARREFOUR</div>
-    <div class="station-addr">Calle Maestro Amado Moran, S/N · 33213 Gijón (Asturias)</div>
+    <div class="station-brand">REPSOL</div>
+    <div class="station-addr">Carretera As-248 Km. 3,600 · 33391 Gijón (Asturias)</div>
     <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,579</strong></span>
+      <span>Horario: L-D: 06:00-22:00</span>
+      <span>95: <strong class="mono">1,549</strong></span>
+      <span>Diésel: <strong class="mono">1,769</strong></span>
+      <span>98: <strong class="mono">1,659</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,549 €/L</div>
+    <div><span class="badge badge-mid diff-badge">+0,022 €/L vs media</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.507750,-5.658528" data-apple-href="https://maps.apple.com/?daddr=43.507750,-5.658528&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="384" data-24h="0" data-g95="1.549" data-gasoleo="1.799" data-g98="1.709" data-glp="0.000">
+  <div>
+    <div class="station-brand">REPSOL</div>
+    <div class="station-addr">Carretera As-19 Km. 4,4 · 33691 Gijón (Asturias)</div>
+    <div class="station-meta">
+      <span>Horario: L-V: 06:00-22:00; S-D: 08:00-18:00</span>
+      <span>95: <strong class="mono">1,549</strong></span>
       <span>Diésel: <strong class="mono">1,799</strong></span>
+      <span>98: <strong class="mono">1,709</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,549 €/L</div>
+    <div><span class="badge badge-mid diff-badge">+0,022 €/L vs media</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.538694,-5.721278" data-apple-href="https://maps.apple.com/?daddr=43.538694,-5.721278&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="11084" data-24h="0" data-g95="1.559" data-gasoleo="1.809" data-g98="1.669" data-glp="1.229">
+  <div>
+    <div class="station-brand">REPSOL</div>
+    <div class="station-addr">Poligono Los Campones Inters. As-19 (Parc.1 Y 4) (Tremañes-Carretera), S/N · 33211 Gijón (Asturias)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 06:00-00:00</span>
+      <span>95: <strong class="mono">1,559</strong></span>
+      <span>Diésel: <strong class="mono">1,809</strong></span>
+      <span>98: <strong class="mono">1,669</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,559 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,032 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.529889,-5.707500" data-apple-href="https://maps.apple.com/?daddr=43.529889,-5.707500&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="986" data-24h="0" data-g95="1.579" data-gasoleo="1.789" data-g98="1.689" data-glp="0.000">
+  <div>
+    <div class="station-brand">REPSOL</div>
+    <div class="station-addr">Calle Fernandez Ladreda, 45 · 33208 Gijón (Asturias)</div>
+    <div class="station-meta">
+      <span>Horario: L-V: 06:00-22:00; S-D: 08:00-22:00</span>
+      <span>95: <strong class="mono">1,579</strong></span>
+      <span>Diésel: <strong class="mono">1,789</strong></span>
       <span>98: <strong class="mono">1,689</strong></span>
     </div>
   </div>
   <div class="price-box">
     <div class="price-val mono">1,579 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,038 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.535861,-5.694139" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-high diff-badge">+0,052 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.534333,-5.668472" data-apple-href="https://maps.apple.com/?daddr=43.534333,-5.668472&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.579" data-gasoleo="1.819" data-g98="1.705" data-glp="0.000">
+</article><article class="station-card" data-ideess="962" data-24h="0" data-g95="1.579" data-gasoleo="1.789" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">REPSOL</div>
+    <div class="station-addr">Calle Carretera Carbonera , (Gasolinera), 52 · 33210 Gijón (Asturias)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 06:00-22:00</span>
+      <span>95: <strong class="mono">1,579</strong></span>
+      <span>Diésel: <strong class="mono">1,789</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,579 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,052 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.521000,-5.668889" data-apple-href="https://maps.apple.com/?daddr=43.521000,-5.668889&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="982" data-24h="0" data-g95="1.579" data-gasoleo="1.819" data-g98="1.705" data-glp="0.000">
   <div>
     <div class="station-brand">CEPSA</div>
     <div class="station-addr">Carretera N-632 Km. 60,7 · 33394 Gijón (Asturias)</div>
@@ -332,26 +397,106 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,579 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,038 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.517083,-5.584278" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-high diff-badge">+0,052 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.517083,-5.584278" data-apple-href="https://maps.apple.com/?daddr=43.517083,-5.584278&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.589" data-gasoleo="1.799" data-g98="1.699" data-glp="0.000">
+</article><article class="station-card" data-ideess="992" data-24h="1" data-g95="1.580" data-gasoleo="1.809" data-g98="1.684" data-glp="0.000">
+  <div>
+    <div class="station-brand">MOEVE</div>
+    <div class="station-addr">Avenida Constitucion, 105 · 33210 Gijón (Asturias)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,580</strong></span>
+      <span>Diésel: <strong class="mono">1,809</strong></span>
+      <span>98: <strong class="mono">1,684</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,580 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,053 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.527694,-5.676278" data-apple-href="https://maps.apple.com/?daddr=43.527694,-5.676278&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="993" data-24h="0" data-g95="1.580" data-gasoleo="1.809" data-g98="1.684" data-glp="0.000">
+  <div>
+    <div class="station-brand">MOEVE</div>
+    <div class="station-addr">Calle Severo Ochoa, 36 · 33210 Gijón (Asturias)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 06:00-22:00</span>
+      <span>95: <strong class="mono">1,580</strong></span>
+      <span>Diésel: <strong class="mono">1,809</strong></span>
+      <span>98: <strong class="mono">1,684</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,580 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,053 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.527167,-5.675944" data-apple-href="https://maps.apple.com/?daddr=43.527167,-5.675944&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="12091" data-24h="0" data-g95="1.580" data-gasoleo="1.809" data-g98="1.700" data-glp="0.000">
+  <div>
+    <div class="station-brand">MOEVE</div>
+    <div class="station-addr">Autovia As-I Km. 37 · 33390 Gijón (Asturias)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 07:00-23:00</span>
+      <span>95: <strong class="mono">1,580</strong></span>
+      <span>Diésel: <strong class="mono">1,809</strong></span>
+      <span>98: <strong class="mono">1,700</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,580 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,053 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.494083,-5.673194" data-apple-href="https://maps.apple.com/?daddr=43.494083,-5.673194&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="991" data-24h="0" data-g95="1.589" data-gasoleo="1.769" data-g98="1.699" data-glp="0.000">
   <div>
     <div class="station-brand">REPSOL</div>
-    <div class="station-addr">Calle Fernandez Ladreda, 45 · 33208 Gijón (Asturias)</div>
+    <div class="station-addr">Avenida Portugal, 44 · 33207 Gijón (Asturias)</div>
     <div class="station-meta">
-      <span>Horario: L-V: 06:00-22:00; S-D: 08:00-22:00</span>
+      <span>Horario: L-D: 06:00-00:00</span>
       <span>95: <strong class="mono">1,589</strong></span>
-      <span>Diésel: <strong class="mono">1,799</strong></span>
+      <span>Diésel: <strong class="mono">1,769</strong></span>
       <span>98: <strong class="mono">1,699</strong></span>
     </div>
   </div>
   <div class="price-box">
     <div class="price-val mono">1,589 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,048 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.534333,-5.668472" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-high diff-badge">+0,062 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.537917,-5.671306" data-apple-href="https://maps.apple.com/?daddr=43.537917,-5.671306&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.589" data-gasoleo="1.769" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="920" data-24h="0" data-g95="1.589" data-gasoleo="1.809" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">REPSOL</div>
+    <div class="station-addr">Carretera Viesques Km. S/N · 33204 Gijón (Asturias)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 07:00-23:00</span>
+      <span>95: <strong class="mono">1,589</strong></span>
+      <span>Diésel: <strong class="mono">1,809</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,589 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,062 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.532028,-5.643306" data-apple-href="https://maps.apple.com/?daddr=43.532028,-5.643306&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="12940" data-24h="0" data-g95="1.589" data-gasoleo="1.805" data-g98="1.699" data-glp="1.255">
+  <div>
+    <div class="station-brand">REPSOL</div>
+    <div class="station-addr">Carretera As-248 Km. 20 · 33209 Gijón (Asturias)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 06:00-23:00</span>
+      <span>95: <strong class="mono">1,589</strong></span>
+      <span>Diésel: <strong class="mono">1,805</strong></span>
+      <span>98: <strong class="mono">1,699</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,589 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,062 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.528778,-5.654861" data-apple-href="https://maps.apple.com/?daddr=43.528778,-5.654861&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="945" data-24h="0" data-g95="1.589" data-gasoleo="1.769" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">GALP</div>
     <div class="station-addr">Avenida De La Argentina, S/N · 33212 Gijón (Asturias)</div>
@@ -364,190 +509,73 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,589 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,048 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.538222,-5.703389" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-high diff-badge">+0,062 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.538222,-5.703389" data-apple-href="https://maps.apple.com/?daddr=43.538222,-5.703389&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.589" data-gasoleo="1.849" data-g98="1.699" data-glp="0.000">
+</article><article class="station-card" data-ideess="909" data-24h="1" data-g95="1.589" data-gasoleo="1.799" data-g98="1.699" data-glp="1.255">
   <div>
-    <div class="station-brand">EMPRESOIL</div>
-    <div class="station-addr">Calle Paulina Canga, 4 · 33211 Gijón (Asturias)</div>
+    <div class="station-brand">REPSOL</div>
+    <div class="station-addr">Avenida Constitucion, 220 · 33211 Gijón (Asturias)</div>
     <div class="station-meta">
-      <span>Horario: L-S: 06:00-22:00</span>
+      <span>Horario: L-D: 24H</span>
       <span>95: <strong class="mono">1,589</strong></span>
-      <span>Diésel: <strong class="mono">1,849</strong></span>
+      <span>Diésel: <strong class="mono">1,799</strong></span>
       <span>98: <strong class="mono">1,699</strong></span>
     </div>
   </div>
   <div class="price-box">
     <div class="price-val mono">1,589 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,048 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.533139,-5.704139" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-high diff-badge">+0,062 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.521111,-5.684722" data-apple-href="https://maps.apple.com/?daddr=43.521111,-5.684722&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.589" data-gasoleo="1.809" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">REPSOL</div>
-    <div class="station-addr">Calle Carretera Carbonera , (Gasolinera), 52 · 33210 Gijón (Asturias)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 06:00-22:00</span>
-      <span>95: <strong class="mono">1,589</strong></span>
-      <span>Diésel: <strong class="mono">1,809</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,589 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,048 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.521000,-5.668889" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.589" data-gasoleo="1.819" data-g98="1.669" data-glp="0.000">
-  <div>
-    <div class="station-brand">MOEVE</div>
-    <div class="station-addr">Avenida Constitucion, 105 · 33210 Gijón (Asturias)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,589</strong></span>
-      <span>Diésel: <strong class="mono">1,819</strong></span>
-      <span>98: <strong class="mono">1,669</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,589 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,048 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.527694,-5.676278" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.589" data-gasoleo="1.819" data-g98="1.669" data-glp="0.000">
-  <div>
-    <div class="station-brand">MOEVE</div>
-    <div class="station-addr">Calle Severo Ochoa, 36 · 33210 Gijón (Asturias)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 06:00-22:00</span>
-      <span>95: <strong class="mono">1,589</strong></span>
-      <span>Diésel: <strong class="mono">1,819</strong></span>
-      <span>98: <strong class="mono">1,669</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,589 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,048 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.527167,-5.675944" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.589" data-gasoleo="1.819" data-g98="1.705" data-glp="0.000">
-  <div>
-    <div class="station-brand">MOEVE</div>
-    <div class="station-addr">Autovia As-I Km. 37 · 33390 Gijón (Asturias)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 07:00-23:00</span>
-      <span>95: <strong class="mono">1,589</strong></span>
-      <span>Diésel: <strong class="mono">1,819</strong></span>
-      <span>98: <strong class="mono">1,705</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,589 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,048 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.494083,-5.673194" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.589" data-gasoleo="1.829" data-g98="1.749" data-glp="0.000">
-  <div>
-    <div class="station-brand">REPSOL</div>
-    <div class="station-addr">Carretera As-19 Km. 4,4 · 33691 Gijón (Asturias)</div>
-    <div class="station-meta">
-      <span>Horario: L-V: 06:00-22:00; S-D: 08:00-18:00</span>
-      <span>95: <strong class="mono">1,589</strong></span>
-      <span>Diésel: <strong class="mono">1,829</strong></span>
-      <span>98: <strong class="mono">1,749</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,589 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,048 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.538694,-5.721278" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.595" data-gasoleo="1.809" data-g98="1.735" data-glp="0.000">
-  <div>
-    <div class="station-brand">BP GIJON - CARBONERA</div>
-    <div class="station-addr">Calle Graham Bell, 575 · 33211 Gijón (Asturias)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 07:00-22:00</span>
-      <span>95: <strong class="mono">1,595</strong></span>
-      <span>Diésel: <strong class="mono">1,809</strong></span>
-      <span>98: <strong class="mono">1,735</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,595 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,054 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.506472,-5.679194" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.599" data-gasoleo="1.789" data-g98="1.709" data-glp="0.000">
-  <div>
-    <div class="station-brand">REPSOL</div>
-    <div class="station-addr">Avenida Portugal, 44 · 33207 Gijón (Asturias)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 06:00-00:00</span>
-      <span>95: <strong class="mono">1,599</strong></span>
-      <span>Diésel: <strong class="mono">1,789</strong></span>
-      <span>98: <strong class="mono">1,709</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,599 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,058 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.537917,-5.671306" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.599" data-gasoleo="1.809" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="907" data-24h="0" data-g95="1.595" data-gasoleo="1.795" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">REPSOL</div>
     <div class="station-addr">Cl Santa Doradia 22 · 33202 Gijón (Asturias)</div>
     <div class="station-meta">
       <span>Horario: L-D: 06:00-22:00</span>
-      <span>95: <strong class="mono">1,599</strong></span>
-      <span>Diésel: <strong class="mono">1,809</strong></span>
+      <span>95: <strong class="mono">1,595</strong></span>
+      <span>Diésel: <strong class="mono">1,795</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,599 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,058 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.538250,-5.657083" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.599" data-gasoleo="1.819" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">WASHMAX</div>
-    <div class="station-addr">Carretera As-247 Km. 1 · 33203 Gijón (Asturias)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 07:00-23:00</span>
-      <span>95: <strong class="mono">1,599</strong></span>
-      <span>Diésel: <strong class="mono">1,819</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,599 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,058 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.541917,-5.638167" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.599" data-gasoleo="1.829" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">REPSOL</div>
-    <div class="station-addr">Carretera Viesques Km. S/N · 33204 Gijón (Asturias)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 07:00-23:00</span>
-      <span>95: <strong class="mono">1,599</strong></span>
-      <span>Diésel: <strong class="mono">1,829</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,599 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,058 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.532028,-5.643306" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,595 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,068 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.538250,-5.657083" data-apple-href="https://maps.apple.com/?daddr=43.538250,-5.657083&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
 </article></div>
+    <div id="no-24h-msg" class="empty-filter-msg" hidden>No hay estaciones abiertas 24 horas con este carburante en Gijón. Pulsa de nuevo <strong>Solo 24h</strong> para ver todas las estaciones.</div>
   </section>
+  <section id="local-summary-block" class="info-section" data-stats="{&quot;g95&quot;: {&quot;min&quot;: 1.429, &quot;max&quot;: 1.659, &quot;avg&quot;: 1.543, &quot;nac&quot;: 1.464}, &quot;gasoleo&quot;: {&quot;min&quot;: 1.639, &quot;max&quot;: 1.829, &quot;avg&quot;: 1.753, &quot;nac&quot;: 1.693}, &quot;g98&quot;: {&quot;min&quot;: 1.659, &quot;max&quot;: 1.739, &quot;avg&quot;: 1.696, &quot;nac&quot;: 1.661}, &quot;glp&quot;: {&quot;min&quot;: 1.069, &quot;max&quot;: 1.255, &quot;avg&quot;: 1.202, &quot;nac&quot;: 1.132}}">
+  <h2>Comparativa y ahorro en Gijón</h2>
+  <div class="info-grid">
+    <div class="info-card">
+      <h3>Frente a la media nacional</h3>
+      <div class="info-highlight mono" id="local-comp-val" style="color:var(--high);">+0,079 €/L</div>
+      <p id="local-comp-detail">Media local (1,543 €/L) frente a la media nacional (1,464 €/L): un 5,4% más cara.</p>
+    </div>
+    <div class="info-card">
+      <h3>Ahorro con depósito de <span class="js-litros-txt">50</span> L</h3>
+      <div class="info-highlight mono" id="local-save-val" style="color:var(--cheap);">1,75 €</div>
+      <p id="local-save-detail">En la estación más económica (1,429 €/L) ahorras 1,75 € vs la media nacional y hasta 11,50 € frente a la más cara local (1,659 €/L).</p>
+    </div>
+    <div class="info-card">
+      <h3>Estaciones abiertas 24 horas</h3>
+      <div class="info-highlight mono">15 de 38</div>
+      <p>De 38 estaciones registradas en Gijón. Más barata 24h: ALCAMPO (1,429 €/L).</p>
+    </div>
+  </div>
+  <h2 style="margin-top:26px;">Preguntas frecuentes en Gijón</h2>
+  <div class="faq-grid">
+    <article class="faq-card"><h3>¿Cuál es la gasolinera más barata en Gijón hoy?</h3><p>Según el boletín oficial del MITERD (06/12/2026 7:37:29), la estación más barata de Gijón es ALCAMPO, ubicada en Autopista As -2 Km. 22 (Gijón), con Gasolina 95 E5 a 1,429 €/L y horario L-D: 24H.</p></article>
+    <article class="faq-card"><h3>¿Cuánto se ahorra al llenar un depósito de 50 litros en Gijón frente a la media nacional?</h3><p>Repostando Gasolina 95 E5 en la estación más económica de Gijón (1,429 €/L frente a la media nacional de 1,464 €/L), ahorras 1,75 € en un depósito de 50 litros. Entre la estación más barata y la más cara de la zona (1,659 €/L) la diferencia alcanza 11,50 €.</p></article>
+    <article class="faq-card"><h3>¿Cuántas gasolineras 24 horas hay en Gijón?</h3><p>En Gijón hay 15 estaciones de servicio abiertas 24 horas de un total de 38 gasolineras activas. La opción 24h más económica es ALCAMPO (Autopista As -2 Km. 22) a 1,429 €/L en Gasolina 95 E5.</p></article>
+  </div>
+</section>
   <section style="margin-top:32px;"><h2>Municipios cercanos en Asturias</h2><div class="search-results"><a class="muni-link" href="oviedo.html"><span>Oviedo</span><span class="mono" style="color:var(--cheap);">20 est.</span></a><a class="muni-link" href="siero.html"><span>Siero</span><span class="mono" style="color:var(--cheap);">21 est.</span></a><a class="muni-link" href="aviles.html"><span>Avilés</span><span class="mono" style="color:var(--cheap);">15 est.</span></a><a class="muni-link" href="langreo.html"><span>Langreo</span><span class="mono" style="color:var(--cheap);">9 est.</span></a><a class="muni-link" href="valdes.html"><span>Valdés</span><span class="mono" style="color:var(--cheap);">9 est.</span></a></div></section>
 </main>
-<footer><div class="wrap">GasolineraHoy · Datos oficiales MITECO (02/12/2026 9:03:08). <a href="../index.html">Buscador nacional</a><div class="gh-footer-links" style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:10px;"><a href="../aviso-legal.html">Aviso Legal</a><a href="../privacidad.html">Privacidad</a><a href="../cookies.html">Cookies</a><a href="../contacto.html">Contacto</a></div></div></footer>
-<div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos cookies técnicas y de analítica/AdSense para mejorar tu experiencia. <a href="../cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
-<script src="../assets/app.js?v=20261203v3"></script>
+<footer><div class="wrap">GasolineraHoy España · Fuente oficial: Ministerio para la Transición Ecológica y el Reto Demográfico (MITERD, 06/12/2026 7:37:29).<div class="gh-footer-links"><a href="../sobre-nosotros.html">Sobre nosotros</a><a href="../contacto.html">Contacto</a><a href="../aviso-legal.html">Aviso Legal</a><a href="../privacidad.html">Privacidad</a><a href="../cookies.html">Cookies</a></div></div></footer>
+<div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos almacenamiento local técnico y cookies publicitarias de terceros (Google AdSense) si las aceptas. <a href="../cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
+<script src="../assets/app.js?v=20261206v1"></script>
 </body></html>

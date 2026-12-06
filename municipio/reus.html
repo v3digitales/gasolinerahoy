@@ -4,20 +4,20 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Gasolineras baratas en Reus (Tarragona) hoy</title>
-  <meta name="description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Reus. Direcciones, horarios, comparativa provincial y ruta en Google Maps.">
+  <meta name="description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Reus. Direcciones, horarios, comparativa provincial y ruta directa GPS.">
   <link rel="canonical" href="https://gasolinashoy.com/municipio/reus.html">
   <meta property="og:locale" content="es_ES">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Gasolineras baratas en Reus (Tarragona) hoy">
-  <meta property="og:description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Reus. Direcciones, horarios, comparativa provincial y ruta en Google Maps.">
+  <meta property="og:description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Reus. Direcciones, horarios, comparativa provincial y ruta directa GPS.">
   <meta property="og:url" content="https://gasolinashoy.com/municipio/reus.html">
   <meta property="og:site_name" content="GasolineraHoy España">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/style.css?v=20261203v3">
+  <link rel="stylesheet" href="../assets/style.css?v=20261206v1">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://gasolinashoy.com/"}, {"@type": "ListItem", "position": 2, "name": "Tarragona", "item": "https://gasolinashoy.com/provincia/tarragona.html"}, {"@type": "ListItem", "position": 3, "name": "Reus", "item": "https://gasolinashoy.com/municipio/reus.html"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuál es la gasolinera más barata en Reus hoy?", "acceptedAnswer": {"@type": "Answer", "text": "Según el último boletín oficial (02/12/2026 9:03:08), la estación más económica de Reus es BONAREA en Carretera Riudoms Km. 2,2."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuál es la gasolinera más barata en Reus hoy?", "acceptedAnswer": {"@type": "Answer", "text": "Según el boletín oficial del MITERD (06/12/2026 7:37:29), la estación más barata de Reus es BONAREA, ubicada en Carretera Riudoms Km. 2,2 (Reus), con Gasolina 95 E5 a 1,184 €/L y horario L-D: 24H."}}, {"@type": "Question", "name": "¿Cuánto se ahorra al llenar un depósito de 50 litros en Reus frente a la media nacional?", "acceptedAnswer": {"@type": "Answer", "text": "Repostando Gasolina 95 E5 en la estación más económica de Reus (1,184 €/L frente a la media nacional de 1,464 €/L), ahorras 14,00 € en un depósito de 50 litros. Entre la estación más barata y la más cara de la zona (1,749 €/L) la diferencia alcanza 28,25 €."}}, {"@type": "Question", "name": "¿Cuántas gasolineras 24 horas hay en Reus?", "acceptedAnswer": {"@type": "Answer", "text": "En Reus hay 11 estaciones de servicio abiertas 24 horas de un total de 21 gasolineras activas. La opción 24h más económica es BONAREA (Carretera Riudoms Km. 2,2) a 1,184 €/L en Gasolina 95 E5."}}]}</script>
 
 </head>
 <body>
@@ -39,13 +39,14 @@
   <nav class="breadcrumbs"><a href="../index.html">España</a> / <a href="../provincia/tarragona.html">Tarragona</a> / <span>Reus</span></nav>
   <section class="hero" style="padding-top:12px;">
     <h1>Gasolineras más baratas en Reus</h1>
-    <p class="lead">Comparativa en tiempo real frente a la media de Tarragona (02/12/2026 9:03:08).</p>
-    <div id="media-ref" data-g95="1.444" data-gasoleo="1.668" data-g98="1.639" data-glp="1.136"></div>
+    <p class="lead">Comparativa en tiempo real frente a la media de Tarragona (06/12/2026 7:37:29).</p>
+    <div id="media-ref" data-g95="1.432" data-gasoleo="1.652" data-g98="1.623" data-glp="1.137"></div>
   <div class="fuel-tabs" role="tablist" aria-label="Seleccionar carburante">
     <button type="button" class="fuel-btn active" data-fuel="g95">Gasolina 95 E5</button>
     <button type="button" class="fuel-btn" data-fuel="gasoleo">Gasóleo A</button>
     <button type="button" class="fuel-btn" data-fuel="g98">Gasolina 98 E5</button>
     <button type="button" class="fuel-btn" data-fuel="glp">GLP (Autogás)</button>
+    <button type="button" id="filter-24h" class="filter-24h-btn" aria-pressed="false">🕒 Solo 24h</button>
   </div>
   <div class="controls-panel" style="grid-template-columns: 1fr; max-width:340px;">
     
@@ -55,31 +56,31 @@
     </div>
   </div>
     <div class="kpi-strip">
-      <div class="kpi"><div class="lbl">Media Tarragona</div><div class="val mono" id="kpi-media-val">1,444 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media Tarragona</div><div class="val mono" id="kpi-media-val">1,432 €/L</div></div>
       <div class="kpi"><div class="lbl">Estaciones en Reus</div><div class="val mono">21</div></div>
-      <div class="kpi"><div class="lbl">Media nacional 95</div><div class="val mono">1,475 €/L</div></div>
-      <div class="kpi"><div class="lbl">Media nacional Diésel</div><div class="val mono">1,707 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media nacional 95</div><div class="val mono">1,464 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media nacional Diésel</div><div class="val mono">1,693 €/L</div></div>
     </div>
   </section>
   <section style="margin-top:20px;">
     <h2>Estaciones ordenadas por precio</h2>
-    <div class="stations-list"><article class="station-card" data-g95="1.187" data-gasoleo="1.450" data-g98="0.000" data-glp="0.000">
+    <div class="stations-list"><article class="station-card" data-ideess="12683" data-24h="1" data-g95="1.184" data-gasoleo="1.407" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">BONAREA</div>
     <div class="station-addr">Carretera Riudoms Km. 2,2 · 43206 Reus (Tarragona)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,187</strong></span>
-      <span>Diésel: <strong class="mono">1,450</strong></span>
+      <span>95: <strong class="mono">1,184</strong></span>
+      <span>Diésel: <strong class="mono">1,407</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,187 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,257 €/L · Ahorras 12,85 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.145528,1.085083" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,184 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,248 €/L · Ahorras 12,40 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.145528,1.085083" data-apple-href="https://maps.apple.com/?daddr=41.145528,1.085083&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.199" data-gasoleo="1.459" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="13698" data-24h="1" data-g95="1.199" data-gasoleo="1.459" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">GMOIL</div>
     <div class="station-addr">Calle Belgica, 9,11 · 43204 Reus (Tarragona)</div>
@@ -92,26 +93,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,199 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,245 €/L · Ahorras 12,25 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.142250,1.135111" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,233 €/L · Ahorras 11,65 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.142250,1.135111" data-apple-href="https://maps.apple.com/?daddr=41.142250,1.135111&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.239" data-gasoleo="1.479" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">ALCAMPO</div>
-    <div class="station-addr">Calle Pare Manyanet, S/N · 43205 Reus (Tarragona)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,239</strong></span>
-      <span>Diésel: <strong class="mono">1,479</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,239 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,205 €/L · Ahorras 10,25 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.145583,1.098806" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.239" data-gasoleo="1.479" data-g98="1.409" data-glp="0.000">
+</article><article class="station-card" data-ideess="3263" data-24h="1" data-g95="1.239" data-gasoleo="1.479" data-g98="1.409" data-glp="0.000">
   <div>
     <div class="station-brand">ALAS</div>
     <div class="station-addr">Avenida Sant Bernat Calbo, 16 · 43205 Reus (Tarragona)</div>
@@ -124,10 +109,26 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,239 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,205 €/L · Ahorras 10,25 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.145222,1.108222" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,193 €/L · Ahorras 9,65 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.145222,1.108222" data-apple-href="https://maps.apple.com/?daddr=41.145222,1.108222&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.269" data-gasoleo="1.529" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="12116" data-24h="1" data-g95="1.239" data-gasoleo="1.479" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">ALCAMPO</div>
+    <div class="station-addr">Calle Pare Manyanet, S/N · 43205 Reus (Tarragona)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,239</strong></span>
+      <span>Diésel: <strong class="mono">1,479</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,239 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,193 €/L · Ahorras 9,65 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.145583,1.098806" data-apple-href="https://maps.apple.com/?daddr=41.145583,1.098806&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="12860" data-24h="1" data-g95="1.269" data-gasoleo="1.529" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">ESCLATOIL</div>
     <div class="station-addr">Calle Argentina, 13 · 43204 Reus (Tarragona)</div>
@@ -140,10 +141,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,269 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,175 €/L · Ahorras 8,75 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.145639,1.132889" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,163 €/L · Ahorras 8,15 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.145639,1.132889" data-apple-href="https://maps.apple.com/?daddr=41.145639,1.132889&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.289" data-gasoleo="1.559" data-g98="1.389" data-glp="0.000">
+</article><article class="station-card" data-ideess="2002" data-24h="1" data-g95="1.289" data-gasoleo="1.559" data-g98="1.389" data-glp="0.000">
   <div>
     <div class="station-brand">ENTREAUTO</div>
     <div class="station-addr">Apel·Les Mestres 44-46 · 43206 Reus (Tarragona)</div>
@@ -156,10 +157,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,289 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,155 €/L · Ahorras 7,75 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.162944,1.071278" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,143 €/L · Ahorras 7,15 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.162944,1.071278" data-apple-href="https://maps.apple.com/?daddr=41.162944,1.071278&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.379" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="14220" data-24h="1" data-g95="1.379" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">PETROLOWCOST</div>
     <div class="station-addr">Calle Eivissa (D&#x27;), 1 · 43201 Reus (Tarragona)</div>
@@ -172,10 +173,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,379 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,065 €/L · Ahorras 3,25 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.160389,1.122722" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,053 €/L · Ahorras 2,65 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.160389,1.122722" data-apple-href="https://maps.apple.com/?daddr=41.160389,1.122722&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.384" data-gasoleo="1.647" data-g98="1.604" data-glp="0.000">
+</article><article class="station-card" data-ideess="3294" data-24h="1" data-g95="1.384" data-gasoleo="1.647" data-g98="1.604" data-glp="0.000">
   <div>
     <div class="station-brand">LORRY PETROL</div>
     <div class="station-addr">Carrer Tarragona, Cami De, 55 · 43204 Reus (Tarragona)</div>
@@ -188,26 +189,90 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,384 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,060 €/L · Ahorras 3,00 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.152306,1.114583" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,048 €/L · Ahorras 2,40 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.152306,1.114583" data-apple-href="https://maps.apple.com/?daddr=41.152306,1.114583&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.439" data-gasoleo="1.619" data-g98="1.549" data-glp="0.000">
+</article><article class="station-card" data-ideess="3061" data-24h="0" data-g95="1.434" data-gasoleo="1.464" data-g98="1.544" data-glp="0.000">
   <div>
     <div class="station-brand">GALP</div>
     <div class="station-addr">Calle Recasens I Mercade, 79 · 43206 Reus (Tarragona)</div>
     <div class="station-meta">
       <span>Horario: L-D: 06:00-22:00</span>
-      <span>95: <strong class="mono">1,439</strong></span>
-      <span>Diésel: <strong class="mono">1,619</strong></span>
-      <span>98: <strong class="mono">1,549</strong></span>
+      <span>95: <strong class="mono">1,434</strong></span>
+      <span>Diésel: <strong class="mono">1,464</strong></span>
+      <span>98: <strong class="mono">1,544</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,439 €/L</div>
-    <div><span class="badge badge-mid diff-badge">-0,005 €/L vs media</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.152222,1.083917" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,434 €/L</div>
+    <div><span class="badge badge-mid diff-badge">+0,002 €/L vs media</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.152222,1.083917" data-apple-href="https://maps.apple.com/?daddr=41.152222,1.083917&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.536" data-gasoleo="1.787" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="3336" data-24h="0" data-g95="1.525" data-gasoleo="1.715" data-g98="1.635" data-glp="0.000">
+  <div>
+    <div class="station-brand">REPSOL</div>
+    <div class="station-addr">Cl Avda. Maria Fortuny, 57 · 43205 Reus (Tarragona)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 07:00-00:00</span>
+      <span>95: <strong class="mono">1,525</strong></span>
+      <span>Diésel: <strong class="mono">1,715</strong></span>
+      <span>98: <strong class="mono">1,635</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,525 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,093 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.158528,1.117167" data-apple-href="https://maps.apple.com/?daddr=41.158528,1.117167&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="3315" data-24h="0" data-g95="1.525" data-gasoleo="1.715" data-g98="1.635" data-glp="0.000">
+  <div>
+    <div class="station-brand">REPSOL</div>
+    <div class="station-addr">Cl Montblanc, 139 · 43206 Reus (Tarragona)</div>
+    <div class="station-meta">
+      <span>Horario: L-S: 06:00-22:00; D: 06:00-14:00</span>
+      <span>95: <strong class="mono">1,525</strong></span>
+      <span>Diésel: <strong class="mono">1,715</strong></span>
+      <span>98: <strong class="mono">1,635</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,525 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,093 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.161139,1.117194" data-apple-href="https://maps.apple.com/?daddr=41.161139,1.117194&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="3265" data-24h="0" data-g95="1.535" data-gasoleo="1.735" data-g98="1.655" data-glp="0.000">
+  <div>
+    <div class="station-brand">REPSOL</div>
+    <div class="station-addr">Cr N-420, 876,8 · 43204 Reus (Tarragona)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 06:00-22:00</span>
+      <span>95: <strong class="mono">1,535</strong></span>
+      <span>Diésel: <strong class="mono">1,735</strong></span>
+      <span>98: <strong class="mono">1,655</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,535 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,103 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.149806,1.125083" data-apple-href="https://maps.apple.com/?daddr=41.149806,1.125083&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="2026" data-24h="0" data-g95="1.535" data-gasoleo="1.725" data-g98="1.695" data-glp="0.000">
+  <div>
+    <div class="station-brand">REPSOL</div>
+    <div class="station-addr">Carretera C-3141 Km. 5 · 43206 Reus (Tarragona)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 06:00-22:00</span>
+      <span>95: <strong class="mono">1,535</strong></span>
+      <span>Diésel: <strong class="mono">1,725</strong></span>
+      <span>98: <strong class="mono">1,695</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,535 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,103 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.121972,1.095056" data-apple-href="https://maps.apple.com/?daddr=41.121972,1.095056&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="12090" data-24h="1" data-g95="1.536" data-gasoleo="1.787" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">MOEVE</div>
     <div class="station-addr">Autopista Autopista A-7 Km. 1156 · 43204 Reus (Tarragona)</div>
@@ -220,138 +285,90 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,536 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,092 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.130028,1.180417" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-high diff-badge">+0,104 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.130028,1.180417" data-apple-href="https://maps.apple.com/?daddr=41.130028,1.180417&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.545" data-gasoleo="1.735" data-g98="1.705" data-glp="0.000">
-  <div>
-    <div class="station-brand">REPSOL</div>
-    <div class="station-addr">Carretera C-3141 Km. 5 · 43206 Reus (Tarragona)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 06:00-22:00</span>
-      <span>95: <strong class="mono">1,545</strong></span>
-      <span>Diésel: <strong class="mono">1,735</strong></span>
-      <span>98: <strong class="mono">1,705</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,545 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,101 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.121972,1.095056" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.555" data-gasoleo="1.735" data-g98="1.665" data-glp="0.000">
-  <div>
-    <div class="station-brand">REPSOL</div>
-    <div class="station-addr">Calle Avenida S.Bernardo Calvo, S/N · 43205 Reus (Tarragona)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 06:00-22:00</span>
-      <span>95: <strong class="mono">1,555</strong></span>
-      <span>Diésel: <strong class="mono">1,735</strong></span>
-      <span>98: <strong class="mono">1,665</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,555 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,111 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.144444,1.103333" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.555" data-gasoleo="1.725" data-g98="1.665" data-glp="0.000">
-  <div>
-    <div class="station-brand">REPSOL</div>
-    <div class="station-addr">Cl Avda. Maria Fortuny, 57 · 43205 Reus (Tarragona)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 07:00-00:00</span>
-      <span>95: <strong class="mono">1,555</strong></span>
-      <span>Diésel: <strong class="mono">1,725</strong></span>
-      <span>98: <strong class="mono">1,665</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,555 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,111 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.158528,1.117167" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.555" data-gasoleo="1.735" data-g98="1.665" data-glp="1.199">
-  <div>
-    <div class="station-brand">REPSOL</div>
-    <div class="station-addr">Avenida S.Bernat Calbo, 26/28 · 43205 Reus (Tarragona)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 06:00-22:00</span>
-      <span>95: <strong class="mono">1,555</strong></span>
-      <span>Diésel: <strong class="mono">1,735</strong></span>
-      <span>98: <strong class="mono">1,665</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,555 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,111 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.144556,1.103556" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.555" data-gasoleo="1.725" data-g98="1.665" data-glp="0.000">
-  <div>
-    <div class="station-brand">REPSOL</div>
-    <div class="station-addr">Cl Montblanc, 139 · 43206 Reus (Tarragona)</div>
-    <div class="station-meta">
-      <span>Horario: L-S: 06:00-22:00; D: 06:00-14:00</span>
-      <span>95: <strong class="mono">1,555</strong></span>
-      <span>Diésel: <strong class="mono">1,725</strong></span>
-      <span>98: <strong class="mono">1,665</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,555 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,111 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.161139,1.117194" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.565" data-gasoleo="1.745" data-g98="1.665" data-glp="0.000">
-  <div>
-    <div class="station-brand">REPSOL</div>
-    <div class="station-addr">Cl Dr.Vilaseca-Paises Catalans, 26 · 43205 Reus (Tarragona)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 06:00-22:00</span>
-      <span>95: <strong class="mono">1,565</strong></span>
-      <span>Diésel: <strong class="mono">1,745</strong></span>
-      <span>98: <strong class="mono">1,665</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,565 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,121 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.156639,1.096917" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.569" data-gasoleo="1.739" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="3249" data-24h="0" data-g95="1.539" data-gasoleo="1.739" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">REPSOL</div>
     <div class="station-addr">Carretera C-14 Direccio Reus Km. 11,24 · 43206 Reus (Tarragona)</div>
     <div class="station-meta">
       <span>Horario: L-D: 06:00-22:00</span>
-      <span>95: <strong class="mono">1,569</strong></span>
+      <span>95: <strong class="mono">1,539</strong></span>
       <span>Diésel: <strong class="mono">1,739</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,569 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,125 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.182750,1.133722" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,539 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,107 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.182750,1.133722" data-apple-href="https://maps.apple.com/?daddr=41.182750,1.133722&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.575" data-gasoleo="1.739" data-g98="1.689" data-glp="0.000">
+</article><article class="station-card" data-ideess="3292" data-24h="0" data-g95="1.545" data-gasoleo="1.725" data-g98="1.655" data-glp="0.000">
   <div>
     <div class="station-brand">REPSOL</div>
-    <div class="station-addr">Cr N-420, 876,8 · 43204 Reus (Tarragona)</div>
+    <div class="station-addr">Calle Avenida S.Bernardo Calvo, S/N · 43205 Reus (Tarragona)</div>
     <div class="station-meta">
       <span>Horario: L-D: 06:00-22:00</span>
-      <span>95: <strong class="mono">1,575</strong></span>
-      <span>Diésel: <strong class="mono">1,739</strong></span>
-      <span>98: <strong class="mono">1,689</strong></span>
+      <span>95: <strong class="mono">1,545</strong></span>
+      <span>Diésel: <strong class="mono">1,725</strong></span>
+      <span>98: <strong class="mono">1,655</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,575 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,131 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.149806,1.125083" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,545 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,113 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.144444,1.103333" data-apple-href="https://maps.apple.com/?daddr=41.144444,1.103333&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="0.000" data-gasoleo="1.585" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="3338" data-24h="0" data-g95="1.545" data-gasoleo="1.725" data-g98="1.655" data-glp="1.199">
+  <div>
+    <div class="station-brand">REPSOL</div>
+    <div class="station-addr">Avenida S.Bernat Calbo, 26/28 · 43205 Reus (Tarragona)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 06:00-22:00</span>
+      <span>95: <strong class="mono">1,545</strong></span>
+      <span>Diésel: <strong class="mono">1,725</strong></span>
+      <span>98: <strong class="mono">1,655</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,545 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,113 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.144556,1.103556" data-apple-href="https://maps.apple.com/?daddr=41.144556,1.103556&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="3310" data-24h="0" data-g95="1.545" data-gasoleo="1.725" data-g98="1.655" data-glp="0.000">
+  <div>
+    <div class="station-brand">REPSOL</div>
+    <div class="station-addr">Cl Dr.Vilaseca-Paises Catalans, 26 · 43205 Reus (Tarragona)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 06:00-22:00</span>
+      <span>95: <strong class="mono">1,545</strong></span>
+      <span>Diésel: <strong class="mono">1,725</strong></span>
+      <span>98: <strong class="mono">1,655</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,545 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,113 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.156639,1.096917" data-apple-href="https://maps.apple.com/?daddr=41.156639,1.096917&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="3330" data-24h="0" data-g95="1.549" data-gasoleo="1.745" data-g98="1.669" data-glp="0.000">
+  <div>
+    <div class="station-brand">BP</div>
+    <div class="station-addr">Calle Carretera De Salou, 111 · 43205 Reus (Tarragona)</div>
+    <div class="station-meta">
+      <span>Horario: L-V: 07:00-20:00</span>
+      <span>95: <strong class="mono">1,549</strong></span>
+      <span>Diésel: <strong class="mono">1,745</strong></span>
+      <span>98: <strong class="mono">1,669</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,549 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,117 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.141833,1.115556" data-apple-href="https://maps.apple.com/?daddr=41.141833,1.115556&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="11250" data-24h="1" data-g95="0.000" data-gasoleo="1.585" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">VILALTA</div>
     <div class="station-addr">Calle Pintor Fuster, 3 · 43203 Reus (Tarragona)</div>
@@ -364,26 +381,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,585 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,141 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.144333,1.107444" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-high diff-badge">+0,153 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.144333,1.107444" data-apple-href="https://maps.apple.com/?daddr=41.144333,1.107444&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.595" data-gasoleo="1.759" data-g98="1.715" data-glp="0.000">
-  <div>
-    <div class="station-brand">BP</div>
-    <div class="station-addr">Calle Carretera De Salou, 111 · 43205 Reus (Tarragona)</div>
-    <div class="station-meta">
-      <span>Horario: L-V: 07:00-20:00</span>
-      <span>95: <strong class="mono">1,595</strong></span>
-      <span>Diésel: <strong class="mono">1,759</strong></span>
-      <span>98: <strong class="mono">1,715</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,595 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,151 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.141833,1.115556" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.749" data-gasoleo="1.899" data-g98="1.799" data-glp="0.000">
+</article><article class="station-card" data-ideess="3248" data-24h="1" data-g95="1.749" data-gasoleo="1.899" data-g98="1.799" data-glp="0.000">
   <div>
     <div class="station-brand">REPSOL</div>
     <div class="station-addr">Carretera C-14 Direccio Montblanc Km. 10,96 · 43206 Reus (Tarragona)</div>
@@ -396,14 +397,41 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,749 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,305 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.180278,1.133111" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-high diff-badge">+0,317 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.180278,1.133111" data-apple-href="https://maps.apple.com/?daddr=41.180278,1.133111&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
 </article></div>
+    <div id="no-24h-msg" class="empty-filter-msg" hidden>No hay estaciones abiertas 24 horas con este carburante en Reus. Pulsa de nuevo <strong>Solo 24h</strong> para ver todas las estaciones.</div>
   </section>
+  <section id="local-summary-block" class="info-section" data-stats="{&quot;g95&quot;: {&quot;min&quot;: 1.184, &quot;max&quot;: 1.749, &quot;avg&quot;: 1.437, &quot;nac&quot;: 1.464}, &quot;gasoleo&quot;: {&quot;min&quot;: 1.407, &quot;max&quot;: 1.899, &quot;avg&quot;: 1.64, &quot;nac&quot;: 1.693}, &quot;g98&quot;: {&quot;min&quot;: 1.389, &quot;max&quot;: 1.799, &quot;avg&quot;: 1.615, &quot;nac&quot;: 1.661}, &quot;glp&quot;: {&quot;min&quot;: 1.199, &quot;max&quot;: 1.199, &quot;avg&quot;: 1.199, &quot;nac&quot;: 1.132}}">
+  <h2>Comparativa y ahorro en Reus</h2>
+  <div class="info-grid">
+    <div class="info-card">
+      <h3>Frente a la media nacional</h3>
+      <div class="info-highlight mono" id="local-comp-val" style="color:var(--cheap);">-0,027 €/L</div>
+      <p id="local-comp-detail">Media local (1,437 €/L) frente a la media nacional (1,464 €/L): un 1,8% más barata.</p>
+    </div>
+    <div class="info-card">
+      <h3>Ahorro con depósito de <span class="js-litros-txt">50</span> L</h3>
+      <div class="info-highlight mono" id="local-save-val" style="color:var(--cheap);">14,00 €</div>
+      <p id="local-save-detail">En la estación más económica (1,184 €/L) ahorras 14,00 € vs la media nacional y hasta 28,25 € frente a la más cara local (1,749 €/L).</p>
+    </div>
+    <div class="info-card">
+      <h3>Estaciones abiertas 24 horas</h3>
+      <div class="info-highlight mono">11 de 21</div>
+      <p>De 21 estaciones registradas en Reus. Más barata 24h: BONAREA (1,184 €/L).</p>
+    </div>
+  </div>
+  <h2 style="margin-top:26px;">Preguntas frecuentes en Reus</h2>
+  <div class="faq-grid">
+    <article class="faq-card"><h3>¿Cuál es la gasolinera más barata en Reus hoy?</h3><p>Según el boletín oficial del MITERD (06/12/2026 7:37:29), la estación más barata de Reus es BONAREA, ubicada en Carretera Riudoms Km. 2,2 (Reus), con Gasolina 95 E5 a 1,184 €/L y horario L-D: 24H.</p></article>
+    <article class="faq-card"><h3>¿Cuánto se ahorra al llenar un depósito de 50 litros en Reus frente a la media nacional?</h3><p>Repostando Gasolina 95 E5 en la estación más económica de Reus (1,184 €/L frente a la media nacional de 1,464 €/L), ahorras 14,00 € en un depósito de 50 litros. Entre la estación más barata y la más cara de la zona (1,749 €/L) la diferencia alcanza 28,25 €.</p></article>
+    <article class="faq-card"><h3>¿Cuántas gasolineras 24 horas hay en Reus?</h3><p>En Reus hay 11 estaciones de servicio abiertas 24 horas de un total de 21 gasolineras activas. La opción 24h más económica es BONAREA (Carretera Riudoms Km. 2,2) a 1,184 €/L en Gasolina 95 E5.</p></article>
+  </div>
+</section>
   <section style="margin-top:32px;"><h2>Municipios cercanos en Tarragona</h2><div class="search-results"><a class="muni-link" href="tarragona.html"><span>Tarragona</span><span class="mono" style="color:var(--cheap);">28 est.</span></a><a class="muni-link" href="amposta.html"><span>Amposta</span><span class="mono" style="color:var(--cheap);">10 est.</span></a><a class="muni-link" href="valls.html"><span>Valls</span><span class="mono" style="color:var(--cheap);">10 est.</span></a></div></section>
 </main>
-<footer><div class="wrap">GasolineraHoy · Datos oficiales MITECO (02/12/2026 9:03:08). <a href="../index.html">Buscador nacional</a><div class="gh-footer-links" style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:10px;"><a href="../aviso-legal.html">Aviso Legal</a><a href="../privacidad.html">Privacidad</a><a href="../cookies.html">Cookies</a><a href="../contacto.html">Contacto</a></div></div></footer>
-<div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos cookies técnicas y de analítica/AdSense para mejorar tu experiencia. <a href="../cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
-<script src="../assets/app.js?v=20261203v3"></script>
+<footer><div class="wrap">GasolineraHoy España · Fuente oficial: Ministerio para la Transición Ecológica y el Reto Demográfico (MITERD, 06/12/2026 7:37:29).<div class="gh-footer-links"><a href="../sobre-nosotros.html">Sobre nosotros</a><a href="../contacto.html">Contacto</a><a href="../aviso-legal.html">Aviso Legal</a><a href="../privacidad.html">Privacidad</a><a href="../cookies.html">Cookies</a></div></div></footer>
+<div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos almacenamiento local técnico y cookies publicitarias de terceros (Google AdSense) si las aceptas. <a href="../cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
+<script src="../assets/app.js?v=20261206v1"></script>
 </body></html>

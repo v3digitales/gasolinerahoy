@@ -4,20 +4,20 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Gasolineras baratas en Arteixo (Coruña (A)) hoy</title>
-  <meta name="description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Arteixo. Direcciones, horarios, comparativa provincial y ruta en Google Maps.">
+  <meta name="description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Arteixo. Direcciones, horarios, comparativa provincial y ruta directa GPS.">
   <link rel="canonical" href="https://gasolinashoy.com/municipio/arteixo.html">
   <meta property="og:locale" content="es_ES">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Gasolineras baratas en Arteixo (Coruña (A)) hoy">
-  <meta property="og:description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Arteixo. Direcciones, horarios, comparativa provincial y ruta en Google Maps.">
+  <meta property="og:description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Arteixo. Direcciones, horarios, comparativa provincial y ruta directa GPS.">
   <meta property="og:url" content="https://gasolinashoy.com/municipio/arteixo.html">
   <meta property="og:site_name" content="GasolineraHoy España">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/style.css?v=20261203v3">
+  <link rel="stylesheet" href="../assets/style.css?v=20261206v1">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://gasolinashoy.com/"}, {"@type": "ListItem", "position": 2, "name": "Coruña (A)", "item": "https://gasolinashoy.com/provincia/coruna-a.html"}, {"@type": "ListItem", "position": 3, "name": "Arteixo", "item": "https://gasolinashoy.com/municipio/arteixo.html"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuál es la gasolinera más barata en Arteixo hoy?", "acceptedAnswer": {"@type": "Answer", "text": "Según el último boletín oficial (02/12/2026 9:03:08), la estación más económica de Arteixo es PLENERGY en Avenida De La Diputación Polígono Sabón, 4."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuál es la gasolinera más barata en Arteixo hoy?", "acceptedAnswer": {"@type": "Answer", "text": "Según el boletín oficial del MITERD (06/12/2026 7:37:29), la estación más barata de Arteixo es PLENERGY, ubicada en Avenida De La Diputación Polígono Sabón, 4 (Arteixo), con Gasolina 95 E5 a 1,269 €/L y horario L-D: 24H."}}, {"@type": "Question", "name": "¿Cuánto se ahorra al llenar un depósito de 50 litros en Arteixo frente a la media nacional?", "acceptedAnswer": {"@type": "Answer", "text": "Repostando Gasolina 95 E5 en la estación más económica de Arteixo (1,269 €/L frente a la media nacional de 1,464 €/L), ahorras 9,75 € en un depósito de 50 litros. Entre la estación más barata y la más cara de la zona (1,555 €/L) la diferencia alcanza 14,30 €."}}, {"@type": "Question", "name": "¿Cuántas gasolineras 24 horas hay en Arteixo?", "acceptedAnswer": {"@type": "Answer", "text": "En Arteixo hay 4 estaciones de servicio abiertas 24 horas de un total de 12 gasolineras activas. La opción 24h más económica es PLENERGY (Avenida De La Diputación Polígono Sabón, 4) a 1,269 €/L en Gasolina 95 E5."}}]}</script>
 
 </head>
 <body>
@@ -39,13 +39,14 @@
   <nav class="breadcrumbs"><a href="../index.html">España</a> / <a href="../provincia/coruna-a.html">Coruña (A)</a> / <span>Arteixo</span></nav>
   <section class="hero" style="padding-top:12px;">
     <h1>Gasolineras más baratas en Arteixo</h1>
-    <p class="lead">Comparativa en tiempo real frente a la media de Coruña (A) (02/12/2026 9:03:08).</p>
-    <div id="media-ref" data-g95="1.470" data-gasoleo="1.719" data-g98="1.687" data-glp="1.097"></div>
+    <p class="lead">Comparativa en tiempo real frente a la media de Coruña (A) (06/12/2026 7:37:29).</p>
+    <div id="media-ref" data-g95="1.458" data-gasoleo="1.707" data-g98="1.675" data-glp="1.097"></div>
   <div class="fuel-tabs" role="tablist" aria-label="Seleccionar carburante">
     <button type="button" class="fuel-btn active" data-fuel="g95">Gasolina 95 E5</button>
     <button type="button" class="fuel-btn" data-fuel="gasoleo">Gasóleo A</button>
     <button type="button" class="fuel-btn" data-fuel="g98">Gasolina 98 E5</button>
     <button type="button" class="fuel-btn" data-fuel="glp">GLP (Autogás)</button>
+    <button type="button" id="filter-24h" class="filter-24h-btn" aria-pressed="false">🕒 Solo 24h</button>
   </div>
   <div class="controls-panel" style="grid-template-columns: 1fr; max-width:340px;">
     
@@ -55,15 +56,15 @@
     </div>
   </div>
     <div class="kpi-strip">
-      <div class="kpi"><div class="lbl">Media Coruña (A)</div><div class="val mono" id="kpi-media-val">1,470 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media Coruña (A)</div><div class="val mono" id="kpi-media-val">1,458 €/L</div></div>
       <div class="kpi"><div class="lbl">Estaciones en Arteixo</div><div class="val mono">12</div></div>
-      <div class="kpi"><div class="lbl">Media nacional 95</div><div class="val mono">1,475 €/L</div></div>
-      <div class="kpi"><div class="lbl">Media nacional Diésel</div><div class="val mono">1,707 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media nacional 95</div><div class="val mono">1,464 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media nacional Diésel</div><div class="val mono">1,693 €/L</div></div>
     </div>
   </section>
   <section style="margin-top:20px;">
     <h2>Estaciones ordenadas por precio</h2>
-    <div class="stations-list"><article class="station-card" data-g95="1.269" data-gasoleo="1.459" data-g98="0.000" data-glp="0.000">
+    <div class="stations-list"><article class="station-card" data-ideess="16434" data-24h="1" data-g95="1.269" data-gasoleo="1.459" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">PLENERGY</div>
     <div class="station-addr">Avenida De La Diputación Polígono Sabón, 4 · 15142 Arteixo (Coruña (A))</div>
@@ -76,10 +77,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,269 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,201 €/L · Ahorras 10,05 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.316861,-8.494444" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,189 €/L · Ahorras 9,45 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.316861,-8.494444" data-apple-href="https://maps.apple.com/?daddr=43.316861,-8.494444&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.269" data-gasoleo="1.459" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="15196" data-24h="1" data-g95="1.269" data-gasoleo="1.459" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">PETROPRIX</div>
     <div class="station-addr">Avenida De Finisterre, 145 · 15142 Arteixo (Coruña (A))</div>
@@ -92,10 +93,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,269 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,201 €/L · Ahorras 10,05 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.307444,-8.505944" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,189 €/L · Ahorras 9,45 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.307444,-8.505944" data-apple-href="https://maps.apple.com/?daddr=43.307444,-8.505944&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.289" data-gasoleo="1.469" data-g98="1.599" data-glp="0.999">
+</article><article class="station-card" data-ideess="15536" data-24h="0" data-g95="1.289" data-gasoleo="1.469" data-g98="1.599" data-glp="0.999">
   <div>
     <div class="station-brand">CARBUGAL SABÓN</div>
     <div class="station-addr">Avenida Diputacion, 0 · 15141 Arteixo (Coruña (A))</div>
@@ -108,26 +109,42 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,289 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,181 €/L · Ahorras 9,05 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.317444,-8.498389" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,169 €/L · Ahorras 8,45 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.317444,-8.498389" data-apple-href="https://maps.apple.com/?daddr=43.317444,-8.498389&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.379" data-gasoleo="1.629" data-g98="1.659" data-glp="0.000">
+</article><article class="station-card" data-ideess="604" data-24h="0" data-g95="1.289" data-gasoleo="1.469" data-g98="1.599" data-glp="0.000">
+  <div>
+    <div class="station-brand">CARBUGAL VILARRODÍS</div>
+    <div class="station-addr">Avenida Alcalde Manuel Platas Varela, 101 · 15141 Arteixo (Coruña (A))</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 07:00-23:00</span>
+      <span>95: <strong class="mono">1,289</strong></span>
+      <span>Diésel: <strong class="mono">1,469</strong></span>
+      <span>98: <strong class="mono">1,599</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,289 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,169 €/L · Ahorras 8,45 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.317500,-8.479167" data-apple-href="https://maps.apple.com/?daddr=43.317500,-8.479167&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="15190" data-24h="0" data-g95="1.359" data-gasoleo="1.579" data-g98="1.639" data-glp="0.000">
   <div>
     <div class="station-brand">Q8</div>
     <div class="station-addr">Avenida Alcalde Manuel Platas Varela, 15 · 15141 Arteixo (Coruña (A))</div>
     <div class="station-meta">
       <span>Horario: L-V: 07:00-21:30; S: 10:00-15:00</span>
-      <span>95: <strong class="mono">1,379</strong></span>
-      <span>Diésel: <strong class="mono">1,629</strong></span>
-      <span>98: <strong class="mono">1,659</strong></span>
+      <span>95: <strong class="mono">1,359</strong></span>
+      <span>Diésel: <strong class="mono">1,579</strong></span>
+      <span>98: <strong class="mono">1,639</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,379 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,091 €/L · Ahorras 4,55 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.326861,-8.472028" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,359 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,099 €/L · Ahorras 4,95 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.326861,-8.472028" data-apple-href="https://maps.apple.com/?daddr=43.326861,-8.472028&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.399" data-gasoleo="1.649" data-g98="1.599" data-glp="0.999">
+</article><article class="station-card" data-ideess="15487" data-24h="0" data-g95="1.399" data-gasoleo="1.649" data-g98="1.599" data-glp="0.999">
   <div>
     <div class="station-brand">CARBUGAL MEICENDE</div>
     <div class="station-addr">Travesía Meicende, 5 · 15140 Arteixo (Coruña (A))</div>
@@ -140,106 +157,90 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,399 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,071 €/L · Ahorras 3,55 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.339611,-8.458056" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,059 €/L · Ahorras 2,95 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.339611,-8.458056" data-apple-href="https://maps.apple.com/?daddr=43.339611,-8.458056&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.469" data-gasoleo="1.749" data-g98="1.629" data-glp="1.169">
+</article><article class="station-card" data-ideess="457" data-24h="0" data-g95="1.459" data-gasoleo="1.735" data-g98="1.619" data-glp="1.169">
   <div>
     <div class="station-brand">REPSOL</div>
     <div class="station-addr">Carretera Coruña-Finisterre Km. 5 · 15140 Arteixo (Coruña (A))</div>
     <div class="station-meta">
       <span>Horario: L-D: 07:00-23:00</span>
-      <span>95: <strong class="mono">1,469</strong></span>
-      <span>Diésel: <strong class="mono">1,749</strong></span>
-      <span>98: <strong class="mono">1,629</strong></span>
+      <span>95: <strong class="mono">1,459</strong></span>
+      <span>Diésel: <strong class="mono">1,735</strong></span>
+      <span>98: <strong class="mono">1,619</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,469 €/L</div>
-    <div><span class="badge badge-mid diff-badge">-0,001 €/L vs media</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.340389,-8.456333" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,459 €/L</div>
+    <div><span class="badge badge-mid diff-badge">+0,001 €/L vs media</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.340389,-8.456333" data-apple-href="https://maps.apple.com/?daddr=43.340389,-8.456333&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.485" data-gasoleo="1.755" data-g98="1.645" data-glp="0.000">
+</article><article class="station-card" data-ideess="450" data-24h="1" data-g95="1.475" data-gasoleo="1.735" data-g98="1.635" data-glp="0.000">
   <div>
     <div class="station-brand">REPSOL</div>
     <div class="station-addr">Cr A-55, 15,3 · 15144 Arteixo (Coruña (A))</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,485</strong></span>
-      <span>Diésel: <strong class="mono">1,755</strong></span>
-      <span>98: <strong class="mono">1,645</strong></span>
+      <span>95: <strong class="mono">1,475</strong></span>
+      <span>Diésel: <strong class="mono">1,735</strong></span>
+      <span>98: <strong class="mono">1,635</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,485 €/L</div>
-    <div><span class="badge badge-mid diff-badge">+0,015 €/L vs media</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.275361,-8.529194" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,475 €/L</div>
+    <div><span class="badge badge-mid diff-badge">+0,017 €/L vs media</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.275361,-8.529194" data-apple-href="https://maps.apple.com/?daddr=43.275361,-8.529194&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.485" data-gasoleo="1.755" data-g98="1.645" data-glp="0.000">
+</article><article class="station-card" data-ideess="641" data-24h="1" data-g95="1.475" data-gasoleo="1.735" data-g98="1.635" data-glp="0.000">
   <div>
     <div class="station-brand">REPSOL</div>
     <div class="station-addr">Cr A-55, 15,3 (A-55 Km 15,39) · 15144 Arteixo (Coruña (A))</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,485</strong></span>
-      <span>Diésel: <strong class="mono">1,755</strong></span>
-      <span>98: <strong class="mono">1,645</strong></span>
+      <span>95: <strong class="mono">1,475</strong></span>
+      <span>Diésel: <strong class="mono">1,735</strong></span>
+      <span>98: <strong class="mono">1,635</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,485 €/L</div>
-    <div><span class="badge badge-mid diff-badge">+0,015 €/L vs media</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.274972,-8.528944" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,475 €/L</div>
+    <div><span class="badge badge-mid diff-badge">+0,017 €/L vs media</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.274972,-8.528944" data-apple-href="https://maps.apple.com/?daddr=43.274972,-8.528944&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.485" data-gasoleo="1.749" data-g98="1.645" data-glp="0.000">
+</article><article class="station-card" data-ideess="551" data-24h="0" data-g95="1.475" data-gasoleo="1.735" data-g98="1.635" data-glp="0.000">
   <div>
     <div class="station-brand">REPSOL</div>
     <div class="station-addr">Carretera L-410 Km. 4 · 15140 Arteixo (Coruña (A))</div>
     <div class="station-meta">
       <span>Horario: L-D: 07:00-23:00</span>
-      <span>95: <strong class="mono">1,485</strong></span>
-      <span>Diésel: <strong class="mono">1,749</strong></span>
-      <span>98: <strong class="mono">1,645</strong></span>
+      <span>95: <strong class="mono">1,475</strong></span>
+      <span>Diésel: <strong class="mono">1,735</strong></span>
+      <span>98: <strong class="mono">1,635</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,485 €/L</div>
-    <div><span class="badge badge-mid diff-badge">+0,015 €/L vs media</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.339250,-8.457889" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,475 €/L</div>
+    <div><span class="badge badge-mid diff-badge">+0,017 €/L vs media</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.339250,-8.457889" data-apple-href="https://maps.apple.com/?daddr=43.339250,-8.457889&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.489" data-gasoleo="1.755" data-g98="1.649" data-glp="0.000">
+</article><article class="station-card" data-ideess="14367" data-24h="0" data-g95="1.485" data-gasoleo="1.745" data-g98="1.645" data-glp="0.000">
   <div>
     <div class="station-brand">REPSOL</div>
     <div class="station-addr">Estrada Ac-552 Km 8.38/ Avd. Fisterra, 7 · 15142 Arteixo (Coruña (A))</div>
     <div class="station-meta">
       <span>Horario: L-D: 07:00-23:00</span>
-      <span>95: <strong class="mono">1,489</strong></span>
-      <span>Diésel: <strong class="mono">1,755</strong></span>
-      <span>98: <strong class="mono">1,649</strong></span>
+      <span>95: <strong class="mono">1,485</strong></span>
+      <span>Diésel: <strong class="mono">1,745</strong></span>
+      <span>98: <strong class="mono">1,645</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,489 €/L</div>
-    <div><span class="badge badge-mid diff-badge">+0,019 €/L vs media</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.314778,-8.493083" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,485 €/L</div>
+    <div><span class="badge badge-mid diff-badge">+0,027 €/L vs media</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.314778,-8.493083" data-apple-href="https://maps.apple.com/?daddr=43.314778,-8.493083&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.519" data-gasoleo="1.769" data-g98="1.679" data-glp="0.000">
-  <div>
-    <div class="station-brand">REPSOL</div>
-    <div class="station-addr">Carretera Cr L-410, 9 Km. 410,9 · 15141 Arteixo (Coruña (A))</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 07:00-00:00</span>
-      <span>95: <strong class="mono">1,519</strong></span>
-      <span>Diésel: <strong class="mono">1,769</strong></span>
-      <span>98: <strong class="mono">1,679</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,519 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,049 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.317500,-8.479167" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.555" data-gasoleo="1.799" data-g98="1.689" data-glp="0.000">
+</article><article class="station-card" data-ideess="11077" data-24h="0" data-g95="1.555" data-gasoleo="1.799" data-g98="1.689" data-glp="0.000">
   <div>
     <div class="station-brand">E.S. LA HERMIDA</div>
     <div class="station-addr">C-552 Km 13,800 · 15142 Arteixo (Coruña (A))</div>
@@ -252,14 +253,41 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,555 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,085 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=43.296361,-8.523583" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-high diff-badge">+0,097 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=43.296361,-8.523583" data-apple-href="https://maps.apple.com/?daddr=43.296361,-8.523583&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
 </article></div>
+    <div id="no-24h-msg" class="empty-filter-msg" hidden>No hay estaciones abiertas 24 horas con este carburante en Arteixo. Pulsa de nuevo <strong>Solo 24h</strong> para ver todas las estaciones.</div>
   </section>
+  <section id="local-summary-block" class="info-section" data-stats="{&quot;g95&quot;: {&quot;min&quot;: 1.269, &quot;max&quot;: 1.555, &quot;avg&quot;: 1.4, &quot;nac&quot;: 1.464}, &quot;gasoleo&quot;: {&quot;min&quot;: 1.459, &quot;max&quot;: 1.799, &quot;avg&quot;: 1.631, &quot;nac&quot;: 1.693}, &quot;g98&quot;: {&quot;min&quot;: 1.599, &quot;max&quot;: 1.689, &quot;avg&quot;: 1.629, &quot;nac&quot;: 1.661}, &quot;glp&quot;: {&quot;min&quot;: 0.999, &quot;max&quot;: 1.169, &quot;avg&quot;: 1.056, &quot;nac&quot;: 1.132}}">
+  <h2>Comparativa y ahorro en Arteixo</h2>
+  <div class="info-grid">
+    <div class="info-card">
+      <h3>Frente a la media nacional</h3>
+      <div class="info-highlight mono" id="local-comp-val" style="color:var(--cheap);">-0,064 €/L</div>
+      <p id="local-comp-detail">Media local (1,400 €/L) frente a la media nacional (1,464 €/L): un 4,4% más barata.</p>
+    </div>
+    <div class="info-card">
+      <h3>Ahorro con depósito de <span class="js-litros-txt">50</span> L</h3>
+      <div class="info-highlight mono" id="local-save-val" style="color:var(--cheap);">9,75 €</div>
+      <p id="local-save-detail">En la estación más económica (1,269 €/L) ahorras 9,75 € vs la media nacional y hasta 14,30 € frente a la más cara local (1,555 €/L).</p>
+    </div>
+    <div class="info-card">
+      <h3>Estaciones abiertas 24 horas</h3>
+      <div class="info-highlight mono">4 de 12</div>
+      <p>De 12 estaciones registradas en Arteixo. Más barata 24h: PLENERGY (1,269 €/L).</p>
+    </div>
+  </div>
+  <h2 style="margin-top:26px;">Preguntas frecuentes en Arteixo</h2>
+  <div class="faq-grid">
+    <article class="faq-card"><h3>¿Cuál es la gasolinera más barata en Arteixo hoy?</h3><p>Según el boletín oficial del MITERD (06/12/2026 7:37:29), la estación más barata de Arteixo es PLENERGY, ubicada en Avenida De La Diputación Polígono Sabón, 4 (Arteixo), con Gasolina 95 E5 a 1,269 €/L y horario L-D: 24H.</p></article>
+    <article class="faq-card"><h3>¿Cuánto se ahorra al llenar un depósito de 50 litros en Arteixo frente a la media nacional?</h3><p>Repostando Gasolina 95 E5 en la estación más económica de Arteixo (1,269 €/L frente a la media nacional de 1,464 €/L), ahorras 9,75 € en un depósito de 50 litros. Entre la estación más barata y la más cara de la zona (1,555 €/L) la diferencia alcanza 14,30 €.</p></article>
+    <article class="faq-card"><h3>¿Cuántas gasolineras 24 horas hay en Arteixo?</h3><p>En Arteixo hay 4 estaciones de servicio abiertas 24 horas de un total de 12 gasolineras activas. La opción 24h más económica es PLENERGY (Avenida De La Diputación Polígono Sabón, 4) a 1,269 €/L en Gasolina 95 E5.</p></article>
+  </div>
+</section>
   <section style="margin-top:32px;"><h2>Municipios cercanos en Coruña (A)</h2><div class="search-results"><a class="muni-link" href="coruna-a.html"><span>Coruña (A)</span><span class="mono" style="color:var(--cheap);">31 est.</span></a><a class="muni-link" href="santiago-de-compostela.html"><span>Santiago De Compostela</span><span class="mono" style="color:var(--cheap);">26 est.</span></a><a class="muni-link" href="naron.html"><span>Narón</span><span class="mono" style="color:var(--cheap);">13 est.</span></a><a class="muni-link" href="carballo.html"><span>Carballo</span><span class="mono" style="color:var(--cheap);">10 est.</span></a><a class="muni-link" href="oleiros.html"><span>Oleiros</span><span class="mono" style="color:var(--cheap);">9 est.</span></a></div></section>
 </main>
-<footer><div class="wrap">GasolineraHoy · Datos oficiales MITECO (02/12/2026 9:03:08). <a href="../index.html">Buscador nacional</a><div class="gh-footer-links" style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:10px;"><a href="../aviso-legal.html">Aviso Legal</a><a href="../privacidad.html">Privacidad</a><a href="../cookies.html">Cookies</a><a href="../contacto.html">Contacto</a></div></div></footer>
-<div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos cookies técnicas y de analítica/AdSense para mejorar tu experiencia. <a href="../cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
-<script src="../assets/app.js?v=20261203v3"></script>
+<footer><div class="wrap">GasolineraHoy España · Fuente oficial: Ministerio para la Transición Ecológica y el Reto Demográfico (MITERD, 06/12/2026 7:37:29).<div class="gh-footer-links"><a href="../sobre-nosotros.html">Sobre nosotros</a><a href="../contacto.html">Contacto</a><a href="../aviso-legal.html">Aviso Legal</a><a href="../privacidad.html">Privacidad</a><a href="../cookies.html">Cookies</a></div></div></footer>
+<div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos almacenamiento local técnico y cookies publicitarias de terceros (Google AdSense) si las aceptas. <a href="../cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
+<script src="../assets/app.js?v=20261206v1"></script>
 </body></html>

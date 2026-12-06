@@ -4,20 +4,20 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Gasolineras baratas en Terrassa (Barcelona) hoy</title>
-  <meta name="description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Terrassa. Direcciones, horarios, comparativa provincial y ruta en Google Maps.">
+  <meta name="description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Terrassa. Direcciones, horarios, comparativa provincial y ruta directa GPS.">
   <link rel="canonical" href="https://gasolinashoy.com/municipio/terrassa.html">
   <meta property="og:locale" content="es_ES">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Gasolineras baratas en Terrassa (Barcelona) hoy">
-  <meta property="og:description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Terrassa. Direcciones, horarios, comparativa provincial y ruta en Google Maps.">
+  <meta property="og:description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Terrassa. Direcciones, horarios, comparativa provincial y ruta directa GPS.">
   <meta property="og:url" content="https://gasolinashoy.com/municipio/terrassa.html">
   <meta property="og:site_name" content="GasolineraHoy España">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/style.css?v=20261203v3">
+  <link rel="stylesheet" href="../assets/style.css?v=20261206v1">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://gasolinashoy.com/"}, {"@type": "ListItem", "position": 2, "name": "Barcelona", "item": "https://gasolinashoy.com/provincia/barcelona.html"}, {"@type": "ListItem", "position": 3, "name": "Terrassa", "item": "https://gasolinashoy.com/municipio/terrassa.html"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuál es la gasolinera más barata en Terrassa hoy?", "acceptedAnswer": {"@type": "Answer", "text": "Según el último boletín oficial (02/12/2026 9:03:08), la estación más económica de Terrassa es PLENERGY en Avenida Del Vallès, 720 B."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuál es la gasolinera más barata en Terrassa hoy?", "acceptedAnswer": {"@type": "Answer", "text": "Según el boletín oficial del MITERD (06/12/2026 7:37:29), la estación más barata de Terrassa es PLENERGY, ubicada en Avenida Del Vallès, 720 B (Terrassa), con Gasolina 95 E5 a 1,229 €/L y horario L-D: 24H."}}, {"@type": "Question", "name": "¿Cuánto se ahorra al llenar un depósito de 50 litros en Terrassa frente a la media nacional?", "acceptedAnswer": {"@type": "Answer", "text": "Repostando Gasolina 95 E5 en la estación más económica de Terrassa (1,229 €/L frente a la media nacional de 1,464 €/L), ahorras 11,75 € en un depósito de 50 litros. Entre la estación más barata y la más cara de la zona (1,559 €/L) la diferencia alcanza 16,50 €."}}, {"@type": "Question", "name": "¿Cuántas gasolineras 24 horas hay en Terrassa?", "acceptedAnswer": {"@type": "Answer", "text": "En Terrassa hay 20 estaciones de servicio abiertas 24 horas de un total de 32 gasolineras activas. La opción 24h más económica es PLENERGY (Avenida Del Vallès, 720 B) a 1,229 €/L en Gasolina 95 E5."}}]}</script>
 
 </head>
 <body>
@@ -39,13 +39,14 @@
   <nav class="breadcrumbs"><a href="../index.html">España</a> / <a href="../provincia/barcelona.html">Barcelona</a> / <span>Terrassa</span></nav>
   <section class="hero" style="padding-top:12px;">
     <h1>Gasolineras más baratas en Terrassa</h1>
-    <p class="lead">Comparativa en tiempo real frente a la media de Barcelona (02/12/2026 9:03:08).</p>
-    <div id="media-ref" data-g95="1.447" data-gasoleo="1.661" data-g98="1.675" data-glp="1.147"></div>
+    <p class="lead">Comparativa en tiempo real frente a la media de Barcelona (06/12/2026 7:37:29).</p>
+    <div id="media-ref" data-g95="1.439" data-gasoleo="1.646" data-g98="1.667" data-glp="1.146"></div>
   <div class="fuel-tabs" role="tablist" aria-label="Seleccionar carburante">
     <button type="button" class="fuel-btn active" data-fuel="g95">Gasolina 95 E5</button>
     <button type="button" class="fuel-btn" data-fuel="gasoleo">Gasóleo A</button>
     <button type="button" class="fuel-btn" data-fuel="g98">Gasolina 98 E5</button>
     <button type="button" class="fuel-btn" data-fuel="glp">GLP (Autogás)</button>
+    <button type="button" id="filter-24h" class="filter-24h-btn" aria-pressed="false">🕒 Solo 24h</button>
   </div>
   <div class="controls-panel" style="grid-template-columns: 1fr; max-width:340px;">
     
@@ -55,31 +56,31 @@
     </div>
   </div>
     <div class="kpi-strip">
-      <div class="kpi"><div class="lbl">Media Barcelona</div><div class="val mono" id="kpi-media-val">1,447 €/L</div></div>
-      <div class="kpi"><div class="lbl">Estaciones en Terrassa</div><div class="val mono">35</div></div>
-      <div class="kpi"><div class="lbl">Media nacional 95</div><div class="val mono">1,475 €/L</div></div>
-      <div class="kpi"><div class="lbl">Media nacional Diésel</div><div class="val mono">1,707 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media Barcelona</div><div class="val mono" id="kpi-media-val">1,439 €/L</div></div>
+      <div class="kpi"><div class="lbl">Estaciones en Terrassa</div><div class="val mono">32</div></div>
+      <div class="kpi"><div class="lbl">Media nacional 95</div><div class="val mono">1,464 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media nacional Diésel</div><div class="val mono">1,693 €/L</div></div>
     </div>
   </section>
   <section style="margin-top:20px;">
     <h2>Estaciones ordenadas por precio</h2>
-    <div class="stations-list"><article class="station-card" data-g95="1.229" data-gasoleo="1.459" data-g98="0.000" data-glp="0.000">
+    <div class="stations-list"><article class="station-card" data-ideess="16231" data-24h="1" data-g95="1.229" data-gasoleo="1.457" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">PLENERGY</div>
     <div class="station-addr">Avenida Del Vallès, 720 B · 08227 Terrassa (Barcelona)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
       <span>95: <strong class="mono">1,229</strong></span>
-      <span>Diésel: <strong class="mono">1,459</strong></span>
+      <span>Diésel: <strong class="mono">1,457</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
     <div class="price-val mono">1,229 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,218 €/L · Ahorras 10,90 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.580278,2.028583" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,210 €/L · Ahorras 10,50 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.580278,2.028583" data-apple-href="https://maps.apple.com/?daddr=41.580278,2.028583&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.229" data-gasoleo="1.499" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="16472" data-24h="1" data-g95="1.229" data-gasoleo="1.499" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">PETROPRIX</div>
     <div class="station-addr">Poligono Carretera De Rubi, 300 · 08228 Terrassa (Barcelona)</div>
@@ -92,10 +93,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,229 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,218 €/L · Ahorras 10,90 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.537611,2.027639" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,210 €/L · Ahorras 10,50 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.537611,2.027639" data-apple-href="https://maps.apple.com/?daddr=41.537611,2.027639&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.229" data-gasoleo="1.459" data-g98="1.599" data-glp="0.000">
+</article><article class="station-card" data-ideess="1690" data-24h="1" data-g95="1.229" data-gasoleo="1.459" data-g98="1.599" data-glp="0.000">
   <div>
     <div class="station-brand">SUPECO</div>
     <div class="station-addr">Carretera Castellar Km. S/N · 08224 Terrassa (Barcelona)</div>
@@ -108,26 +109,26 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,229 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,218 €/L · Ahorras 10,90 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.579944,2.035000" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,210 €/L · Ahorras 10,50 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.579944,2.035000" data-apple-href="https://maps.apple.com/?daddr=41.579944,2.035000&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.246" data-gasoleo="1.509" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="12280" data-24h="1" data-g95="1.248" data-gasoleo="1.509" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">PETRO7 - PETROLIS INDEPENDENTS</div>
     <div class="station-addr">Carrer Cr. Bp-1503 De Rubi A Terrassa, 325 · 08228 Terrassa (Barcelona)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,246</strong></span>
+      <span>95: <strong class="mono">1,248</strong></span>
       <span>Diésel: <strong class="mono">1,509</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,246 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,201 €/L · Ahorras 10,05 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.534472,2.033778" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,248 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,191 €/L · Ahorras 9,55 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.534472,2.033778" data-apple-href="https://maps.apple.com/?daddr=41.534472,2.033778&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.278" data-gasoleo="1.508" data-g98="1.799" data-glp="0.000">
+</article><article class="station-card" data-ideess="2984" data-24h="1" data-g95="1.278" data-gasoleo="1.508" data-g98="1.699" data-glp="0.000">
   <div>
     <div class="station-brand">NIEVES</div>
     <div class="station-addr">Maestrazgo Esq.C/Matadepera,S/N · 08226 Terrassa (Barcelona)</div>
@@ -135,15 +136,15 @@
       <span>Horario: L-D: 24H</span>
       <span>95: <strong class="mono">1,278</strong></span>
       <span>Diésel: <strong class="mono">1,508</strong></span>
-      <span>98: <strong class="mono">1,799</strong></span>
+      <span>98: <strong class="mono">1,699</strong></span>
     </div>
   </div>
   <div class="price-box">
     <div class="price-val mono">1,278 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,169 €/L · Ahorras 8,45 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.576194,2.017028" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,161 €/L · Ahorras 8,05 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.576194,2.017028" data-apple-href="https://maps.apple.com/?daddr=41.576194,2.017028&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.279" data-gasoleo="1.509" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="13203" data-24h="1" data-g95="1.279" data-gasoleo="1.509" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">ESCLATOIL</div>
     <div class="station-addr">Avenida Josep Tarradellas,De, 2 · 08225 Terrassa (Barcelona)</div>
@@ -156,10 +157,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,279 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,168 €/L · Ahorras 8,40 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.570083,2.004694" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,160 €/L · Ahorras 8,00 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.570083,2.004694" data-apple-href="https://maps.apple.com/?daddr=41.570083,2.004694&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.279" data-gasoleo="1.509" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="16277" data-24h="1" data-g95="1.279" data-gasoleo="1.509" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">ESCLATOIL</div>
     <div class="station-addr">Calle Josep Coll, 1,7 · 08225 Terrassa (Barcelona)</div>
@@ -172,10 +173,26 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,279 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,168 €/L · Ahorras 8,40 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.591972,2.019167" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,160 €/L · Ahorras 8,00 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.591972,2.019167" data-apple-href="https://maps.apple.com/?daddr=41.591972,2.019167&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.294" data-gasoleo="1.564" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="12287" data-24h="1" data-g95="1.289" data-gasoleo="1.559" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">BALLENOIL</div>
+    <div class="station-addr">Avenida Madrid, 15 · 08227 Terrassa (Barcelona)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,289</strong></span>
+      <span>Diésel: <strong class="mono">1,559</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,289 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,150 €/L · Ahorras 7,50 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.559278,2.037667" data-apple-href="https://maps.apple.com/?daddr=41.559278,2.037667&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="14657" data-24h="1" data-g95="1.294" data-gasoleo="1.564" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">BENZOIL</div>
     <div class="station-addr">Avenida Santa Eulalia, De, 240 · 08223 Terrassa (Barcelona)</div>
@@ -188,10 +205,26 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,294 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,153 €/L · Ahorras 7,65 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.551722,2.025361" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,145 €/L · Ahorras 7,25 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.551722,2.025361" data-apple-href="https://maps.apple.com/?daddr=41.551722,2.025361&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.298" data-gasoleo="1.567" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="10669" data-24h="1" data-g95="1.295" data-gasoleo="1.539" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">PETROCAT DIRECTE</div>
+    <div class="station-addr">Calle Venus, De, 19 · 08228 Terrassa (Barcelona)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,295</strong></span>
+      <span>Diésel: <strong class="mono">1,539</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,295 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,144 €/L · Ahorras 7,20 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.543639,2.032778" data-apple-href="https://maps.apple.com/?daddr=41.543639,2.032778&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="2992" data-24h="1" data-g95="1.298" data-gasoleo="1.567" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">EVOLUTION</div>
     <div class="station-addr">Rambla Pare Alegre, 39 · 08224 Terrassa (Barcelona)</div>
@@ -204,26 +237,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,298 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,149 €/L · Ahorras 7,45 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.555806,2.007611" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,141 €/L · Ahorras 7,05 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.555806,2.007611" data-apple-href="https://maps.apple.com/?daddr=41.555806,2.007611&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.299" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">BALLENOIL</div>
-    <div class="station-addr">Avenida Madrid, 15 · 08227 Terrassa (Barcelona)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,299</strong></span>
-      <span>Diésel: <strong class="mono">1,599</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,299 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,148 €/L · Ahorras 7,40 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.559278,2.037667" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.299" data-gasoleo="1.549" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="12036" data-24h="1" data-g95="1.299" data-gasoleo="1.549" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">PETROLOWCOST</div>
     <div class="station-addr">Carretera Montcada Km. 666 · 08227 Terrassa (Barcelona)</div>
@@ -236,10 +253,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,299 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,148 €/L · Ahorras 7,40 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.557472,2.035333" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,140 €/L · Ahorras 7,00 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.557472,2.035333" data-apple-href="https://maps.apple.com/?daddr=41.557472,2.035333&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.304" data-gasoleo="1.574" data-g98="1.424" data-glp="0.000">
+</article><article class="station-card" data-ideess="10667" data-24h="0" data-g95="1.304" data-gasoleo="1.574" data-g98="1.424" data-glp="0.000">
   <div>
     <div class="station-brand">GALP</div>
     <div class="station-addr">Avenida Textil,Del, 34 · 08223 Terrassa (Barcelona)</div>
@@ -252,122 +269,58 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,304 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,143 €/L · Ahorras 7,15 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.544639,2.025056" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,135 €/L · Ahorras 6,75 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.544639,2.025056" data-apple-href="https://maps.apple.com/?daddr=41.544639,2.025056&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.305" data-gasoleo="1.519" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">PETROCAT DIRECTE</div>
-    <div class="station-addr">Calle Venus, De, 19 · 08228 Terrassa (Barcelona)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,305</strong></span>
-      <span>Diésel: <strong class="mono">1,519</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,305 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,142 €/L · Ahorras 7,10 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.543639,2.032778" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.329" data-gasoleo="1.629" data-g98="1.629" data-glp="0.000">
-  <div>
-    <div class="station-brand">PETRO VALLES</div>
-    <div class="station-addr">Calle Cami Font De Les Canyes,D, 54 · 08227 Terrassa (Barcelona)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,329</strong></span>
-      <span>Diésel: <strong class="mono">1,629</strong></span>
-      <span>98: <strong class="mono">1,629</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,329 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,118 €/L · Ahorras 5,90 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.581556,2.032944" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.329" data-gasoleo="1.629" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">PETRO VALLES</div>
-    <div class="station-addr">Carretera Castellar Km. 200 · 08226 Terrassa (Barcelona)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,329</strong></span>
-      <span>Diésel: <strong class="mono">1,629</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,329 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,118 €/L · Ahorras 5,90 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.569472,2.027167" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.329" data-gasoleo="1.629" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">PETRO VALLES</div>
-    <div class="station-addr">Avenida Jaime I, 1 · 08226 Terrassa (Barcelona)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,329</strong></span>
-      <span>Diésel: <strong class="mono">1,629</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,329 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,118 €/L · Ahorras 5,90 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.569278,2.025444" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.359" data-gasoleo="1.629" data-g98="1.579" data-glp="0.000">
+</article><article class="station-card" data-ideess="1734" data-24h="1" data-g95="1.349" data-gasoleo="1.619" data-g98="1.569" data-glp="0.000">
   <div>
     <div class="station-brand">Q8</div>
     <div class="station-addr">Colom Esquina Av Textil - Pol.Ind. Santa Margarida 2, · 08221 Terrassa (Barcelona)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,359</strong></span>
-      <span>Diésel: <strong class="mono">1,629</strong></span>
-      <span>98: <strong class="mono">1,579</strong></span>
+      <span>95: <strong class="mono">1,349</strong></span>
+      <span>Diésel: <strong class="mono">1,619</strong></span>
+      <span>98: <strong class="mono">1,569</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,359 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,088 €/L · Ahorras 4,40 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.545722,2.027500" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,349 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,090 €/L · Ahorras 4,50 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.545722,2.027500" data-apple-href="https://maps.apple.com/?daddr=41.545722,2.027500&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.359" data-gasoleo="1.629" data-g98="1.799" data-glp="0.000">
+</article><article class="station-card" data-ideess="13347" data-24h="1" data-g95="1.359" data-gasoleo="1.599" data-g98="1.799" data-glp="0.000">
   <div>
     <div class="station-brand">OCTOPO</div>
     <div class="station-addr">Avenida Bejar, 373 · 08226 Terrassa (Barcelona)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
       <span>95: <strong class="mono">1,359</strong></span>
-      <span>Diésel: <strong class="mono">1,629</strong></span>
+      <span>Diésel: <strong class="mono">1,599</strong></span>
       <span>98: <strong class="mono">1,799</strong></span>
     </div>
   </div>
   <div class="price-box">
     <div class="price-val mono">1,359 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,088 €/L · Ahorras 4,40 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.580472,2.023139" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,080 €/L · Ahorras 4,00 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.580472,2.023139" data-apple-href="https://maps.apple.com/?daddr=41.580472,2.023139&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.379" data-gasoleo="1.649" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="9130" data-24h="0" data-g95="1.369" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">COBASA</div>
     <div class="station-addr">Avenida Valles, Del, 149 · 08223 Terrassa (Barcelona)</div>
     <div class="station-meta">
       <span>Horario: L: 24H</span>
-      <span>95: <strong class="mono">1,379</strong></span>
-      <span>Diésel: <strong class="mono">1,649</strong></span>
+      <span>95: <strong class="mono">1,369</strong></span>
+      <span>Diésel: <strong class="mono">1,599</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,379 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,068 €/L · Ahorras 3,40 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.551389,2.038000" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,369 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,070 €/L · Ahorras 3,50 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.551389,2.038000" data-apple-href="https://maps.apple.com/?daddr=41.551389,2.038000&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.429" data-gasoleo="1.699" data-g98="1.629" data-glp="0.000">
+</article><article class="station-card" data-ideess="1724" data-24h="1" data-g95="1.429" data-gasoleo="1.699" data-g98="1.629" data-glp="0.000">
   <div>
     <div class="station-brand">Q8</div>
     <div class="station-addr">Ctra. De Matadepera Km 1,750 · 08226 Terrassa (Barcelona)</div>
@@ -380,58 +333,42 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,429 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,018 €/L · Ahorras 0,90 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.585333,2.019139" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,010 €/L · Ahorras 0,50 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.585333,2.019139" data-apple-href="https://maps.apple.com/?daddr=41.585333,2.019139&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.454" data-gasoleo="1.669" data-g98="0.000" data-glp="1.119">
+</article><article class="station-card" data-ideess="1865" data-24h="1" data-g95="1.444" data-gasoleo="1.639" data-g98="0.000" data-glp="1.099">
   <div>
     <div class="station-brand">GALP</div>
     <div class="station-addr">Carretera D&#x27;Olesa Km. 240 · 08224 Terrassa (Barcelona)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,454</strong></span>
-      <span>Diésel: <strong class="mono">1,669</strong></span>
+      <span>95: <strong class="mono">1,444</strong></span>
+      <span>Diésel: <strong class="mono">1,639</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,454 €/L</div>
-    <div><span class="badge badge-mid diff-badge">+0,007 €/L vs media</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.555889,1.991972" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,444 €/L</div>
+    <div><span class="badge badge-mid diff-badge">+0,005 €/L vs media</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.555889,1.991972" data-apple-href="https://maps.apple.com/?daddr=41.555889,1.991972&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.475" data-gasoleo="1.735" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="1540" data-24h="1" data-g95="1.465" data-gasoleo="1.715" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">PETROCAT DIRECTE</div>
     <div class="station-addr">Avenida Bejar, De, 399 · 08226 Terrassa (Barcelona)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,475</strong></span>
-      <span>Diésel: <strong class="mono">1,735</strong></span>
+      <span>95: <strong class="mono">1,465</strong></span>
+      <span>Diésel: <strong class="mono">1,715</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,475 €/L</div>
-    <div><span class="badge badge-mid diff-badge">+0,028 €/L vs media</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.581167,2.025194" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,465 €/L</div>
+    <div><span class="badge badge-mid diff-badge">+0,026 €/L vs media</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.581167,2.025194" data-apple-href="https://maps.apple.com/?daddr=41.581167,2.025194&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.479" data-gasoleo="1.639" data-g98="1.699" data-glp="0.000">
-  <div>
-    <div class="station-brand">REPSOL</div>
-    <div class="station-addr">Calle Roma, De, 2 · 08228 Terrassa (Barcelona)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,479</strong></span>
-      <span>Diésel: <strong class="mono">1,639</strong></span>
-      <span>98: <strong class="mono">1,699</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,479 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,032 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.533167,2.035361" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.479" data-gasoleo="1.639" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="16109" data-24h="0" data-g95="1.479" data-gasoleo="1.639" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">REPSOL</div>
     <div class="station-addr">Calle Colon, 517 · 08228 Terrassa (Barcelona)</div>
@@ -444,110 +381,201 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,479 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,032 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.542194,2.029389" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-high diff-badge">+0,040 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.542194,2.029389" data-apple-href="https://maps.apple.com/?daddr=41.542194,2.029389&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.535" data-gasoleo="1.725" data-g98="1.695" data-glp="0.000">
+</article><article class="station-card" data-ideess="2835" data-24h="1" data-g95="1.479" data-gasoleo="1.639" data-g98="1.699" data-glp="0.000">
+  <div>
+    <div class="station-brand">REPSOL</div>
+    <div class="station-addr">Calle Roma, De, 2 · 08228 Terrassa (Barcelona)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,479</strong></span>
+      <span>Diésel: <strong class="mono">1,639</strong></span>
+      <span>98: <strong class="mono">1,699</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,479 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,040 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.533167,2.035361" data-apple-href="https://maps.apple.com/?daddr=41.533167,2.035361&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="1855" data-24h="0" data-g95="1.525" data-gasoleo="1.699" data-g98="1.685" data-glp="0.000">
   <div>
     <div class="station-brand">PETROCAT</div>
     <div class="station-addr">Avenida Del Vallès, 4 · 08227 Terrassa (Barcelona)</div>
     <div class="station-meta">
       <span>Horario: L-S: 06:00-22:00</span>
-      <span>95: <strong class="mono">1,535</strong></span>
-      <span>Diésel: <strong class="mono">1,725</strong></span>
-      <span>98: <strong class="mono">1,695</strong></span>
+      <span>95: <strong class="mono">1,525</strong></span>
+      <span>Diésel: <strong class="mono">1,699</strong></span>
+      <span>98: <strong class="mono">1,685</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,535 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,088 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.548056,2.040417" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,525 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,086 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.548056,2.040417" data-apple-href="https://maps.apple.com/?daddr=41.548056,2.040417&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.535" data-gasoleo="1.725" data-g98="1.645" data-glp="0.000">
+</article><article class="station-card" data-ideess="2064" data-24h="0" data-g95="1.525" data-gasoleo="1.689" data-g98="1.635" data-glp="0.000">
   <div>
     <div class="station-brand">PETROCAT</div>
     <div class="station-addr">Carretera C-1415A Km. 20 · 08228 Terrassa (Barcelona)</div>
     <div class="station-meta">
       <span>Horario: L-D: 06:00-22:00</span>
-      <span>95: <strong class="mono">1,535</strong></span>
-      <span>Diésel: <strong class="mono">1,725</strong></span>
-      <span>98: <strong class="mono">1,645</strong></span>
+      <span>95: <strong class="mono">1,525</strong></span>
+      <span>Diésel: <strong class="mono">1,689</strong></span>
+      <span>98: <strong class="mono">1,635</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,535 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,088 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.591500,2.038222" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,525 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,086 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.591500,2.038222" data-apple-href="https://maps.apple.com/?daddr=41.591500,2.038222&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.535" data-gasoleo="1.725" data-g98="1.695" data-glp="0.000">
+</article><article class="station-card" data-ideess="10662" data-24h="0" data-g95="1.525" data-gasoleo="1.699" data-g98="1.685" data-glp="0.000">
   <div>
     <div class="station-brand">PETROCAT DIRECTE</div>
     <div class="station-addr">Avenida Valles, Del, 484 · 08226 Terrassa (Barcelona)</div>
     <div class="station-meta">
       <span>Horario: L-V: 06:00-22:00; S-D: 07:00-22:00</span>
-      <span>95: <strong class="mono">1,535</strong></span>
-      <span>Diésel: <strong class="mono">1,725</strong></span>
-      <span>98: <strong class="mono">1,695</strong></span>
+      <span>95: <strong class="mono">1,525</strong></span>
+      <span>Diésel: <strong class="mono">1,699</strong></span>
+      <span>98: <strong class="mono">1,685</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,535 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,088 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.562361,2.034694" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,525 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,086 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.562361,2.034694" data-apple-href="https://maps.apple.com/?daddr=41.562361,2.034694&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.535" data-gasoleo="1.725" data-g98="1.695" data-glp="0.000">
+</article><article class="station-card" data-ideess="8130" data-24h="0" data-g95="1.525" data-gasoleo="1.689" data-g98="1.685" data-glp="0.000">
   <div>
     <div class="station-brand">PETROCAT</div>
     <div class="station-addr">Autopista C-58 Km. 17,2 · 08220 Terrassa (Barcelona)</div>
     <div class="station-meta">
       <span>Horario: L: 06:00-22:00</span>
-      <span>95: <strong class="mono">1,535</strong></span>
-      <span>Diésel: <strong class="mono">1,725</strong></span>
-      <span>98: <strong class="mono">1,695</strong></span>
+      <span>95: <strong class="mono">1,525</strong></span>
+      <span>Diésel: <strong class="mono">1,689</strong></span>
+      <span>98: <strong class="mono">1,685</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,535 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,088 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.541917,2.050500" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,525 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,086 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.541917,2.050500" data-apple-href="https://maps.apple.com/?daddr=41.541917,2.050500&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.535" data-gasoleo="1.725" data-g98="1.695" data-glp="0.000">
+</article><article class="station-card" data-ideess="8129" data-24h="0" data-g95="1.525" data-gasoleo="1.689" data-g98="1.685" data-glp="0.000">
   <div>
     <div class="station-brand">PETROCAT KM 17</div>
     <div class="station-addr">Autopista C-58 Km. 17,2 · 08220 Terrassa (Barcelona)</div>
     <div class="station-meta">
       <span>Horario: L-D: 06:00-22:00</span>
-      <span>95: <strong class="mono">1,535</strong></span>
-      <span>Diésel: <strong class="mono">1,725</strong></span>
-      <span>98: <strong class="mono">1,695</strong></span>
+      <span>95: <strong class="mono">1,525</strong></span>
+      <span>Diésel: <strong class="mono">1,689</strong></span>
+      <span>98: <strong class="mono">1,685</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,535 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,088 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.543139,2.050611" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,525 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,086 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.543139,2.050611" data-apple-href="https://maps.apple.com/?daddr=41.543139,2.050611&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.549" data-gasoleo="1.749" data-g98="1.679" data-glp="0.000">
+</article><article class="station-card" data-ideess="2246" data-24h="1" data-g95="1.549" data-gasoleo="1.739" data-g98="1.679" data-glp="0.000">
   <div>
     <div class="station-brand">BP</div>
     <div class="station-addr">Calle Pardo Bazan, 2 · 08225 Terrassa (Barcelona)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
       <span>95: <strong class="mono">1,549</strong></span>
-      <span>Diésel: <strong class="mono">1,749</strong></span>
+      <span>Diésel: <strong class="mono">1,739</strong></span>
       <span>98: <strong class="mono">1,679</strong></span>
     </div>
   </div>
   <div class="price-box">
     <div class="price-val mono">1,549 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,102 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.575333,2.007000" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-high diff-badge">+0,110 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.575333,2.007000" data-apple-href="https://maps.apple.com/?daddr=41.575333,2.007000&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="2968" data-24h="0" data-g95="1.555" data-gasoleo="1.719" data-g98="1.665" data-glp="0.000">
+  <div>
+    <div class="station-brand">REPSOL</div>
+    <div class="station-addr">Calle Colom, 351 · 08223 Terrassa (Barcelona)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 06:00-22:00</span>
+      <span>95: <strong class="mono">1,555</strong></span>
+      <span>Diésel: <strong class="mono">1,719</strong></span>
+      <span>98: <strong class="mono">1,665</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,555 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,116 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.551722,2.026500" data-apple-href="https://maps.apple.com/?daddr=41.551722,2.026500&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="1844" data-24h="1" data-g95="1.555" data-gasoleo="1.719" data-g98="1.665" data-glp="0.000">
+  <div>
+    <div class="station-brand">REPSOL</div>
+    <div class="station-addr">Carretera C-243 Km. 10,9 · 08224 Terrassa (Barcelona)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,555</strong></span>
+      <span>Diésel: <strong class="mono">1,719</strong></span>
+      <span>98: <strong class="mono">1,665</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,555 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,116 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.540861,1.990278" data-apple-href="https://maps.apple.com/?daddr=41.540861,1.990278&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="8127" data-24h="0" data-g95="1.555" data-gasoleo="1.719" data-g98="1.665" data-glp="0.000">
+  <div>
+    <div class="station-brand">PETROCAT DIRECTE</div>
+    <div class="station-addr">Calle Rambla Pare Alegre, S/N · 08224 Terrassa (Barcelona)</div>
+    <div class="station-meta">
+      <span>Horario: L-V: 06:00-22:00; S-D: 07:00-22:00</span>
+      <span>95: <strong class="mono">1,555</strong></span>
+      <span>Diésel: <strong class="mono">1,719</strong></span>
+      <span>98: <strong class="mono">1,665</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,555 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,116 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.553389,2.007722" data-apple-href="https://maps.apple.com/?daddr=41.553389,2.007722&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
 </article></div>
+    <div id="no-24h-msg" class="empty-filter-msg" hidden>No hay estaciones abiertas 24 horas con este carburante en Terrassa. Pulsa de nuevo <strong>Solo 24h</strong> para ver todas las estaciones.</div>
   </section>
-  <section style="margin-top:32px;"><h2>Municipios cercanos en Barcelona</h2><div class="search-results"><a class="muni-link" href="barcelona.html"><span>Barcelona</span><span class="mono" style="color:var(--cheap);">74 est.</span></a><a class="muni-link" href="hospitalet-de-llobregat-l.html"><span>Hospitalet De Llobregat (L&#x27;)</span><span class="mono" style="color:var(--cheap);">28 est.</span></a><a class="muni-link" href="sabadell.html"><span>Sabadell</span><span class="mono" style="color:var(--cheap);">23 est.</span></a><a class="muni-link" href="badalona.html"><span>Badalona</span><span class="mono" style="color:var(--cheap);">17 est.</span></a><a class="muni-link" href="manresa.html"><span>Manresa</span><span class="mono" style="color:var(--cheap);">16 est.</span></a><a class="muni-link" href="mataro.html"><span>Mataró</span><span class="mono" style="color:var(--cheap);">16 est.</span></a><a class="muni-link" href="granollers.html"><span>Granollers</span><span class="mono" style="color:var(--cheap);">14 est.</span></a><a class="muni-link" href="vic.html"><span>Vic</span><span class="mono" style="color:var(--cheap);">14 est.</span></a><a class="muni-link" href="rubi.html"><span>Rubí</span><span class="mono" style="color:var(--cheap);">13 est.</span></a><a class="muni-link" href="montcada-i-reixac.html"><span>Montcada I Reixac</span><span class="mono" style="color:var(--cheap);">12 est.</span></a><a class="muni-link" href="santa-perpetua-de-mogoda.html"><span>Santa Perpètua De Mogoda</span><span class="mono" style="color:var(--cheap);">12 est.</span></a><a class="muni-link" href="igualada.html"><span>Igualada</span><span class="mono" style="color:var(--cheap);">11 est.</span></a></div></section>
+  <section id="local-summary-block" class="info-section" data-stats="{&quot;g95&quot;: {&quot;min&quot;: 1.229, &quot;max&quot;: 1.559, &quot;avg&quot;: 1.403, &quot;nac&quot;: 1.464}, &quot;gasoleo&quot;: {&quot;min&quot;: 1.457, &quot;max&quot;: 1.739, &quot;avg&quot;: 1.618, &quot;nac&quot;: 1.693}, &quot;g98&quot;: {&quot;min&quot;: 1.424, &quot;max&quot;: 1.799, &quot;avg&quot;: 1.656, &quot;nac&quot;: 1.661}, &quot;glp&quot;: {&quot;min&quot;: 1.099, &quot;max&quot;: 1.199, &quot;avg&quot;: 1.149, &quot;nac&quot;: 1.132}}">
+  <h2>Comparativa y ahorro en Terrassa</h2>
+  <div class="info-grid">
+    <div class="info-card">
+      <h3>Frente a la media nacional</h3>
+      <div class="info-highlight mono" id="local-comp-val" style="color:var(--cheap);">-0,061 €/L</div>
+      <p id="local-comp-detail">Media local (1,403 €/L) frente a la media nacional (1,464 €/L): un 4,2% más barata.</p>
+    </div>
+    <div class="info-card">
+      <h3>Ahorro con depósito de <span class="js-litros-txt">50</span> L</h3>
+      <div class="info-highlight mono" id="local-save-val" style="color:var(--cheap);">11,75 €</div>
+      <p id="local-save-detail">En la estación más económica (1,229 €/L) ahorras 11,75 € vs la media nacional y hasta 16,50 € frente a la más cara local (1,559 €/L).</p>
+    </div>
+    <div class="info-card">
+      <h3>Estaciones abiertas 24 horas</h3>
+      <div class="info-highlight mono">20 de 32</div>
+      <p>De 32 estaciones registradas en Terrassa. Más barata 24h: PLENERGY (1,229 €/L).</p>
+    </div>
+  </div>
+  <h2 style="margin-top:26px;">Preguntas frecuentes en Terrassa</h2>
+  <div class="faq-grid">
+    <article class="faq-card"><h3>¿Cuál es la gasolinera más barata en Terrassa hoy?</h3><p>Según el boletín oficial del MITERD (06/12/2026 7:37:29), la estación más barata de Terrassa es PLENERGY, ubicada en Avenida Del Vallès, 720 B (Terrassa), con Gasolina 95 E5 a 1,229 €/L y horario L-D: 24H.</p></article>
+    <article class="faq-card"><h3>¿Cuánto se ahorra al llenar un depósito de 50 litros en Terrassa frente a la media nacional?</h3><p>Repostando Gasolina 95 E5 en la estación más económica de Terrassa (1,229 €/L frente a la media nacional de 1,464 €/L), ahorras 11,75 € en un depósito de 50 litros. Entre la estación más barata y la más cara de la zona (1,559 €/L) la diferencia alcanza 16,50 €.</p></article>
+    <article class="faq-card"><h3>¿Cuántas gasolineras 24 horas hay en Terrassa?</h3><p>En Terrassa hay 20 estaciones de servicio abiertas 24 horas de un total de 32 gasolineras activas. La opción 24h más económica es PLENERGY (Avenida Del Vallès, 720 B) a 1,229 €/L en Gasolina 95 E5.</p></article>
+  </div>
+</section>
+  <section style="margin-top:32px;"><h2>Municipios cercanos en Barcelona</h2><div class="search-results"><a class="muni-link" href="barcelona.html"><span>Barcelona</span><span class="mono" style="color:var(--cheap);">74 est.</span></a><a class="muni-link" href="hospitalet-de-llobregat-l.html"><span>Hospitalet De Llobregat (L&#x27;)</span><span class="mono" style="color:var(--cheap);">28 est.</span></a><a class="muni-link" href="sabadell.html"><span>Sabadell</span><span class="mono" style="color:var(--cheap);">23 est.</span></a><a class="muni-link" href="badalona.html"><span>Badalona</span><span class="mono" style="color:var(--cheap);">17 est.</span></a><a class="muni-link" href="manresa.html"><span>Manresa</span><span class="mono" style="color:var(--cheap);">17 est.</span></a><a class="muni-link" href="mataro.html"><span>Mataró</span><span class="mono" style="color:var(--cheap);">16 est.</span></a><a class="muni-link" href="granollers.html"><span>Granollers</span><span class="mono" style="color:var(--cheap);">14 est.</span></a><a class="muni-link" href="vic.html"><span>Vic</span><span class="mono" style="color:var(--cheap);">14 est.</span></a><a class="muni-link" href="rubi.html"><span>Rubí</span><span class="mono" style="color:var(--cheap);">13 est.</span></a><a class="muni-link" href="montcada-i-reixac.html"><span>Montcada I Reixac</span><span class="mono" style="color:var(--cheap);">12 est.</span></a><a class="muni-link" href="santa-perpetua-de-mogoda.html"><span>Santa Perpètua De Mogoda</span><span class="mono" style="color:var(--cheap);">12 est.</span></a><a class="muni-link" href="igualada.html"><span>Igualada</span><span class="mono" style="color:var(--cheap);">11 est.</span></a></div></section>
 </main>
-<footer><div class="wrap">GasolineraHoy · Datos oficiales MITECO (02/12/2026 9:03:08). <a href="../index.html">Buscador nacional</a><div class="gh-footer-links" style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:10px;"><a href="../aviso-legal.html">Aviso Legal</a><a href="../privacidad.html">Privacidad</a><a href="../cookies.html">Cookies</a><a href="../contacto.html">Contacto</a></div></div></footer>
-<div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos cookies técnicas y de analítica/AdSense para mejorar tu experiencia. <a href="../cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
-<script src="../assets/app.js?v=20261203v3"></script>
+<footer><div class="wrap">GasolineraHoy España · Fuente oficial: Ministerio para la Transición Ecológica y el Reto Demográfico (MITERD, 06/12/2026 7:37:29).<div class="gh-footer-links"><a href="../sobre-nosotros.html">Sobre nosotros</a><a href="../contacto.html">Contacto</a><a href="../aviso-legal.html">Aviso Legal</a><a href="../privacidad.html">Privacidad</a><a href="../cookies.html">Cookies</a></div></div></footer>
+<div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos almacenamiento local técnico y cookies publicitarias de terceros (Google AdSense) si las aceptas. <a href="../cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
+<script src="../assets/app.js?v=20261206v1"></script>
 </body></html>

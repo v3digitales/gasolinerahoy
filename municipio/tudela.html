@@ -4,20 +4,20 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Gasolineras baratas en Tudela (Navarra) hoy</title>
-  <meta name="description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Tudela. Direcciones, horarios, comparativa provincial y ruta en Google Maps.">
+  <meta name="description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Tudela. Direcciones, horarios, comparativa provincial y ruta directa GPS.">
   <link rel="canonical" href="https://gasolinashoy.com/municipio/tudela.html">
   <meta property="og:locale" content="es_ES">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Gasolineras baratas en Tudela (Navarra) hoy">
-  <meta property="og:description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Tudela. Direcciones, horarios, comparativa provincial y ruta en Google Maps.">
+  <meta property="og:description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Tudela. Direcciones, horarios, comparativa provincial y ruta directa GPS.">
   <meta property="og:url" content="https://gasolinashoy.com/municipio/tudela.html">
   <meta property="og:site_name" content="GasolineraHoy España">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/style.css?v=20261203v3">
+  <link rel="stylesheet" href="../assets/style.css?v=20261206v1">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://gasolinashoy.com/"}, {"@type": "ListItem", "position": 2, "name": "Navarra", "item": "https://gasolinashoy.com/provincia/navarra.html"}, {"@type": "ListItem", "position": 3, "name": "Tudela", "item": "https://gasolinashoy.com/municipio/tudela.html"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuál es la gasolinera más barata en Tudela hoy?", "acceptedAnswer": {"@type": "Answer", "text": "Según el último boletín oficial (02/12/2026 9:03:08), la estación más económica de Tudela es PETROPRIX en Calle Canal De Tauste, 290."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuál es la gasolinera más barata en Tudela hoy?", "acceptedAnswer": {"@type": "Answer", "text": "Según el boletín oficial del MITERD (06/12/2026 7:37:29), la estación más barata de Tudela es PETROPRIX, ubicada en Calle Canal De Tauste, 290 (Tudela), con Gasolina 95 E5 a 1,177 €/L y horario L-D: 24H."}}, {"@type": "Question", "name": "¿Cuánto se ahorra al llenar un depósito de 50 litros en Tudela frente a la media nacional?", "acceptedAnswer": {"@type": "Answer", "text": "Repostando Gasolina 95 E5 en la estación más económica de Tudela (1,177 €/L frente a la media nacional de 1,464 €/L), ahorras 14,35 € en un depósito de 50 litros. Entre la estación más barata y la más cara de la zona (1,499 €/L) la diferencia alcanza 16,10 €."}}, {"@type": "Question", "name": "¿Cuántas gasolineras 24 horas hay en Tudela?", "acceptedAnswer": {"@type": "Answer", "text": "En Tudela hay 17 estaciones de servicio abiertas 24 horas de un total de 18 gasolineras activas. La opción 24h más económica es PETROPRIX (Calle Canal De Tauste, 290) a 1,177 €/L en Gasolina 95 E5."}}]}</script>
 
 </head>
 <body>
@@ -39,13 +39,14 @@
   <nav class="breadcrumbs"><a href="../index.html">España</a> / <a href="../provincia/navarra.html">Navarra</a> / <span>Tudela</span></nav>
   <section class="hero" style="padding-top:12px;">
     <h1>Gasolineras más baratas en Tudela</h1>
-    <p class="lead">Comparativa en tiempo real frente a la media de Navarra (02/12/2026 9:03:08).</p>
-    <div id="media-ref" data-g95="1.434" data-gasoleo="1.668" data-g98="1.671" data-glp="1.148"></div>
+    <p class="lead">Comparativa en tiempo real frente a la media de Navarra (06/12/2026 7:37:29).</p>
+    <div id="media-ref" data-g95="1.424" data-gasoleo="1.658" data-g98="1.662" data-glp="1.148"></div>
   <div class="fuel-tabs" role="tablist" aria-label="Seleccionar carburante">
     <button type="button" class="fuel-btn active" data-fuel="g95">Gasolina 95 E5</button>
     <button type="button" class="fuel-btn" data-fuel="gasoleo">Gasóleo A</button>
     <button type="button" class="fuel-btn" data-fuel="g98">Gasolina 98 E5</button>
     <button type="button" class="fuel-btn" data-fuel="glp">GLP (Autogás)</button>
+    <button type="button" id="filter-24h" class="filter-24h-btn" aria-pressed="false">🕒 Solo 24h</button>
   </div>
   <div class="controls-panel" style="grid-template-columns: 1fr; max-width:340px;">
     
@@ -55,95 +56,95 @@
     </div>
   </div>
     <div class="kpi-strip">
-      <div class="kpi"><div class="lbl">Media Navarra</div><div class="val mono" id="kpi-media-val">1,434 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media Navarra</div><div class="val mono" id="kpi-media-val">1,424 €/L</div></div>
       <div class="kpi"><div class="lbl">Estaciones en Tudela</div><div class="val mono">18</div></div>
-      <div class="kpi"><div class="lbl">Media nacional 95</div><div class="val mono">1,475 €/L</div></div>
-      <div class="kpi"><div class="lbl">Media nacional Diésel</div><div class="val mono">1,707 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media nacional 95</div><div class="val mono">1,464 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media nacional Diésel</div><div class="val mono">1,693 €/L</div></div>
     </div>
   </section>
   <section style="margin-top:20px;">
     <h2>Estaciones ordenadas por precio</h2>
-    <div class="stations-list"><article class="station-card" data-g95="1.169" data-gasoleo="1.399" data-g98="0.000" data-glp="0.000">
+    <div class="stations-list"><article class="station-card" data-ideess="14784" data-24h="1" data-g95="1.177" data-gasoleo="1.399" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">PETROPRIX</div>
     <div class="station-addr">Calle Canal De Tauste, 290 · 31500 Tudela (Navarra)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,169</strong></span>
+      <span>95: <strong class="mono">1,177</strong></span>
       <span>Diésel: <strong class="mono">1,399</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,169 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,265 €/L · Ahorras 13,25 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=42.040639,-1.590028" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,177 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,247 €/L · Ahorras 12,35 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=42.040639,-1.590028" data-apple-href="https://maps.apple.com/?daddr=42.040639,-1.590028&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.179" data-gasoleo="1.439" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="16323" data-24h="1" data-g95="1.177" data-gasoleo="1.399" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">PLENERGY</div>
     <div class="station-addr">Avenida Zaragoza, S/N · 31500 Tudela (Navarra)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,179</strong></span>
-      <span>Diésel: <strong class="mono">1,439</strong></span>
+      <span>95: <strong class="mono">1,177</strong></span>
+      <span>Diésel: <strong class="mono">1,399</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,179 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,255 €/L · Ahorras 12,75 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=42.047111,-1.594472" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,177 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,247 €/L · Ahorras 12,35 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=42.047111,-1.594472" data-apple-href="https://maps.apple.com/?daddr=42.047111,-1.594472&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.180" data-gasoleo="1.444" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="15961" data-24h="1" data-g95="1.178" data-gasoleo="1.401" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">BONAREA</div>
     <div class="station-addr">Calle Canal De Mañeru, 332 · 31500 Tudela (Navarra)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,180</strong></span>
-      <span>Diésel: <strong class="mono">1,444</strong></span>
+      <span>95: <strong class="mono">1,178</strong></span>
+      <span>Diésel: <strong class="mono">1,401</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,180 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,254 €/L · Ahorras 12,70 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=42.039139,-1.589083" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,178 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,246 €/L · Ahorras 12,30 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=42.039139,-1.589083" data-apple-href="https://maps.apple.com/?daddr=42.039139,-1.589083&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.209" data-gasoleo="1.469" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="10239" data-24h="1" data-g95="1.207" data-gasoleo="1.429" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">PLENERGY</div>
     <div class="station-addr">Carrera Corella, 2 · 31500 Tudela (Navarra)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,209</strong></span>
-      <span>Diésel: <strong class="mono">1,469</strong></span>
+      <span>95: <strong class="mono">1,207</strong></span>
+      <span>Diésel: <strong class="mono">1,429</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,209 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,225 €/L · Ahorras 11,25 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=42.062278,-1.620111" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,207 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,217 €/L · Ahorras 10,85 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=42.062278,-1.620111" data-apple-href="https://maps.apple.com/?daddr=42.062278,-1.620111&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.209" data-gasoleo="1.469" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="15746" data-24h="1" data-g95="1.207" data-gasoleo="1.429" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">PLENERGY</div>
     <div class="station-addr">Carretera Corella Km. S/N · 31500 Tudela (Navarra)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,209</strong></span>
-      <span>Diésel: <strong class="mono">1,469</strong></span>
+      <span>95: <strong class="mono">1,207</strong></span>
+      <span>Diésel: <strong class="mono">1,429</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,209 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,225 €/L · Ahorras 11,25 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=42.061194,-1.622472" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,207 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,217 €/L · Ahorras 10,85 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=42.061194,-1.622472" data-apple-href="https://maps.apple.com/?daddr=42.061194,-1.622472&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.239" data-gasoleo="1.479" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="15811" data-24h="1" data-g95="1.239" data-gasoleo="1.479" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">GM OIL</div>
     <div class="station-addr">Carrer Canal De Lodosa, S/N · 31500 Tudela (Navarra)</div>
@@ -156,26 +157,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,239 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,195 €/L · Ahorras 9,75 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=42.042972,-1.591278" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,185 €/L · Ahorras 9,25 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=42.042972,-1.591278" data-apple-href="https://maps.apple.com/?daddr=42.042972,-1.591278&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.254" data-gasoleo="1.479" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">E.S. BARDENAS</div>
-    <div class="station-addr">Poligono La Serna - Calle B - A68(N232) Salida 91, S/N · 31500 Tudela (Navarra)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,254</strong></span>
-      <span>Diésel: <strong class="mono">1,479</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,254 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,180 €/L · Ahorras 9,00 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=42.076222,-1.642889" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.256" data-gasoleo="1.464" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="1124" data-24h="0" data-g95="1.256" data-gasoleo="1.464" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">EROSKI</div>
     <div class="station-addr">Carretera Ctra. Zaragoza Km. S/N · 31500 Tudela (Navarra)</div>
@@ -188,26 +173,26 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,256 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,178 €/L · Ahorras 8,90 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=42.035500,-1.588000" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,168 €/L · Ahorras 8,40 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=42.035500,-1.588000" data-apple-href="https://maps.apple.com/?daddr=42.035500,-1.588000&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.329" data-gasoleo="1.579" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="11922" data-24h="1" data-g95="1.276" data-gasoleo="1.466" data-g98="0.000" data-glp="0.000">
   <div>
-    <div class="station-brand">AN ENERGETICOS - TUDELA 2</div>
-    <div class="station-addr">Carretera Alfaro S/N Km. 0 · 31500 Tudela (Navarra)</div>
+    <div class="station-brand">E.S. BARDENAS</div>
+    <div class="station-addr">Poligono La Serna - Calle B - A68(N232) Salida 91, S/N · 31500 Tudela (Navarra)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,329</strong></span>
-      <span>Diésel: <strong class="mono">1,579</strong></span>
+      <span>95: <strong class="mono">1,276</strong></span>
+      <span>Diésel: <strong class="mono">1,466</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,329 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,105 €/L · Ahorras 5,25 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=42.066389,-1.617778" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,276 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,148 €/L · Ahorras 7,40 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=42.076222,-1.642889" data-apple-href="https://maps.apple.com/?daddr=42.076222,-1.642889&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.329" data-gasoleo="1.579" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="9500" data-24h="1" data-g95="1.329" data-gasoleo="1.579" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">AN ENERGETICOS - TUDELA 1</div>
     <div class="station-addr">Carretera Corella Km. 3,5 · 31500 Tudela (Navarra)</div>
@@ -220,10 +205,26 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,329 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,105 €/L · Ahorras 5,25 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=42.059194,-1.640944" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,095 €/L · Ahorras 4,75 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=42.059194,-1.640944" data-apple-href="https://maps.apple.com/?daddr=42.059194,-1.640944&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.349" data-gasoleo="1.519" data-g98="0.000" data-glp="1.099">
+</article><article class="station-card" data-ideess="12705" data-24h="1" data-g95="1.329" data-gasoleo="1.579" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">AN ENERGETICOS - TUDELA 2</div>
+    <div class="station-addr">Carretera Alfaro S/N Km. 0 · 31500 Tudela (Navarra)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,329</strong></span>
+      <span>Diésel: <strong class="mono">1,579</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,329 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,095 €/L · Ahorras 4,75 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=42.066389,-1.617778" data-apple-href="https://maps.apple.com/?daddr=42.066389,-1.617778&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="11111" data-24h="1" data-g95="1.349" data-gasoleo="1.519" data-g98="0.000" data-glp="1.099">
   <div>
     <div class="station-brand">EUROCAM</div>
     <div class="station-addr">Poligono Las Labradas Manzana 12 · 31500 Tudela (Navarra)</div>
@@ -236,10 +237,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,349 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,085 €/L · Ahorras 4,25 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=42.068500,-1.637591" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,075 €/L · Ahorras 3,75 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=42.068500,-1.637591" data-apple-href="https://maps.apple.com/?daddr=42.068500,-1.637591&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.399" data-gasoleo="1.649" data-g98="1.679" data-glp="0.000">
+</article><article class="station-card" data-ideess="11325" data-24h="1" data-g95="1.399" data-gasoleo="1.649" data-g98="1.679" data-glp="0.000">
   <div>
     <div class="station-brand">CARREFOUR</div>
     <div class="station-addr">Carretera De Tarazona Km. 3 · 31500 Tudela (Navarra)</div>
@@ -252,58 +253,74 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,399 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,035 €/L · Ahorras 1,75 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=42.043861,-1.619500" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,025 €/L · Ahorras 1,25 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=42.043861,-1.619500" data-apple-href="https://maps.apple.com/?daddr=42.043861,-1.619500&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.479" data-gasoleo="1.659" data-g98="1.619" data-glp="1.189">
+</article><article class="station-card" data-ideess="1188" data-24h="1" data-g95="1.489" data-gasoleo="1.619" data-g98="1.599" data-glp="1.189">
   <div>
     <div class="station-brand">REPSOL</div>
     <div class="station-addr">Avenida Zaragoza, 73 · 31500 Tudela (Navarra)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,479</strong></span>
-      <span>Diésel: <strong class="mono">1,659</strong></span>
-      <span>98: <strong class="mono">1,619</strong></span>
+      <span>95: <strong class="mono">1,489</strong></span>
+      <span>Diésel: <strong class="mono">1,619</strong></span>
+      <span>98: <strong class="mono">1,599</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,479 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,045 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=42.052528,-1.597056" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.499" data-gasoleo="1.699" data-g98="1.699" data-glp="0.000">
-  <div>
-    <div class="station-brand">REPSOL</div>
-    <div class="station-addr">Avenida Zaragoza, 48 · 31500 Tudela (Navarra)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,499</strong></span>
-      <span>Diésel: <strong class="mono">1,699</strong></span>
-      <span>98: <strong class="mono">1,699</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,499 €/L</div>
+    <div class="price-val mono">1,489 €/L</div>
     <div><span class="badge badge-high diff-badge">+0,065 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=42.058083,-1.599861" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=42.052528,-1.597056" data-apple-href="https://maps.apple.com/?daddr=42.052528,-1.597056&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="0.000" data-gasoleo="1.507" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="11100" data-24h="1" data-g95="0.000" data-gasoleo="1.497" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">TRANSPORTES CRUZ</div>
     <div class="station-addr">Vial Rioja, 3,1 · 31500 Tudela (Navarra)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
       <span>95: <strong class="mono">—</strong></span>
-      <span>Diésel: <strong class="mono">1,507</strong></span>
+      <span>Diésel: <strong class="mono">1,497</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,507 €/L</div>
+    <div class="price-val mono">1,497 €/L</div>
     <div><span class="badge badge-high diff-badge">+0,073 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=42.064333,-1.634778" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=42.064333,-1.634778" data-apple-href="https://maps.apple.com/?daddr=42.064333,-1.634778&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="0.000" data-gasoleo="1.519" data-g98="0.000" data-glp="1.099">
+</article><article class="station-card" data-ideess="13565" data-24h="1" data-g95="1.499" data-gasoleo="1.769" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">VALCARCE</div>
+    <div class="station-addr">Poligono Montes Del Cierzo, 67 · 31500 Tudela (Navarra)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,499</strong></span>
+      <span>Diésel: <strong class="mono">1,769</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,499 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,075 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=42.121167,-1.675639" data-apple-href="https://maps.apple.com/?daddr=42.121167,-1.675639&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="1186" data-24h="1" data-g95="1.499" data-gasoleo="1.659" data-g98="1.699" data-glp="0.000">
+  <div>
+    <div class="station-brand">REPSOL</div>
+    <div class="station-addr">Avenida Zaragoza, 48 · 31500 Tudela (Navarra)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,499</strong></span>
+      <span>Diésel: <strong class="mono">1,659</strong></span>
+      <span>98: <strong class="mono">1,699</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,499 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,075 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=42.058083,-1.599861" data-apple-href="https://maps.apple.com/?daddr=42.058083,-1.599861&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="13740" data-24h="1" data-g95="0.000" data-gasoleo="1.519" data-g98="0.000" data-glp="1.099">
   <div>
     <div class="station-brand">EUROCAM</div>
     <div class="station-addr">Poligono Las Labradas Vial Asturias, 378 · 31500 Tudela (Navarra)</div>
@@ -316,26 +333,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,519 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,085 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=42.070167,-1.638444" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-high diff-badge">+0,095 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=42.070167,-1.638444" data-apple-href="https://maps.apple.com/?daddr=42.070167,-1.638444&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.559" data-gasoleo="1.759" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">VALCARCE</div>
-    <div class="station-addr">Poligono Montes Del Cierzo, 67 · 31500 Tudela (Navarra)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,559</strong></span>
-      <span>Diésel: <strong class="mono">1,759</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,559 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,125 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=42.121167,-1.675639" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="0.000" data-gasoleo="1.601" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="15371" data-24h="1" data-g95="0.000" data-gasoleo="1.601" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">PETROTUDELA</div>
     <div class="station-addr">Calle Vial B, 34 · 31500 Tudela (Navarra)</div>
@@ -348,14 +349,41 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,601 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,167 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=42.066139,-1.625806" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-high diff-badge">+0,177 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=42.066139,-1.625806" data-apple-href="https://maps.apple.com/?daddr=42.066139,-1.625806&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
 </article></div>
+    <div id="no-24h-msg" class="empty-filter-msg" hidden>No hay estaciones abiertas 24 horas con este carburante en Tudela. Pulsa de nuevo <strong>Solo 24h</strong> para ver todas las estaciones.</div>
   </section>
-  <section style="margin-top:32px;"><h2>Municipios cercanos en Navarra</h2><div class="search-results"><a class="muni-link" href="pamplona-iruna.html"><span>Pamplona/Iruña</span><span class="mono" style="color:var(--cheap);">11 est.</span></a><a class="muni-link" href="noain-valle-de-elorz-noain-elortzibar.html"><span>Noáin (Valle De Elorz)/Noain (Elortzibar)</span><span class="mono" style="color:var(--cheap);">9 est.</span></a></div></section>
+  <section id="local-summary-block" class="info-section" data-stats="{&quot;g95&quot;: {&quot;min&quot;: 1.177, &quot;max&quot;: 1.499, &quot;avg&quot;: 1.307, &quot;nac&quot;: 1.464}, &quot;gasoleo&quot;: {&quot;min&quot;: 1.399, &quot;max&quot;: 1.769, &quot;avg&quot;: 1.525, &quot;nac&quot;: 1.693}, &quot;g98&quot;: {&quot;min&quot;: 1.599, &quot;max&quot;: 1.699, &quot;avg&quot;: 1.659, &quot;nac&quot;: 1.661}, &quot;glp&quot;: {&quot;min&quot;: 1.099, &quot;max&quot;: 1.189, &quot;avg&quot;: 1.129, &quot;nac&quot;: 1.132}}">
+  <h2>Comparativa y ahorro en Tudela</h2>
+  <div class="info-grid">
+    <div class="info-card">
+      <h3>Frente a la media nacional</h3>
+      <div class="info-highlight mono" id="local-comp-val" style="color:var(--cheap);">-0,157 €/L</div>
+      <p id="local-comp-detail">Media local (1,307 €/L) frente a la media nacional (1,464 €/L): un 10,7% más barata.</p>
+    </div>
+    <div class="info-card">
+      <h3>Ahorro con depósito de <span class="js-litros-txt">50</span> L</h3>
+      <div class="info-highlight mono" id="local-save-val" style="color:var(--cheap);">14,35 €</div>
+      <p id="local-save-detail">En la estación más económica (1,177 €/L) ahorras 14,35 € vs la media nacional y hasta 16,10 € frente a la más cara local (1,499 €/L).</p>
+    </div>
+    <div class="info-card">
+      <h3>Estaciones abiertas 24 horas</h3>
+      <div class="info-highlight mono">17 de 18</div>
+      <p>De 18 estaciones registradas en Tudela. Más barata 24h: PETROPRIX (1,177 €/L).</p>
+    </div>
+  </div>
+  <h2 style="margin-top:26px;">Preguntas frecuentes en Tudela</h2>
+  <div class="faq-grid">
+    <article class="faq-card"><h3>¿Cuál es la gasolinera más barata en Tudela hoy?</h3><p>Según el boletín oficial del MITERD (06/12/2026 7:37:29), la estación más barata de Tudela es PETROPRIX, ubicada en Calle Canal De Tauste, 290 (Tudela), con Gasolina 95 E5 a 1,177 €/L y horario L-D: 24H.</p></article>
+    <article class="faq-card"><h3>¿Cuánto se ahorra al llenar un depósito de 50 litros en Tudela frente a la media nacional?</h3><p>Repostando Gasolina 95 E5 en la estación más económica de Tudela (1,177 €/L frente a la media nacional de 1,464 €/L), ahorras 14,35 € en un depósito de 50 litros. Entre la estación más barata y la más cara de la zona (1,499 €/L) la diferencia alcanza 16,10 €.</p></article>
+    <article class="faq-card"><h3>¿Cuántas gasolineras 24 horas hay en Tudela?</h3><p>En Tudela hay 17 estaciones de servicio abiertas 24 horas de un total de 18 gasolineras activas. La opción 24h más económica es PETROPRIX (Calle Canal De Tauste, 290) a 1,177 €/L en Gasolina 95 E5.</p></article>
+  </div>
+</section>
+  <section style="margin-top:32px;"><h2>Municipios cercanos en Navarra</h2><div class="search-results"><a class="muni-link" href="pamplona-iruna.html"><span>Pamplona/Iruña</span><span class="mono" style="color:var(--cheap);">11 est.</span></a></div></section>
 </main>
-<footer><div class="wrap">GasolineraHoy · Datos oficiales MITECO (02/12/2026 9:03:08). <a href="../index.html">Buscador nacional</a><div class="gh-footer-links" style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:10px;"><a href="../aviso-legal.html">Aviso Legal</a><a href="../privacidad.html">Privacidad</a><a href="../cookies.html">Cookies</a><a href="../contacto.html">Contacto</a></div></div></footer>
-<div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos cookies técnicas y de analítica/AdSense para mejorar tu experiencia. <a href="../cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
-<script src="../assets/app.js?v=20261203v3"></script>
+<footer><div class="wrap">GasolineraHoy España · Fuente oficial: Ministerio para la Transición Ecológica y el Reto Demográfico (MITERD, 06/12/2026 7:37:29).<div class="gh-footer-links"><a href="../sobre-nosotros.html">Sobre nosotros</a><a href="../contacto.html">Contacto</a><a href="../aviso-legal.html">Aviso Legal</a><a href="../privacidad.html">Privacidad</a><a href="../cookies.html">Cookies</a></div></div></footer>
+<div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos almacenamiento local técnico y cookies publicitarias de terceros (Google AdSense) si las aceptas. <a href="../cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
+<script src="../assets/app.js?v=20261206v1"></script>
 </body></html>

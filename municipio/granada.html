@@ -4,20 +4,20 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Gasolineras baratas en Granada (Granada) hoy</title>
-  <meta name="description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Granada. Direcciones, horarios, comparativa provincial y ruta en Google Maps.">
+  <meta name="description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Granada. Direcciones, horarios, comparativa provincial y ruta directa GPS.">
   <link rel="canonical" href="https://gasolinashoy.com/municipio/granada.html">
   <meta property="og:locale" content="es_ES">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Gasolineras baratas en Granada (Granada) hoy">
-  <meta property="og:description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Granada. Direcciones, horarios, comparativa provincial y ruta en Google Maps.">
+  <meta property="og:description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Granada. Direcciones, horarios, comparativa provincial y ruta directa GPS.">
   <meta property="og:url" content="https://gasolinashoy.com/municipio/granada.html">
   <meta property="og:site_name" content="GasolineraHoy España">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/style.css?v=20261203v3">
+  <link rel="stylesheet" href="../assets/style.css?v=20261206v1">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://gasolinashoy.com/"}, {"@type": "ListItem", "position": 2, "name": "Granada", "item": "https://gasolinashoy.com/provincia/granada.html"}, {"@type": "ListItem", "position": 3, "name": "Granada", "item": "https://gasolinashoy.com/municipio/granada.html"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuál es la gasolinera más barata en Granada hoy?", "acceptedAnswer": {"@type": "Answer", "text": "Según el último boletín oficial (02/12/2026 9:03:08), la estación más económica de Granada es BALLENOIL en Camino De Ronda, 117."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuál es la gasolinera más barata en Granada hoy?", "acceptedAnswer": {"@type": "Answer", "text": "Según el boletín oficial del MITERD (06/12/2026 7:37:29), la estación más barata de Granada es ALCAMPO, ubicada en C.C. Alcampo. Crta. Jaén Km 88 (Granada), con Gasolina 95 E5 a 1,249 €/L y horario L-D: 24H."}}, {"@type": "Question", "name": "¿Cuánto se ahorra al llenar un depósito de 50 litros en Granada frente a la media nacional?", "acceptedAnswer": {"@type": "Answer", "text": "Repostando Gasolina 95 E5 en la estación más económica de Granada (1,249 €/L frente a la media nacional de 1,464 €/L), ahorras 10,75 € en un depósito de 50 litros. Entre la estación más barata y la más cara de la zona (1,545 €/L) la diferencia alcanza 14,80 €."}}, {"@type": "Question", "name": "¿Cuántas gasolineras 24 horas hay en Granada?", "acceptedAnswer": {"@type": "Answer", "text": "En Granada hay 13 estaciones de servicio abiertas 24 horas de un total de 26 gasolineras activas. La opción 24h más económica es ALCAMPO (C.C. Alcampo. Crta. Jaén Km 88) a 1,249 €/L en Gasolina 95 E5."}}]}</script>
 
 </head>
 <body>
@@ -39,13 +39,14 @@
   <nav class="breadcrumbs"><a href="../index.html">España</a> / <a href="../provincia/granada.html">Granada</a> / <span>Granada</span></nav>
   <section class="hero" style="padding-top:12px;">
     <h1>Gasolineras más baratas en Granada</h1>
-    <p class="lead">Comparativa en tiempo real frente a la media de Granada (02/12/2026 9:03:08).</p>
-    <div id="media-ref" data-g95="1.466" data-gasoleo="1.698" data-g98="1.661" data-glp="1.083"></div>
+    <p class="lead">Comparativa en tiempo real frente a la media de Granada (06/12/2026 7:37:29).</p>
+    <div id="media-ref" data-g95="1.458" data-gasoleo="1.686" data-g98="1.654" data-glp="1.096"></div>
   <div class="fuel-tabs" role="tablist" aria-label="Seleccionar carburante">
     <button type="button" class="fuel-btn active" data-fuel="g95">Gasolina 95 E5</button>
     <button type="button" class="fuel-btn" data-fuel="gasoleo">Gasóleo A</button>
     <button type="button" class="fuel-btn" data-fuel="g98">Gasolina 98 E5</button>
     <button type="button" class="fuel-btn" data-fuel="glp">GLP (Autogás)</button>
+    <button type="button" id="filter-24h" class="filter-24h-btn" aria-pressed="false">🕒 Solo 24h</button>
   </div>
   <div class="controls-panel" style="grid-template-columns: 1fr; max-width:340px;">
     
@@ -55,15 +56,31 @@
     </div>
   </div>
     <div class="kpi-strip">
-      <div class="kpi"><div class="lbl">Media Granada</div><div class="val mono" id="kpi-media-val">1,466 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media Granada</div><div class="val mono" id="kpi-media-val">1,458 €/L</div></div>
       <div class="kpi"><div class="lbl">Estaciones en Granada</div><div class="val mono">26</div></div>
-      <div class="kpi"><div class="lbl">Media nacional 95</div><div class="val mono">1,475 €/L</div></div>
-      <div class="kpi"><div class="lbl">Media nacional Diésel</div><div class="val mono">1,707 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media nacional 95</div><div class="val mono">1,464 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media nacional Diésel</div><div class="val mono">1,693 €/L</div></div>
     </div>
   </section>
   <section style="margin-top:20px;">
     <h2>Estaciones ordenadas por precio</h2>
-    <div class="stations-list"><article class="station-card" data-g95="1.259" data-gasoleo="1.559" data-g98="0.000" data-glp="0.000">
+    <div class="stations-list"><article class="station-card" data-ideess="5086" data-24h="1" data-g95="1.249" data-gasoleo="1.529" data-g98="1.489" data-glp="0.000">
+  <div>
+    <div class="station-brand">ALCAMPO</div>
+    <div class="station-addr">C.C. Alcampo. Crta. Jaén Km 88 · 18013 Granada (Granada)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,249</strong></span>
+      <span>Diésel: <strong class="mono">1,529</strong></span>
+      <span>98: <strong class="mono">1,489</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,249 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,209 €/L · Ahorras 10,45 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.198222,-3.611083" data-apple-href="https://maps.apple.com/?daddr=37.198222,-3.611083&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="6583" data-24h="1" data-g95="1.259" data-gasoleo="1.559" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">BALLENOIL</div>
     <div class="station-addr">Camino De Ronda, 117 · 18003 Granada (Granada)</div>
@@ -76,26 +93,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,259 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,207 €/L · Ahorras 10,35 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.177639,-3.610750" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,199 €/L · Ahorras 9,95 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.177639,-3.610750" data-apple-href="https://maps.apple.com/?daddr=37.177639,-3.610750&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.259" data-gasoleo="1.559" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">PETROPRIX</div>
-    <div class="station-addr">Poligono Peri Cetarsa, 5 · 18015 Granada (Granada)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,259</strong></span>
-      <span>Diésel: <strong class="mono">1,559</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,259 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,207 €/L · Ahorras 10,35 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.200167,-3.649583" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.259" data-gasoleo="1.559" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="13801" data-24h="1" data-g95="1.259" data-gasoleo="1.559" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">PETROL &amp; GO</div>
     <div class="station-addr">Avenida Andalucia, S/N · 18015 Granada (Granada)</div>
@@ -108,10 +109,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,259 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,207 €/L · Ahorras 10,35 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.197639,-3.641139" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,199 €/L · Ahorras 9,95 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.197639,-3.641139" data-apple-href="https://maps.apple.com/?daddr=37.197639,-3.641139&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.259" data-gasoleo="1.559" data-g98="1.499" data-glp="0.000">
+</article><article class="station-card" data-ideess="7010" data-24h="1" data-g95="1.259" data-gasoleo="1.559" data-g98="1.499" data-glp="0.000">
   <div>
     <div class="station-brand">TAMOIL</div>
     <div class="station-addr">Avenida Andalucia, S/N · 18015 Granada (Granada)</div>
@@ -124,10 +125,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,259 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,207 €/L · Ahorras 10,35 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.195611,-3.632667" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,199 €/L · Ahorras 9,95 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.195611,-3.632667" data-apple-href="https://maps.apple.com/?daddr=37.195611,-3.632667&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.259" data-gasoleo="1.559" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="16035" data-24h="1" data-g95="1.259" data-gasoleo="1.559" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">PLENERGY</div>
     <div class="station-addr">Avenida De Andalucia, S/N · 18015 Granada (Granada)</div>
@@ -140,250 +141,314 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,259 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,207 €/L · Ahorras 10,35 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.198611,-3.642750" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,199 €/L · Ahorras 9,95 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.198611,-3.642750" data-apple-href="https://maps.apple.com/?daddr=37.198611,-3.642750&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.259" data-gasoleo="1.539" data-g98="1.489" data-glp="0.000">
+</article><article class="station-card" data-ideess="16173" data-24h="1" data-g95="1.259" data-gasoleo="1.559" data-g98="0.000" data-glp="0.000">
   <div>
-    <div class="station-brand">ALCAMPO</div>
-    <div class="station-addr">C.C. Alcampo. Crta. Jaén Km 88 · 18013 Granada (Granada)</div>
+    <div class="station-brand">PETROPRIX</div>
+    <div class="station-addr">Poligono Peri Cetarsa, 5 · 18015 Granada (Granada)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
       <span>95: <strong class="mono">1,259</strong></span>
-      <span>Diésel: <strong class="mono">1,539</strong></span>
-      <span>98: <strong class="mono">1,489</strong></span>
+      <span>Diésel: <strong class="mono">1,559</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
     <div class="price-val mono">1,259 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,207 €/L · Ahorras 10,35 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.198222,-3.611083" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,199 €/L · Ahorras 9,95 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.200167,-3.649583" data-apple-href="https://maps.apple.com/?daddr=37.200167,-3.649583&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.299" data-gasoleo="1.599" data-g98="1.629" data-glp="1.029">
-  <div>
-    <div class="station-brand">ASC CARBURANTES</div>
-    <div class="station-addr">Carretera N-432 Km. 431,00 · 18015 Granada (Granada)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 06:00-22:00</span>
-      <span>95: <strong class="mono">1,299</strong></span>
-      <span>Diésel: <strong class="mono">1,599</strong></span>
-      <span>98: <strong class="mono">1,629</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,299 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,167 €/L · Ahorras 8,35 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.204250,-3.655417" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.349" data-gasoleo="1.639" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="12739" data-24h="1" data-g95="1.329" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">ASC CARBURANTES</div>
     <div class="station-addr">Carretera Antigua De Malaga Km. 138 · 18015 Granada (Granada)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,349</strong></span>
-      <span>Diésel: <strong class="mono">1,639</strong></span>
+      <span>95: <strong class="mono">1,329</strong></span>
+      <span>Diésel: <strong class="mono">1,599</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,349 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,117 €/L · Ahorras 5,85 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.190667,-3.635944" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,329 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,129 €/L · Ahorras 6,45 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.190667,-3.635944" data-apple-href="https://maps.apple.com/?daddr=37.190667,-3.635944&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.369" data-gasoleo="1.579" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="6708" data-24h="1" data-g95="1.349" data-gasoleo="1.569" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">EASYGAS</div>
     <div class="station-addr">Calle Camino De Ronda, 199 · 18003 Granada (Granada)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,369</strong></span>
-      <span>Diésel: <strong class="mono">1,579</strong></span>
+      <span>95: <strong class="mono">1,349</strong></span>
+      <span>Diésel: <strong class="mono">1,569</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,369 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,097 €/L · Ahorras 4,85 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.188194,-3.614917" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,349 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,109 €/L · Ahorras 5,45 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.188194,-3.614917" data-apple-href="https://maps.apple.com/?daddr=37.188194,-3.614917&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.419" data-gasoleo="1.719" data-g98="1.679" data-glp="0.000">
-  <div>
-    <div class="station-brand">CARREFOUR</div>
-    <div class="station-addr">Carretera N323 Km. 134 · 18006 Granada (Granada)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,419</strong></span>
-      <span>Diésel: <strong class="mono">1,719</strong></span>
-      <span>98: <strong class="mono">1,679</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,419 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,047 €/L · Ahorras 2,35 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.155222,-3.610333" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.425" data-gasoleo="1.637" data-g98="1.565" data-glp="0.975">
+</article><article class="station-card" data-ideess="13555" data-24h="1" data-g95="1.425" data-gasoleo="1.627" data-g98="1.565" data-glp="0.975">
   <div>
     <div class="station-brand">SAN LAZARO</div>
     <div class="station-addr">Carretera Sierra (De La) Km. 313 · 18008 Granada (Granada)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
       <span>95: <strong class="mono">1,425</strong></span>
-      <span>Diésel: <strong class="mono">1,637</strong></span>
+      <span>Diésel: <strong class="mono">1,627</strong></span>
       <span>98: <strong class="mono">1,565</strong></span>
     </div>
   </div>
   <div class="price-box">
     <div class="price-val mono">1,425 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,041 €/L · Ahorras 2,05 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.162694,-3.557944" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,033 €/L · Ahorras 1,65 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.162694,-3.557944" data-apple-href="https://maps.apple.com/?daddr=37.162694,-3.557944&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.495" data-gasoleo="1.715" data-g98="1.655" data-glp="0.000">
+</article><article class="station-card" data-ideess="6904" data-24h="0" data-g95="1.485" data-gasoleo="1.709" data-g98="1.645" data-glp="0.000">
   <div>
     <div class="station-brand">REPSOL</div>
     <div class="station-addr">Avenida Andalucia, S/N · 18015 Granada (Granada)</div>
     <div class="station-meta">
       <span>Horario: L-D: 06:00-22:00</span>
-      <span>95: <strong class="mono">1,495</strong></span>
-      <span>Diésel: <strong class="mono">1,715</strong></span>
-      <span>98: <strong class="mono">1,655</strong></span>
+      <span>95: <strong class="mono">1,485</strong></span>
+      <span>Diésel: <strong class="mono">1,709</strong></span>
+      <span>98: <strong class="mono">1,645</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,495 €/L</div>
-    <div><span class="badge badge-mid diff-badge">+0,029 €/L vs media</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.197583,-3.638750" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,485 €/L</div>
+    <div><span class="badge badge-mid diff-badge">+0,027 €/L vs media</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.197583,-3.638750" data-apple-href="https://maps.apple.com/?daddr=37.197583,-3.638750&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.499" data-gasoleo="1.709" data-g98="1.599" data-glp="1.109">
+</article><article class="station-card" data-ideess="6829" data-24h="1" data-g95="1.499" data-gasoleo="1.729" data-g98="1.679" data-glp="0.000">
+  <div>
+    <div class="station-brand">CARREFOUR</div>
+    <div class="station-addr">Carretera N323 Km. 134 · 18006 Granada (Granada)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,499</strong></span>
+      <span>Diésel: <strong class="mono">1,729</strong></span>
+      <span>98: <strong class="mono">1,679</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,499 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,041 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.155222,-3.610333" data-apple-href="https://maps.apple.com/?daddr=37.155222,-3.610333&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="12355" data-24h="1" data-g95="1.499" data-gasoleo="1.699" data-g98="1.599" data-glp="1.109">
   <div>
     <div class="station-brand">SHELL</div>
     <div class="station-addr">Avenida Del Conocimiento, 1 · 18007 Granada (Granada)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
       <span>95: <strong class="mono">1,499</strong></span>
-      <span>Diésel: <strong class="mono">1,709</strong></span>
+      <span>Diésel: <strong class="mono">1,699</strong></span>
       <span>98: <strong class="mono">1,599</strong></span>
     </div>
   </div>
   <div class="price-box">
     <div class="price-val mono">1,499 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,033 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.144389,-3.604972" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-high diff-badge">+0,041 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.144389,-3.604972" data-apple-href="https://maps.apple.com/?daddr=37.144389,-3.604972&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.505" data-gasoleo="1.729" data-g98="1.645" data-glp="0.000">
+</article><article class="station-card" data-ideess="6569" data-24h="0" data-g95="1.499" data-gasoleo="1.719" data-g98="1.634" data-glp="0.000">
   <div>
-    <div class="station-brand">BP AUTOPISTA GRANADA</div>
-    <div class="station-addr">Avenida Andalucia, 46 · 18015 Granada (Granada)</div>
+    <div class="station-brand">CEPSA</div>
+    <div class="station-addr">Poligono Industrial  Almanjayar, Parc 55-80-0-01- · 18013 Granada (Granada)</div>
     <div class="station-meta">
-      <span>Horario: L-D: 06:00-22:00</span>
-      <span>95: <strong class="mono">1,505</strong></span>
-      <span>Diésel: <strong class="mono">1,729</strong></span>
-      <span>98: <strong class="mono">1,645</strong></span>
+      <span>Horario: L-V: 07:00-22:00; D: 09:00-14:00</span>
+      <span>95: <strong class="mono">1,499</strong></span>
+      <span>Diésel: <strong class="mono">1,719</strong></span>
+      <span>98: <strong class="mono">1,634</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,505 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,039 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.194278,-3.626472" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,499 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,041 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.205667,-3.618861" data-apple-href="https://maps.apple.com/?daddr=37.205667,-3.618861&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.515" data-gasoleo="1.715" data-g98="0.000" data-glp="1.169">
+</article><article class="station-card" data-ideess="12699" data-24h="0" data-g95="1.505" data-gasoleo="1.699" data-g98="0.000" data-glp="1.169">
   <div>
     <div class="station-brand">REPSOL</div>
     <div class="station-addr">Carretera Antigua De Malaga A Granada Km. 142 · 18003 Granada (Granada)</div>
     <div class="station-meta">
       <span>Horario: L-D: 06:00-23:00</span>
-      <span>95: <strong class="mono">1,515</strong></span>
-      <span>Diésel: <strong class="mono">1,715</strong></span>
+      <span>95: <strong class="mono">1,505</strong></span>
+      <span>Diésel: <strong class="mono">1,699</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,515 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,049 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.190722,-3.636361" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,505 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,047 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.190722,-3.636361" data-apple-href="https://maps.apple.com/?daddr=37.190722,-3.636361&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.515" data-gasoleo="1.715" data-g98="1.675" data-glp="0.000">
+</article><article class="station-card" data-ideess="11821" data-24h="0" data-g95="1.505" data-gasoleo="1.705" data-g98="1.665" data-glp="0.000">
   <div>
     <div class="station-brand">REPSOL</div>
     <div class="station-addr">Carretera Pulianas (De) Km. S/N · 18012 Granada (Granada)</div>
     <div class="station-meta">
       <span>Horario: L-D: 06:00-00:00</span>
-      <span>95: <strong class="mono">1,515</strong></span>
-      <span>Diésel: <strong class="mono">1,715</strong></span>
-      <span>98: <strong class="mono">1,675</strong></span>
+      <span>95: <strong class="mono">1,505</strong></span>
+      <span>Diésel: <strong class="mono">1,705</strong></span>
+      <span>98: <strong class="mono">1,665</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,515 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,049 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.211111,-3.610000" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,505 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,047 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.211111,-3.610000" data-apple-href="https://maps.apple.com/?daddr=37.211111,-3.610000&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.525" data-gasoleo="1.715" data-g98="1.635" data-glp="0.000">
+</article><article class="station-card" data-ideess="5807" data-24h="1" data-g95="1.515" data-gasoleo="1.709" data-g98="1.625" data-glp="0.000">
   <div>
     <div class="station-brand">REPSOL</div>
     <div class="station-addr">Cl Prolongacion Recogidas, S/N · 18004 Granada (Granada)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,525</strong></span>
-      <span>Diésel: <strong class="mono">1,715</strong></span>
-      <span>98: <strong class="mono">1,635</strong></span>
+      <span>95: <strong class="mono">1,515</strong></span>
+      <span>Diésel: <strong class="mono">1,709</strong></span>
+      <span>98: <strong class="mono">1,625</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,525 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,059 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.170194,-3.605806" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,515 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,057 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.170194,-3.605806" data-apple-href="https://maps.apple.com/?daddr=37.170194,-3.605806&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.525" data-gasoleo="1.725" data-g98="1.675" data-glp="1.189">
+</article><article class="station-card" data-ideess="6978" data-24h="0" data-g95="1.515" data-gasoleo="1.709" data-g98="1.665" data-glp="1.189">
   <div>
     <div class="station-brand">REPSOL</div>
     <div class="station-addr">Calle Cl De La Sultana , 9, 9 · 18006 Granada (Granada)</div>
     <div class="station-meta">
       <span>Horario: L-D: 06:00-22:00</span>
-      <span>95: <strong class="mono">1,525</strong></span>
-      <span>Diésel: <strong class="mono">1,725</strong></span>
-      <span>98: <strong class="mono">1,675</strong></span>
+      <span>95: <strong class="mono">1,515</strong></span>
+      <span>Diésel: <strong class="mono">1,709</strong></span>
+      <span>98: <strong class="mono">1,665</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,525 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,059 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.151333,-3.592194" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,515 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,057 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.151333,-3.592194" data-apple-href="https://maps.apple.com/?daddr=37.151333,-3.592194&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.525" data-gasoleo="1.745" data-g98="1.635" data-glp="1.195">
+</article><article class="station-card" data-ideess="6830" data-24h="0" data-g95="1.515" data-gasoleo="1.719" data-g98="1.655" data-glp="0.000">
+  <div>
+    <div class="station-brand">BP AUTOPISTA GRANADA</div>
+    <div class="station-addr">Avenida Andalucia, 46 · 18015 Granada (Granada)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 06:00-22:00</span>
+      <span>95: <strong class="mono">1,515</strong></span>
+      <span>Diésel: <strong class="mono">1,719</strong></span>
+      <span>98: <strong class="mono">1,655</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,515 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,057 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.194278,-3.626472" data-apple-href="https://maps.apple.com/?daddr=37.194278,-3.626472&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="12038" data-24h="1" data-g95="1.515" data-gasoleo="1.739" data-g98="1.625" data-glp="1.195">
   <div>
     <div class="station-brand">REPSOL</div>
     <div class="station-addr">Avenida Las Alpujarras, S/N · 18012 Granada (Granada)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,525</strong></span>
-      <span>Diésel: <strong class="mono">1,745</strong></span>
-      <span>98: <strong class="mono">1,635</strong></span>
+      <span>95: <strong class="mono">1,515</strong></span>
+      <span>Diésel: <strong class="mono">1,739</strong></span>
+      <span>98: <strong class="mono">1,625</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,525 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,059 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.183528,-3.624389" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,515 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,057 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.183528,-3.624389" data-apple-href="https://maps.apple.com/?daddr=37.183528,-3.624389&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.525" data-gasoleo="1.715" data-g98="1.685" data-glp="0.000">
+</article><article class="station-card" data-ideess="5808" data-24h="0" data-g95="1.515" data-gasoleo="1.699" data-g98="1.675" data-glp="0.000">
   <div>
     <div class="station-brand">REPSOL</div>
     <div class="station-addr">Avenida Pulianas, S/N · 18011 Granada (Granada)</div>
     <div class="station-meta">
       <span>Horario: L-D: 07:00-23:00</span>
-      <span>95: <strong class="mono">1,525</strong></span>
-      <span>Diésel: <strong class="mono">1,715</strong></span>
-      <span>98: <strong class="mono">1,685</strong></span>
+      <span>95: <strong class="mono">1,515</strong></span>
+      <span>Diésel: <strong class="mono">1,699</strong></span>
+      <span>98: <strong class="mono">1,675</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,525 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,059 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.195028,-3.603972" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,515 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,057 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.195028,-3.603972" data-apple-href="https://maps.apple.com/?daddr=37.195028,-3.603972&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.539" data-gasoleo="1.749" data-g98="1.699" data-glp="0.000">
+</article><article class="station-card" data-ideess="14214" data-24h="0" data-g95="1.519" data-gasoleo="1.759" data-g98="1.699" data-glp="1.029">
+  <div>
+    <div class="station-brand">ASC CARBURANTES</div>
+    <div class="station-addr">Carretera N-432 Km. 431,00 · 18015 Granada (Granada)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 06:00-22:00</span>
+      <span>95: <strong class="mono">1,519</strong></span>
+      <span>Diésel: <strong class="mono">1,759</strong></span>
+      <span>98: <strong class="mono">1,699</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,519 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,061 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.204250,-3.655417" data-apple-href="https://maps.apple.com/?daddr=37.204250,-3.655417&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="6885" data-24h="0" data-g95="1.519" data-gasoleo="1.704" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">STAR PETROLEUM</div>
+    <div class="station-addr">Avenida De Madrid, 19 · 18014 Granada (Granada)</div>
+    <div class="station-meta">
+      <span>Horario: L-J: 07:00-23:00; V-S: 24H; D: 07:00-23:00</span>
+      <span>95: <strong class="mono">1,519</strong></span>
+      <span>Diésel: <strong class="mono">1,704</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,519 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,061 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.189944,-3.606444" data-apple-href="https://maps.apple.com/?daddr=37.189944,-3.606444&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="6600" data-24h="0" data-g95="1.524" data-gasoleo="1.724" data-g98="1.640" data-glp="0.000">
+  <div>
+    <div class="station-brand">CEPSA</div>
+    <div class="station-addr">Avenida Emperador Carlos V, S/N · 18007 Granada (Granada)</div>
+    <div class="station-meta">
+      <span>Horario: L: 07:00-23:00</span>
+      <span>95: <strong class="mono">1,524</strong></span>
+      <span>Diésel: <strong class="mono">1,724</strong></span>
+      <span>98: <strong class="mono">1,640</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,524 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,066 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.154056,-3.593611" data-apple-href="https://maps.apple.com/?daddr=37.154056,-3.593611&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="6586" data-24h="0" data-g95="1.524" data-gasoleo="1.724" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">CEPSA-MOEVE</div>
+    <div class="station-addr">Avenida Sierra Nevada, 45 · 18008 Granada (Granada)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 06:30-22:30</span>
+      <span>95: <strong class="mono">1,524</strong></span>
+      <span>Diésel: <strong class="mono">1,724</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,524 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,066 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.166056,-3.583972" data-apple-href="https://maps.apple.com/?daddr=37.166056,-3.583972&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="6809" data-24h="0" data-g95="1.539" data-gasoleo="1.749" data-g98="1.699" data-glp="0.000">
   <div>
     <div class="station-brand">REPSOL</div>
     <div class="station-addr">Avenida Dilar, 19 · 18006 Granada (Granada)</div>
@@ -396,74 +461,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,539 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,073 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.160639,-3.599500" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-high diff-badge">+0,081 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.160639,-3.599500" data-apple-href="https://maps.apple.com/?daddr=37.160639,-3.599500&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.539" data-gasoleo="1.739" data-g98="1.655" data-glp="0.000">
-  <div>
-    <div class="station-brand">CEPSA</div>
-    <div class="station-addr">Avenida Emperador Carlos V, S/N · 18007 Granada (Granada)</div>
-    <div class="station-meta">
-      <span>Horario: L: 07:00-23:00</span>
-      <span>95: <strong class="mono">1,539</strong></span>
-      <span>Diésel: <strong class="mono">1,739</strong></span>
-      <span>98: <strong class="mono">1,655</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,539 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,073 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.154056,-3.593611" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.539" data-gasoleo="1.739" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">CEPSA-MOEVE</div>
-    <div class="station-addr">Avenida Sierra Nevada, 45 · 18008 Granada (Granada)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 06:30-22:30</span>
-      <span>95: <strong class="mono">1,539</strong></span>
-      <span>Diésel: <strong class="mono">1,739</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,539 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,073 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.166056,-3.583972" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.539" data-gasoleo="1.729" data-g98="1.659" data-glp="0.000">
-  <div>
-    <div class="station-brand">CEPSA</div>
-    <div class="station-addr">Poligono Industrial  Almanjayar, Parc 55-80-0-01- · 18013 Granada (Granada)</div>
-    <div class="station-meta">
-      <span>Horario: L-V: 07:00-22:00; D: 09:00-14:00</span>
-      <span>95: <strong class="mono">1,539</strong></span>
-      <span>Diésel: <strong class="mono">1,729</strong></span>
-      <span>98: <strong class="mono">1,659</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,539 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,073 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.205667,-3.618861" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.539" data-gasoleo="1.729" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">STAR PETROLEUM</div>
-    <div class="station-addr">Avenida De Madrid, 19 · 18014 Granada (Granada)</div>
-    <div class="station-meta">
-      <span>Horario: L-J: 07:00-23:00; V-S: 24H; D: 07:00-23:00</span>
-      <span>95: <strong class="mono">1,539</strong></span>
-      <span>Diésel: <strong class="mono">1,729</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,539 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,073 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.189944,-3.606444" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.545" data-gasoleo="1.749" data-g98="1.695" data-glp="0.000">
+</article><article class="station-card" data-ideess="5728" data-24h="0" data-g95="1.545" data-gasoleo="1.749" data-g98="1.695" data-glp="0.000">
   <div>
     <div class="station-brand">REPSOL</div>
     <div class="station-addr">Paseo Del Emperador Carlos V, 3 · 18008 Granada (Granada)</div>
@@ -476,14 +477,41 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,545 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,079 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.156750,-3.594389" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-high diff-badge">+0,087 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.156750,-3.594389" data-apple-href="https://maps.apple.com/?daddr=37.156750,-3.594389&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
 </article></div>
+    <div id="no-24h-msg" class="empty-filter-msg" hidden>No hay estaciones abiertas 24 horas con este carburante en Granada. Pulsa de nuevo <strong>Solo 24h</strong> para ver todas las estaciones.</div>
   </section>
-  <section style="margin-top:32px;"><h2>Municipios cercanos en Granada</h2><div class="search-results"><a class="muni-link" href="motril.html"><span>Motril</span><span class="mono" style="color:var(--cheap);">18 est.</span></a><a class="muni-link" href="albolote.html"><span>Albolote</span><span class="mono" style="color:var(--cheap);">12 est.</span></a><a class="muni-link" href="baza.html"><span>Baza</span><span class="mono" style="color:var(--cheap);">11 est.</span></a><a class="muni-link" href="loja.html"><span>Loja</span><span class="mono" style="color:var(--cheap);">10 est.</span></a><a class="muni-link" href="guadix.html"><span>Guadix</span><span class="mono" style="color:var(--cheap);">9 est.</span></a><a class="muni-link" href="huetor-tajar.html"><span>Huétor Tájar</span><span class="mono" style="color:var(--cheap);">9 est.</span></a></div></section>
+  <section id="local-summary-block" class="info-section" data-stats="{&quot;g95&quot;: {&quot;min&quot;: 1.249, &quot;max&quot;: 1.545, &quot;avg&quot;: 1.438, &quot;nac&quot;: 1.464}, &quot;gasoleo&quot;: {&quot;min&quot;: 1.529, &quot;max&quot;: 1.759, &quot;avg&quot;: 1.668, &quot;nac&quot;: 1.693}, &quot;g98&quot;: {&quot;min&quot;: 1.489, &quot;max&quot;: 1.699, &quot;avg&quot;: 1.633, &quot;nac&quot;: 1.661}, &quot;glp&quot;: {&quot;min&quot;: 0.975, &quot;max&quot;: 1.195, &quot;avg&quot;: 1.111, &quot;nac&quot;: 1.132}}">
+  <h2>Comparativa y ahorro en Granada</h2>
+  <div class="info-grid">
+    <div class="info-card">
+      <h3>Frente a la media nacional</h3>
+      <div class="info-highlight mono" id="local-comp-val" style="color:var(--cheap);">-0,026 €/L</div>
+      <p id="local-comp-detail">Media local (1,438 €/L) frente a la media nacional (1,464 €/L): un 1,8% más barata.</p>
+    </div>
+    <div class="info-card">
+      <h3>Ahorro con depósito de <span class="js-litros-txt">50</span> L</h3>
+      <div class="info-highlight mono" id="local-save-val" style="color:var(--cheap);">10,75 €</div>
+      <p id="local-save-detail">En la estación más económica (1,249 €/L) ahorras 10,75 € vs la media nacional y hasta 14,80 € frente a la más cara local (1,545 €/L).</p>
+    </div>
+    <div class="info-card">
+      <h3>Estaciones abiertas 24 horas</h3>
+      <div class="info-highlight mono">13 de 26</div>
+      <p>De 26 estaciones registradas en Granada. Más barata 24h: ALCAMPO (1,249 €/L).</p>
+    </div>
+  </div>
+  <h2 style="margin-top:26px;">Preguntas frecuentes en Granada</h2>
+  <div class="faq-grid">
+    <article class="faq-card"><h3>¿Cuál es la gasolinera más barata en Granada hoy?</h3><p>Según el boletín oficial del MITERD (06/12/2026 7:37:29), la estación más barata de Granada es ALCAMPO, ubicada en C.C. Alcampo. Crta. Jaén Km 88 (Granada), con Gasolina 95 E5 a 1,249 €/L y horario L-D: 24H.</p></article>
+    <article class="faq-card"><h3>¿Cuánto se ahorra al llenar un depósito de 50 litros en Granada frente a la media nacional?</h3><p>Repostando Gasolina 95 E5 en la estación más económica de Granada (1,249 €/L frente a la media nacional de 1,464 €/L), ahorras 10,75 € en un depósito de 50 litros. Entre la estación más barata y la más cara de la zona (1,545 €/L) la diferencia alcanza 14,80 €.</p></article>
+    <article class="faq-card"><h3>¿Cuántas gasolineras 24 horas hay en Granada?</h3><p>En Granada hay 13 estaciones de servicio abiertas 24 horas de un total de 26 gasolineras activas. La opción 24h más económica es ALCAMPO (C.C. Alcampo. Crta. Jaén Km 88) a 1,249 €/L en Gasolina 95 E5.</p></article>
+  </div>
+</section>
+  <section style="margin-top:32px;"><h2>Municipios cercanos en Granada</h2><div class="search-results"><a class="muni-link" href="motril.html"><span>Motril</span><span class="mono" style="color:var(--cheap);">19 est.</span></a><a class="muni-link" href="albolote.html"><span>Albolote</span><span class="mono" style="color:var(--cheap);">12 est.</span></a><a class="muni-link" href="baza.html"><span>Baza</span><span class="mono" style="color:var(--cheap);">10 est.</span></a><a class="muni-link" href="loja.html"><span>Loja</span><span class="mono" style="color:var(--cheap);">10 est.</span></a><a class="muni-link" href="huetor-tajar.html"><span>Huétor Tájar</span><span class="mono" style="color:var(--cheap);">9 est.</span></a></div></section>
 </main>
-<footer><div class="wrap">GasolineraHoy · Datos oficiales MITECO (02/12/2026 9:03:08). <a href="../index.html">Buscador nacional</a><div class="gh-footer-links" style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:10px;"><a href="../aviso-legal.html">Aviso Legal</a><a href="../privacidad.html">Privacidad</a><a href="../cookies.html">Cookies</a><a href="../contacto.html">Contacto</a></div></div></footer>
-<div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos cookies técnicas y de analítica/AdSense para mejorar tu experiencia. <a href="../cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
-<script src="../assets/app.js?v=20261203v3"></script>
+<footer><div class="wrap">GasolineraHoy España · Fuente oficial: Ministerio para la Transición Ecológica y el Reto Demográfico (MITERD, 06/12/2026 7:37:29).<div class="gh-footer-links"><a href="../sobre-nosotros.html">Sobre nosotros</a><a href="../contacto.html">Contacto</a><a href="../aviso-legal.html">Aviso Legal</a><a href="../privacidad.html">Privacidad</a><a href="../cookies.html">Cookies</a></div></div></footer>
+<div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos almacenamiento local técnico y cookies publicitarias de terceros (Google AdSense) si las aceptas. <a href="../cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
+<script src="../assets/app.js?v=20261206v1"></script>
 </body></html>

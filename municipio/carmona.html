@@ -4,20 +4,20 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Gasolineras baratas en Carmona (Sevilla) hoy</title>
-  <meta name="description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Carmona. Direcciones, horarios, comparativa provincial y ruta en Google Maps.">
+  <meta name="description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Carmona. Direcciones, horarios, comparativa provincial y ruta directa GPS.">
   <link rel="canonical" href="https://gasolinashoy.com/municipio/carmona.html">
   <meta property="og:locale" content="es_ES">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Gasolineras baratas en Carmona (Sevilla) hoy">
-  <meta property="og:description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Carmona. Direcciones, horarios, comparativa provincial y ruta en Google Maps.">
+  <meta property="og:description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Carmona. Direcciones, horarios, comparativa provincial y ruta directa GPS.">
   <meta property="og:url" content="https://gasolinashoy.com/municipio/carmona.html">
   <meta property="og:site_name" content="GasolineraHoy España">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/style.css?v=20261203v3">
+  <link rel="stylesheet" href="../assets/style.css?v=20261206v1">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://gasolinashoy.com/"}, {"@type": "ListItem", "position": 2, "name": "Sevilla", "item": "https://gasolinashoy.com/provincia/sevilla.html"}, {"@type": "ListItem", "position": 3, "name": "Carmona", "item": "https://gasolinashoy.com/municipio/carmona.html"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuál es la gasolinera más barata en Carmona hoy?", "acceptedAnswer": {"@type": "Answer", "text": "Según el último boletín oficial (02/12/2026 9:03:08), la estación más económica de Carmona es BALLENOIL en Poligono De Brenes Calle H, 52."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuál es la gasolinera más barata en Carmona hoy?", "acceptedAnswer": {"@type": "Answer", "text": "Según el boletín oficial del MITERD (06/12/2026 7:37:29), la estación más barata de Carmona es BALLENOIL, ubicada en Poligono De Brenes Calle H, 52 (Carmona), con Gasolina 95 E5 a 1,259 €/L y horario L-D: 24H."}}, {"@type": "Question", "name": "¿Cuánto se ahorra al llenar un depósito de 50 litros en Carmona frente a la media nacional?", "acceptedAnswer": {"@type": "Answer", "text": "Repostando Gasolina 95 E5 en la estación más económica de Carmona (1,259 €/L frente a la media nacional de 1,464 €/L), ahorras 10,25 € en un depósito de 50 litros. Entre la estación más barata y la más cara de la zona (1,584 €/L) la diferencia alcanza 16,25 €."}}, {"@type": "Question", "name": "¿Cuántas gasolineras 24 horas hay en Carmona?", "acceptedAnswer": {"@type": "Answer", "text": "En Carmona hay 6 estaciones de servicio abiertas 24 horas de un total de 15 gasolineras activas. La opción 24h más económica es BALLENOIL (Poligono De Brenes Calle H, 52) a 1,259 €/L en Gasolina 95 E5."}}]}</script>
 
 </head>
 <body>
@@ -39,13 +39,14 @@
   <nav class="breadcrumbs"><a href="../index.html">España</a> / <a href="../provincia/sevilla.html">Sevilla</a> / <span>Carmona</span></nav>
   <section class="hero" style="padding-top:12px;">
     <h1>Gasolineras más baratas en Carmona</h1>
-    <p class="lead">Comparativa en tiempo real frente a la media de Sevilla (02/12/2026 9:03:08).</p>
-    <div id="media-ref" data-g95="1.488" data-gasoleo="1.725" data-g98="1.717" data-glp="1.130"></div>
+    <p class="lead">Comparativa en tiempo real frente a la media de Sevilla (06/12/2026 7:37:29).</p>
+    <div id="media-ref" data-g95="1.474" data-gasoleo="1.711" data-g98="1.703" data-glp="1.134"></div>
   <div class="fuel-tabs" role="tablist" aria-label="Seleccionar carburante">
     <button type="button" class="fuel-btn active" data-fuel="g95">Gasolina 95 E5</button>
     <button type="button" class="fuel-btn" data-fuel="gasoleo">Gasóleo A</button>
     <button type="button" class="fuel-btn" data-fuel="g98">Gasolina 98 E5</button>
     <button type="button" class="fuel-btn" data-fuel="glp">GLP (Autogás)</button>
+    <button type="button" id="filter-24h" class="filter-24h-btn" aria-pressed="false">🕒 Solo 24h</button>
   </div>
   <div class="controls-panel" style="grid-template-columns: 1fr; max-width:340px;">
     
@@ -55,15 +56,15 @@
     </div>
   </div>
     <div class="kpi-strip">
-      <div class="kpi"><div class="lbl">Media Sevilla</div><div class="val mono" id="kpi-media-val">1,488 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media Sevilla</div><div class="val mono" id="kpi-media-val">1,474 €/L</div></div>
       <div class="kpi"><div class="lbl">Estaciones en Carmona</div><div class="val mono">15</div></div>
-      <div class="kpi"><div class="lbl">Media nacional 95</div><div class="val mono">1,475 €/L</div></div>
-      <div class="kpi"><div class="lbl">Media nacional Diésel</div><div class="val mono">1,707 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media nacional 95</div><div class="val mono">1,464 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media nacional Diésel</div><div class="val mono">1,693 €/L</div></div>
     </div>
   </section>
   <section style="margin-top:20px;">
     <h2>Estaciones ordenadas por precio</h2>
-    <div class="stations-list"><article class="station-card" data-g95="1.259" data-gasoleo="1.559" data-g98="0.000" data-glp="0.000">
+    <div class="stations-list"><article class="station-card" data-ideess="13020" data-24h="1" data-g95="1.259" data-gasoleo="1.559" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">BALLENOIL</div>
     <div class="station-addr">Poligono De Brenes Calle H, 52 · 41410 Carmona (Sevilla)</div>
@@ -76,10 +77,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,259 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,229 €/L · Ahorras 11,45 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.460611,-5.656528" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,215 €/L · Ahorras 10,75 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.460611,-5.656528" data-apple-href="https://maps.apple.com/?daddr=37.460611,-5.656528&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.349" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="8903" data-24h="1" data-g95="1.349" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">SEDIGAS, S.L.</div>
     <div class="station-addr">Carretera Carretera N-Iv Km. 507 · 41410 Carmona (Sevilla)</div>
@@ -92,10 +93,26 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,349 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,139 €/L · Ahorras 6,95 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.468417,-5.633444" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,125 €/L · Ahorras 6,25 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.468417,-5.633444" data-apple-href="https://maps.apple.com/?daddr=37.468417,-5.633444&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.419" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="7296" data-24h="1" data-g95="1.399" data-gasoleo="1.659" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">E.S.LOS MOLINILLOS</div>
+    <div class="station-addr">Carretera S-206 Km. 6,9 · 41410 Carmona (Sevilla)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,399</strong></span>
+      <span>Diésel: <strong class="mono">1,659</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,399 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,075 €/L · Ahorras 3,75 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.426944,-5.757167" data-apple-href="https://maps.apple.com/?daddr=37.426944,-5.757167&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="10236" data-24h="1" data-g95="1.419" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">AGRICOLA CARMONENSE S.C.A.</div>
     <div class="station-addr">Carretera Brenes Km. 1,2 · 41410 Carmona (Sevilla)</div>
@@ -108,26 +125,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,419 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,069 €/L · Ahorras 3,45 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.480806,-5.654000" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,055 €/L · Ahorras 2,75 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.480806,-5.654000" data-apple-href="https://maps.apple.com/?daddr=37.480806,-5.654000&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.449" data-gasoleo="1.699" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">E.S.LOS MOLINILLOS</div>
-    <div class="station-addr">Carretera S-206 Km. 6,9 · 41410 Carmona (Sevilla)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,449</strong></span>
-      <span>Diésel: <strong class="mono">1,699</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,449 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,039 €/L · Ahorras 1,95 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.426944,-5.757167" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.468" data-gasoleo="1.728" data-g98="0.000" data-glp="0.964">
+</article><article class="station-card" data-ideess="7087" data-24h="0" data-g95="1.468" data-gasoleo="1.728" data-g98="0.000" data-glp="0.964">
   <div>
     <div class="station-brand">AGLA</div>
     <div class="station-addr">Autovia A-4 Km. 497 · 41410 Carmona (Sevilla)</div>
@@ -140,10 +141,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,468 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,020 €/L · Ahorras 1,00 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.483806,-5.541306" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-mid diff-badge">-0,006 €/L vs media</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.483806,-5.541306" data-apple-href="https://maps.apple.com/?daddr=37.483806,-5.541306&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.469" data-gasoleo="1.719" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="10159" data-24h="0" data-g95="1.469" data-gasoleo="1.719" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">SAN TEODOMIRO</div>
     <div class="station-addr">Carretera Se-122 Km. 0,65 · 41410 Carmona (Sevilla)</div>
@@ -156,10 +157,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,469 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,019 €/L · Ahorras 0,95 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.482583,-5.644111" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-mid diff-badge">-0,005 €/L vs media</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.482583,-5.644111" data-apple-href="https://maps.apple.com/?daddr=37.482583,-5.644111&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.469" data-gasoleo="1.719" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="13448" data-24h="0" data-g95="1.469" data-gasoleo="1.719" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">SARAS ENERGIA</div>
     <div class="station-addr">Poligono Poligono Industrial Brenes-Calle D-Parcela 19, 19 · 41410 Carmona (Sevilla)</div>
@@ -172,10 +173,26 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,469 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,019 €/L · Ahorras 0,95 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.462056,-5.658750" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-mid diff-badge">-0,005 €/L vs media</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.462056,-5.658750" data-apple-href="https://maps.apple.com/?daddr=37.462056,-5.658750&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.499" data-gasoleo="1.659" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="7383" data-24h="0" data-g95="1.499" data-gasoleo="1.755" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">REPSOL</div>
+    <div class="station-addr">Paseo Paseo Cruz Del Carmen, S/N · 41410 Carmona (Sevilla)</div>
+    <div class="station-meta">
+      <span>Horario: L-S: 06:00-22:00; D: 09:00-14:00</span>
+      <span>95: <strong class="mono">1,499</strong></span>
+      <span>Diésel: <strong class="mono">1,755</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,499 €/L</div>
+    <div><span class="badge badge-mid diff-badge">+0,025 €/L vs media</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.465056,-5.650917" data-apple-href="https://maps.apple.com/?daddr=37.465056,-5.650917&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="13849" data-24h="1" data-g95="1.499" data-gasoleo="1.659" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">OPERADORA SEVILLANA</div>
     <div class="station-addr">Calle Mercurio, 22 · 41410 Carmona (Sevilla)</div>
@@ -188,106 +205,74 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,499 €/L</div>
-    <div><span class="badge badge-mid diff-badge">+0,011 €/L vs media</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.439222,-5.779556" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-mid diff-badge">+0,025 €/L vs media</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.439222,-5.779556" data-apple-href="https://maps.apple.com/?daddr=37.439222,-5.779556&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.529" data-gasoleo="1.785" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">BP AVICAN CARMONA</div>
-    <div class="station-addr">Poligono Ind. El Pilero C/Albardoneros, 2 · 41410 Carmona (Sevilla)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 06:00-22:00</span>
-      <span>95: <strong class="mono">1,529</strong></span>
-      <span>Diésel: <strong class="mono">1,785</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,529 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,041 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.479694,-5.651056" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.535" data-gasoleo="1.795" data-g98="1.695" data-glp="0.000">
-  <div>
-    <div class="station-brand">REPSOL</div>
-    <div class="station-addr">Calle Sevilla, 82 · 41410 Carmona (Sevilla)</div>
-    <div class="station-meta">
-      <span>Horario: L-V: 06:00-21:00; S: 06:00-20:00; D: 08:00-20:00</span>
-      <span>95: <strong class="mono">1,535</strong></span>
-      <span>Diésel: <strong class="mono">1,795</strong></span>
-      <span>98: <strong class="mono">1,695</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,535 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,047 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.467389,-5.650389" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.535" data-gasoleo="1.795" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">REPSOL</div>
-    <div class="station-addr">Paseo Paseo Cruz Del Carmen, S/N · 41410 Carmona (Sevilla)</div>
-    <div class="station-meta">
-      <span>Horario: L-S: 06:00-22:00; D: 09:00-14:00</span>
-      <span>95: <strong class="mono">1,535</strong></span>
-      <span>Diésel: <strong class="mono">1,795</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,535 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,047 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.465056,-5.650917" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.535" data-gasoleo="1.795" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="13412" data-24h="1" data-g95="1.539" data-gasoleo="1.785" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">BURBUJAS</div>
     <div class="station-addr">Calle Alabardero P.I.El Pilero, S/N · 41410 Carmona (Sevilla)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,535</strong></span>
-      <span>Diésel: <strong class="mono">1,795</strong></span>
+      <span>95: <strong class="mono">1,539</strong></span>
+      <span>Diésel: <strong class="mono">1,785</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,535 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,047 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.478917,-5.647556" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,539 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,065 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.478917,-5.647556" data-apple-href="https://maps.apple.com/?daddr=37.478917,-5.647556&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.575" data-gasoleo="1.835" data-g98="1.735" data-glp="0.000">
+</article><article class="station-card" data-ideess="7403" data-24h="0" data-g95="1.539" data-gasoleo="1.799" data-g98="1.699" data-glp="0.000">
+  <div>
+    <div class="station-brand">REPSOL</div>
+    <div class="station-addr">Calle Sevilla, 82 · 41410 Carmona (Sevilla)</div>
+    <div class="station-meta">
+      <span>Horario: L-V: 06:00-21:00; S: 06:00-20:00; D: 08:00-20:00</span>
+      <span>95: <strong class="mono">1,539</strong></span>
+      <span>Diésel: <strong class="mono">1,799</strong></span>
+      <span>98: <strong class="mono">1,699</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,539 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,065 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.467389,-5.650389" data-apple-href="https://maps.apple.com/?daddr=37.467389,-5.650389&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="7123" data-24h="0" data-g95="1.539" data-gasoleo="1.785" data-g98="1.699" data-glp="0.000">
   <div>
     <div class="station-brand">REPSOL</div>
     <div class="station-addr">Carretera N-4 Km. 519,5 · 41410 Carmona (Sevilla)</div>
     <div class="station-meta">
       <span>Horario: L-D: 06:00-22:00</span>
-      <span>95: <strong class="mono">1,575</strong></span>
-      <span>Diésel: <strong class="mono">1,835</strong></span>
-      <span>98: <strong class="mono">1,735</strong></span>
+      <span>95: <strong class="mono">1,539</strong></span>
+      <span>Diésel: <strong class="mono">1,785</strong></span>
+      <span>98: <strong class="mono">1,699</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,575 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,087 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.451111,-5.769167" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,539 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,065 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.451111,-5.769167" data-apple-href="https://maps.apple.com/?daddr=37.451111,-5.769167&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.584" data-gasoleo="1.824" data-g98="1.669" data-glp="0.000">
+</article><article class="station-card" data-ideess="7062" data-24h="0" data-g95="1.539" data-gasoleo="1.779" data-g98="0.000" data-glp="0.000">
   <div>
-    <div class="station-brand">CEPSA</div>
-    <div class="station-addr">Autovia A-92 Km. 24,000 · 41410 Carmona (Sevilla)</div>
+    <div class="station-brand">BP AVICAN CARMONA</div>
+    <div class="station-addr">Poligono Ind. El Pilero C/Albardoneros, 2 · 41410 Carmona (Sevilla)</div>
     <div class="station-meta">
-      <span>Horario: L-V: 06:00-22:00</span>
-      <span>95: <strong class="mono">1,584</strong></span>
-      <span>Diésel: <strong class="mono">1,824</strong></span>
-      <span>98: <strong class="mono">1,669</strong></span>
+      <span>Horario: L-D: 06:00-22:00</span>
+      <span>95: <strong class="mono">1,539</strong></span>
+      <span>Diésel: <strong class="mono">1,779</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,584 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,096 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.296194,-5.711278" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,539 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,065 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.479694,-5.651056" data-apple-href="https://maps.apple.com/?daddr=37.479694,-5.651056&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.584" data-gasoleo="1.824" data-g98="1.669" data-glp="0.000">
+</article><article class="station-card" data-ideess="7340" data-24h="0" data-g95="1.584" data-gasoleo="1.824" data-g98="1.669" data-glp="0.000">
   <div>
     <div class="station-brand">CEPSA</div>
     <div class="station-addr">Autovia A-92 Km. 24 · 41410 Carmona (Sevilla)</div>
@@ -300,14 +285,57 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,584 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,096 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.295528,-5.711833" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-high diff-badge">+0,110 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.295528,-5.711833" data-apple-href="https://maps.apple.com/?daddr=37.295528,-5.711833&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="7341" data-24h="0" data-g95="1.584" data-gasoleo="1.824" data-g98="1.669" data-glp="0.000">
+  <div>
+    <div class="station-brand">CEPSA</div>
+    <div class="station-addr">Autovia A-92 Km. 24,000 · 41410 Carmona (Sevilla)</div>
+    <div class="station-meta">
+      <span>Horario: L-V: 06:00-22:00</span>
+      <span>95: <strong class="mono">1,584</strong></span>
+      <span>Diésel: <strong class="mono">1,824</strong></span>
+      <span>98: <strong class="mono">1,669</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,584 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,110 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.296194,-5.711278" data-apple-href="https://maps.apple.com/?daddr=37.296194,-5.711278&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
 </article></div>
+    <div id="no-24h-msg" class="empty-filter-msg" hidden>No hay estaciones abiertas 24 horas con este carburante en Carmona. Pulsa de nuevo <strong>Solo 24h</strong> para ver todas las estaciones.</div>
   </section>
+  <section id="local-summary-block" class="info-section" data-stats="{&quot;g95&quot;: {&quot;min&quot;: 1.259, &quot;max&quot;: 1.584, &quot;avg&quot;: 1.477, &quot;nac&quot;: 1.464}, &quot;gasoleo&quot;: {&quot;min&quot;: 1.559, &quot;max&quot;: 1.824, &quot;avg&quot;: 1.719, &quot;nac&quot;: 1.693}, &quot;g98&quot;: {&quot;min&quot;: 1.669, &quot;max&quot;: 1.699, &quot;avg&quot;: 1.684, &quot;nac&quot;: 1.661}, &quot;glp&quot;: {&quot;min&quot;: 0.964, &quot;max&quot;: 0.964, &quot;avg&quot;: 0.964, &quot;nac&quot;: 1.132}}">
+  <h2>Comparativa y ahorro en Carmona</h2>
+  <div class="info-grid">
+    <div class="info-card">
+      <h3>Frente a la media nacional</h3>
+      <div class="info-highlight mono" id="local-comp-val" style="color:var(--high);">+0,013 €/L</div>
+      <p id="local-comp-detail">Media local (1,477 €/L) frente a la media nacional (1,464 €/L): un 0,9% más cara.</p>
+    </div>
+    <div class="info-card">
+      <h3>Ahorro con depósito de <span class="js-litros-txt">50</span> L</h3>
+      <div class="info-highlight mono" id="local-save-val" style="color:var(--cheap);">10,25 €</div>
+      <p id="local-save-detail">En la estación más económica (1,259 €/L) ahorras 10,25 € vs la media nacional y hasta 16,25 € frente a la más cara local (1,584 €/L).</p>
+    </div>
+    <div class="info-card">
+      <h3>Estaciones abiertas 24 horas</h3>
+      <div class="info-highlight mono">6 de 15</div>
+      <p>De 15 estaciones registradas en Carmona. Más barata 24h: BALLENOIL (1,259 €/L).</p>
+    </div>
+  </div>
+  <h2 style="margin-top:26px;">Preguntas frecuentes en Carmona</h2>
+  <div class="faq-grid">
+    <article class="faq-card"><h3>¿Cuál es la gasolinera más barata en Carmona hoy?</h3><p>Según el boletín oficial del MITERD (06/12/2026 7:37:29), la estación más barata de Carmona es BALLENOIL, ubicada en Poligono De Brenes Calle H, 52 (Carmona), con Gasolina 95 E5 a 1,259 €/L y horario L-D: 24H.</p></article>
+    <article class="faq-card"><h3>¿Cuánto se ahorra al llenar un depósito de 50 litros en Carmona frente a la media nacional?</h3><p>Repostando Gasolina 95 E5 en la estación más económica de Carmona (1,259 €/L frente a la media nacional de 1,464 €/L), ahorras 10,25 € en un depósito de 50 litros. Entre la estación más barata y la más cara de la zona (1,584 €/L) la diferencia alcanza 16,25 €.</p></article>
+    <article class="faq-card"><h3>¿Cuántas gasolineras 24 horas hay en Carmona?</h3><p>En Carmona hay 6 estaciones de servicio abiertas 24 horas de un total de 15 gasolineras activas. La opción 24h más económica es BALLENOIL (Poligono De Brenes Calle H, 52) a 1,259 €/L en Gasolina 95 E5.</p></article>
+  </div>
+</section>
   <section style="margin-top:32px;"><h2>Municipios cercanos en Sevilla</h2><div class="search-results"><a class="muni-link" href="sevilla.html"><span>Sevilla</span><span class="mono" style="color:var(--cheap);">70 est.</span></a><a class="muni-link" href="alcala-de-guadaira.html"><span>Alcalá De Guadaíra</span><span class="mono" style="color:var(--cheap);">27 est.</span></a><a class="muni-link" href="dos-hermanas.html"><span>Dos Hermanas</span><span class="mono" style="color:var(--cheap);">25 est.</span></a><a class="muni-link" href="ecija.html"><span>Écija</span><span class="mono" style="color:var(--cheap);">15 est.</span></a><a class="muni-link" href="utrera.html"><span>Utrera</span><span class="mono" style="color:var(--cheap);">15 est.</span></a><a class="muni-link" href="rinconada-la.html"><span>Rinconada (La)</span><span class="mono" style="color:var(--cheap);">13 est.</span></a></div></section>
 </main>
-<footer><div class="wrap">GasolineraHoy · Datos oficiales MITECO (02/12/2026 9:03:08). <a href="../index.html">Buscador nacional</a><div class="gh-footer-links" style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:10px;"><a href="../aviso-legal.html">Aviso Legal</a><a href="../privacidad.html">Privacidad</a><a href="../cookies.html">Cookies</a><a href="../contacto.html">Contacto</a></div></div></footer>
-<div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos cookies técnicas y de analítica/AdSense para mejorar tu experiencia. <a href="../cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
-<script src="../assets/app.js?v=20261203v3"></script>
+<footer><div class="wrap">GasolineraHoy España · Fuente oficial: Ministerio para la Transición Ecológica y el Reto Demográfico (MITERD, 06/12/2026 7:37:29).<div class="gh-footer-links"><a href="../sobre-nosotros.html">Sobre nosotros</a><a href="../contacto.html">Contacto</a><a href="../aviso-legal.html">Aviso Legal</a><a href="../privacidad.html">Privacidad</a><a href="../cookies.html">Cookies</a></div></div></footer>
+<div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos almacenamiento local técnico y cookies publicitarias de terceros (Google AdSense) si las aceptas. <a href="../cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
+<script src="../assets/app.js?v=20261206v1"></script>
 </body></html>

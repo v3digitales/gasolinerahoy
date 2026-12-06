@@ -4,20 +4,20 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Gasolineras baratas en Santa Pola (Alicante) hoy</title>
-  <meta name="description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Santa Pola. Direcciones, horarios, comparativa provincial y ruta en Google Maps.">
+  <meta name="description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Santa Pola. Direcciones, horarios, comparativa provincial y ruta directa GPS.">
   <link rel="canonical" href="https://gasolinashoy.com/municipio/santa-pola.html">
   <meta property="og:locale" content="es_ES">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Gasolineras baratas en Santa Pola (Alicante) hoy">
-  <meta property="og:description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Santa Pola. Direcciones, horarios, comparativa provincial y ruta en Google Maps.">
+  <meta property="og:description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Santa Pola. Direcciones, horarios, comparativa provincial y ruta directa GPS.">
   <meta property="og:url" content="https://gasolinashoy.com/municipio/santa-pola.html">
   <meta property="og:site_name" content="GasolineraHoy España">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/style.css?v=20261203v3">
+  <link rel="stylesheet" href="../assets/style.css?v=20261206v1">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://gasolinashoy.com/"}, {"@type": "ListItem", "position": 2, "name": "Alicante", "item": "https://gasolinashoy.com/provincia/alicante.html"}, {"@type": "ListItem", "position": 3, "name": "Santa Pola", "item": "https://gasolinashoy.com/municipio/santa-pola.html"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuál es la gasolinera más barata en Santa Pola hoy?", "acceptedAnswer": {"@type": "Answer", "text": "Según el último boletín oficial (02/12/2026 9:03:08), la estación más económica de Santa Pola es VCC SANTA POLA en Carretera Santa Pola Km. 21."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuál es la gasolinera más barata en Santa Pola hoy?", "acceptedAnswer": {"@type": "Answer", "text": "Según el boletín oficial del MITERD (06/12/2026 7:37:29), la estación más barata de Santa Pola es VCC SANTA POLA, ubicada en Carretera Santa Pola Km. 21 (Santa Pola), con Gasolina 95 E5 a 1,394 €/L y horario L-D: 24H."}}, {"@type": "Question", "name": "¿Cuánto se ahorra al llenar un depósito de 50 litros en Santa Pola frente a la media nacional?", "acceptedAnswer": {"@type": "Answer", "text": "Repostando Gasolina 95 E5 en la estación más económica de Santa Pola (1,394 €/L frente a la media nacional de 1,464 €/L), ahorras 3,50 € en un depósito de 50 litros. Entre la estación más barata y la más cara de la zona (1,595 €/L) la diferencia alcanza 10,05 €."}}, {"@type": "Question", "name": "¿Cuántas gasolineras 24 horas hay en Santa Pola?", "acceptedAnswer": {"@type": "Answer", "text": "En Santa Pola hay 7 estaciones de servicio abiertas 24 horas de un total de 9 gasolineras activas. La opción 24h más económica es VCC SANTA POLA (Carretera Santa Pola Km. 21) a 1,394 €/L en Gasolina 95 E5."}}]}</script>
 
 </head>
 <body>
@@ -39,13 +39,14 @@
   <nav class="breadcrumbs"><a href="../index.html">España</a> / <a href="../provincia/alicante.html">Alicante</a> / <span>Santa Pola</span></nav>
   <section class="hero" style="padding-top:12px;">
     <h1>Gasolineras más baratas en Santa Pola</h1>
-    <p class="lead">Comparativa en tiempo real frente a la media de Alicante (02/12/2026 9:03:08).</p>
-    <div id="media-ref" data-g95="1.498" data-gasoleo="1.702" data-g98="1.704" data-glp="1.116"></div>
+    <p class="lead">Comparativa en tiempo real frente a la media de Alicante (06/12/2026 7:37:29).</p>
+    <div id="media-ref" data-g95="1.491" data-gasoleo="1.686" data-g98="1.695" data-glp="1.117"></div>
   <div class="fuel-tabs" role="tablist" aria-label="Seleccionar carburante">
     <button type="button" class="fuel-btn active" data-fuel="g95">Gasolina 95 E5</button>
     <button type="button" class="fuel-btn" data-fuel="gasoleo">Gasóleo A</button>
     <button type="button" class="fuel-btn" data-fuel="g98">Gasolina 98 E5</button>
     <button type="button" class="fuel-btn" data-fuel="glp">GLP (Autogás)</button>
+    <button type="button" id="filter-24h" class="filter-24h-btn" aria-pressed="false">🕒 Solo 24h</button>
   </div>
   <div class="controls-panel" style="grid-template-columns: 1fr; max-width:340px;">
     
@@ -55,15 +56,15 @@
     </div>
   </div>
     <div class="kpi-strip">
-      <div class="kpi"><div class="lbl">Media Alicante</div><div class="val mono" id="kpi-media-val">1,498 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media Alicante</div><div class="val mono" id="kpi-media-val">1,491 €/L</div></div>
       <div class="kpi"><div class="lbl">Estaciones en Santa Pola</div><div class="val mono">9</div></div>
-      <div class="kpi"><div class="lbl">Media nacional 95</div><div class="val mono">1,475 €/L</div></div>
-      <div class="kpi"><div class="lbl">Media nacional Diésel</div><div class="val mono">1,707 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media nacional 95</div><div class="val mono">1,464 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media nacional Diésel</div><div class="val mono">1,693 €/L</div></div>
     </div>
   </section>
   <section style="margin-top:20px;">
     <h2>Estaciones ordenadas por precio</h2>
-    <div class="stations-list"><article class="station-card" data-g95="1.394" data-gasoleo="1.594" data-g98="0.000" data-glp="0.000">
+    <div class="stations-list"><article class="station-card" data-ideess="14239" data-24h="1" data-g95="1.394" data-gasoleo="1.594" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">VCC SANTA POLA</div>
     <div class="station-addr">Carretera Santa Pola Km. 21 · 03130 Santa Pola (Alicante)</div>
@@ -76,10 +77,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,394 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,104 €/L · Ahorras 5,20 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.199139,-0.567583" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,097 €/L · Ahorras 4,85 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.199139,-0.567583" data-apple-href="https://maps.apple.com/?daddr=38.199139,-0.567583&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.394" data-gasoleo="1.594" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="14318" data-24h="1" data-g95="1.394" data-gasoleo="1.594" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">PLENERGY</div>
     <div class="station-addr">Carretera Elche Santa Pola Km. 34 · 03130 Santa Pola (Alicante)</div>
@@ -92,10 +93,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,394 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,104 €/L · Ahorras 5,20 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.199222,-0.567139" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,097 €/L · Ahorras 4,85 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.199222,-0.567139" data-apple-href="https://maps.apple.com/?daddr=38.199222,-0.567139&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.409" data-gasoleo="1.639" data-g98="0.000" data-glp="1.090">
+</article><article class="station-card" data-ideess="12777" data-24h="1" data-g95="1.409" data-gasoleo="1.639" data-g98="0.000" data-glp="1.090">
   <div>
     <div class="station-brand">POLAGAS</div>
     <div class="station-addr">Calle Los Marineros, 1 · 03130 Santa Pola (Alicante)</div>
@@ -108,10 +109,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,409 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,089 €/L · Ahorras 4,45 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.208806,-0.578750" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,082 €/L · Ahorras 4,10 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.208806,-0.578750" data-apple-href="https://maps.apple.com/?daddr=38.208806,-0.578750&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.425" data-gasoleo="1.679" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="12019" data-24h="1" data-g95="1.425" data-gasoleo="1.679" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">COFRADÍA DE PESCADORES</div>
     <div class="station-addr">Zona Portuaria, 35 · 03130 Santa Pola (Alicante)</div>
@@ -124,94 +125,121 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,425 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,073 €/L · Ahorras 3,65 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.187611,-0.558611" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,066 €/L · Ahorras 3,30 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.187611,-0.558611" data-apple-href="https://maps.apple.com/?daddr=38.187611,-0.558611&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.529" data-gasoleo="1.739" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">CARREFOUR</div>
-    <div class="station-addr">Calle Lérida, 10 · 03130 Santa Pola (Alicante)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,529</strong></span>
-      <span>Diésel: <strong class="mono">1,739</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,529 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,031 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.200139,-0.561472" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.549" data-gasoleo="1.729" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="12768" data-24h="1" data-g95="1.529" data-gasoleo="1.659" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">LOW COST</div>
     <div class="station-addr">Avenida Finlandia, 17 · 03130 Santa Pola (Alicante)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,549</strong></span>
-      <span>Diésel: <strong class="mono">1,729</strong></span>
+      <span>95: <strong class="mono">1,529</strong></span>
+      <span>Diésel: <strong class="mono">1,659</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,549 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,051 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.233250,-0.550833" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,529 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,038 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.233250,-0.550833" data-apple-href="https://maps.apple.com/?daddr=38.233250,-0.550833&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.559" data-gasoleo="1.749" data-g98="1.699" data-glp="1.099">
+</article><article class="station-card" data-ideess="13156" data-24h="0" data-g95="1.549" data-gasoleo="1.739" data-g98="1.689" data-glp="1.099">
   <div>
     <div class="station-brand">SANTA POLA</div>
     <div class="station-addr">Carretera Elche Santa Pola Cruce C/Levante 2 Km. S/N · 03130 Santa Pola (Alicante)</div>
     <div class="station-meta">
       <span>Horario: L-D: 06:30-22:30</span>
-      <span>95: <strong class="mono">1,559</strong></span>
-      <span>Diésel: <strong class="mono">1,749</strong></span>
-      <span>98: <strong class="mono">1,699</strong></span>
+      <span>95: <strong class="mono">1,549</strong></span>
+      <span>Diésel: <strong class="mono">1,739</strong></span>
+      <span>98: <strong class="mono">1,689</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,559 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,061 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.197250,-0.562250" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,549 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,058 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.197250,-0.562250" data-apple-href="https://maps.apple.com/?daddr=38.197250,-0.562250&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.559" data-gasoleo="1.779" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="15800" data-24h="1" data-g95="1.549" data-gasoleo="1.739" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">CARREFOUR</div>
+    <div class="station-addr">Calle Lérida, 10 · 03130 Santa Pola (Alicante)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,549</strong></span>
+      <span>Diésel: <strong class="mono">1,739</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,549 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,058 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.200139,-0.561472" data-apple-href="https://maps.apple.com/?daddr=38.200139,-0.561472&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="3652" data-24h="0" data-g95="1.554" data-gasoleo="1.759" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">MOEVE</div>
     <div class="station-addr">Carretera N-332 Km. 87,8 · 03130 Santa Pola (Alicante)</div>
     <div class="station-meta">
       <span>Horario: L-D: 06:00-23:59</span>
-      <span>95: <strong class="mono">1,559</strong></span>
-      <span>Diésel: <strong class="mono">1,779</strong></span>
+      <span>95: <strong class="mono">1,554</strong></span>
+      <span>Diésel: <strong class="mono">1,759</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,559 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,061 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.199444,-0.568667" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,554 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,063 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.199444,-0.568667" data-apple-href="https://maps.apple.com/?daddr=38.199444,-0.568667&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.615" data-gasoleo="1.735" data-g98="1.715" data-glp="1.199">
+</article><article class="station-card" data-ideess="3557" data-24h="1" data-g95="1.595" data-gasoleo="1.699" data-g98="1.705" data-glp="1.199">
   <div>
     <div class="station-brand">REPSOL</div>
     <div class="station-addr">Cr N-332, 93,5 · 03130 Santa Pola (Alicante)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,615</strong></span>
-      <span>Diésel: <strong class="mono">1,735</strong></span>
-      <span>98: <strong class="mono">1,715</strong></span>
+      <span>95: <strong class="mono">1,595</strong></span>
+      <span>Diésel: <strong class="mono">1,699</strong></span>
+      <span>98: <strong class="mono">1,705</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,615 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,117 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.235389,-0.549972" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,595 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,104 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.235389,-0.549972" data-apple-href="https://maps.apple.com/?daddr=38.235389,-0.549972&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
 </article></div>
+    <div id="no-24h-msg" class="empty-filter-msg" hidden>No hay estaciones abiertas 24 horas con este carburante en Santa Pola. Pulsa de nuevo <strong>Solo 24h</strong> para ver todas las estaciones.</div>
   </section>
-  <section style="margin-top:32px;"><h2>Municipios cercanos en Alicante</h2><div class="search-results"><a class="muni-link" href="alicante-alacant.html"><span>Alicante/Alacant</span><span class="mono" style="color:var(--cheap);">48 est.</span></a><a class="muni-link" href="elche-elx.html"><span>Elche/Elx</span><span class="mono" style="color:var(--cheap);">42 est.</span></a><a class="muni-link" href="orihuela.html"><span>Orihuela</span><span class="mono" style="color:var(--cheap);">29 est.</span></a><a class="muni-link" href="torrevieja.html"><span>Torrevieja</span><span class="mono" style="color:var(--cheap);">23 est.</span></a><a class="muni-link" href="san-vicente-del-raspeig-sant-vicent-del-raspeig.html"><span>San Vicente Del Raspeig/Sant Vicent Del Raspeig</span><span class="mono" style="color:var(--cheap);">12 est.</span></a><a class="muni-link" href="alcoy-alcoi.html"><span>Alcoy/Alcoi</span><span class="mono" style="color:var(--cheap);">10 est.</span></a><a class="muni-link" href="denia.html"><span>Dénia</span><span class="mono" style="color:var(--cheap);">10 est.</span></a><a class="muni-link" href="villajoyosa-vila-joiosa-la.html"><span>Villajoyosa/Vila Joiosa (La)</span><span class="mono" style="color:var(--cheap);">10 est.</span></a><a class="muni-link" href="benidorm.html"><span>Benidorm</span><span class="mono" style="color:var(--cheap);">9 est.</span></a><a class="muni-link" href="cocentaina.html"><span>Cocentaina</span><span class="mono" style="color:var(--cheap);">9 est.</span></a><a class="muni-link" href="elda.html"><span>Elda</span><span class="mono" style="color:var(--cheap);">9 est.</span></a><a class="muni-link" href="javea-xabia.html"><span>Jávea/Xàbia</span><span class="mono" style="color:var(--cheap);">9 est.</span></a></div></section>
+  <section id="local-summary-block" class="info-section" data-stats="{&quot;g95&quot;: {&quot;min&quot;: 1.394, &quot;max&quot;: 1.595, &quot;avg&quot;: 1.489, &quot;nac&quot;: 1.464}, &quot;gasoleo&quot;: {&quot;min&quot;: 1.594, &quot;max&quot;: 1.759, &quot;avg&quot;: 1.678, &quot;nac&quot;: 1.693}, &quot;g98&quot;: {&quot;min&quot;: 1.689, &quot;max&quot;: 1.705, &quot;avg&quot;: 1.697, &quot;nac&quot;: 1.661}, &quot;glp&quot;: {&quot;min&quot;: 1.09, &quot;max&quot;: 1.199, &quot;avg&quot;: 1.129, &quot;nac&quot;: 1.132}}">
+  <h2>Comparativa y ahorro en Santa Pola</h2>
+  <div class="info-grid">
+    <div class="info-card">
+      <h3>Frente a la media nacional</h3>
+      <div class="info-highlight mono" id="local-comp-val" style="color:var(--high);">+0,025 €/L</div>
+      <p id="local-comp-detail">Media local (1,489 €/L) frente a la media nacional (1,464 €/L): un 1,7% más cara.</p>
+    </div>
+    <div class="info-card">
+      <h3>Ahorro con depósito de <span class="js-litros-txt">50</span> L</h3>
+      <div class="info-highlight mono" id="local-save-val" style="color:var(--cheap);">3,50 €</div>
+      <p id="local-save-detail">En la estación más económica (1,394 €/L) ahorras 3,50 € vs la media nacional y hasta 10,05 € frente a la más cara local (1,595 €/L).</p>
+    </div>
+    <div class="info-card">
+      <h3>Estaciones abiertas 24 horas</h3>
+      <div class="info-highlight mono">7 de 9</div>
+      <p>De 9 estaciones registradas en Santa Pola. Más barata 24h: VCC SANTA POLA (1,394 €/L).</p>
+    </div>
+  </div>
+  <h2 style="margin-top:26px;">Preguntas frecuentes en Santa Pola</h2>
+  <div class="faq-grid">
+    <article class="faq-card"><h3>¿Cuál es la gasolinera más barata en Santa Pola hoy?</h3><p>Según el boletín oficial del MITERD (06/12/2026 7:37:29), la estación más barata de Santa Pola es VCC SANTA POLA, ubicada en Carretera Santa Pola Km. 21 (Santa Pola), con Gasolina 95 E5 a 1,394 €/L y horario L-D: 24H.</p></article>
+    <article class="faq-card"><h3>¿Cuánto se ahorra al llenar un depósito de 50 litros en Santa Pola frente a la media nacional?</h3><p>Repostando Gasolina 95 E5 en la estación más económica de Santa Pola (1,394 €/L frente a la media nacional de 1,464 €/L), ahorras 3,50 € en un depósito de 50 litros. Entre la estación más barata y la más cara de la zona (1,595 €/L) la diferencia alcanza 10,05 €.</p></article>
+    <article class="faq-card"><h3>¿Cuántas gasolineras 24 horas hay en Santa Pola?</h3><p>En Santa Pola hay 7 estaciones de servicio abiertas 24 horas de un total de 9 gasolineras activas. La opción 24h más económica es VCC SANTA POLA (Carretera Santa Pola Km. 21) a 1,394 €/L en Gasolina 95 E5.</p></article>
+  </div>
+</section>
+  <section style="margin-top:32px;"><h2>Municipios cercanos en Alicante</h2><div class="search-results"><a class="muni-link" href="alicante-alacant.html"><span>Alicante/Alacant</span><span class="mono" style="color:var(--cheap);">49 est.</span></a><a class="muni-link" href="elche-elx.html"><span>Elche/Elx</span><span class="mono" style="color:var(--cheap);">42 est.</span></a><a class="muni-link" href="orihuela.html"><span>Orihuela</span><span class="mono" style="color:var(--cheap);">29 est.</span></a><a class="muni-link" href="torrevieja.html"><span>Torrevieja</span><span class="mono" style="color:var(--cheap);">24 est.</span></a><a class="muni-link" href="san-vicente-del-raspeig-sant-vicent-del-raspeig.html"><span>San Vicente Del Raspeig/Sant Vicent Del Raspeig</span><span class="mono" style="color:var(--cheap);">12 est.</span></a><a class="muni-link" href="alcoy-alcoi.html"><span>Alcoy/Alcoi</span><span class="mono" style="color:var(--cheap);">10 est.</span></a><a class="muni-link" href="denia.html"><span>Dénia</span><span class="mono" style="color:var(--cheap);">10 est.</span></a><a class="muni-link" href="villajoyosa-vila-joiosa-la.html"><span>Villajoyosa/Vila Joiosa (La)</span><span class="mono" style="color:var(--cheap);">10 est.</span></a><a class="muni-link" href="benidorm.html"><span>Benidorm</span><span class="mono" style="color:var(--cheap);">9 est.</span></a><a class="muni-link" href="cocentaina.html"><span>Cocentaina</span><span class="mono" style="color:var(--cheap);">9 est.</span></a><a class="muni-link" href="elda.html"><span>Elda</span><span class="mono" style="color:var(--cheap);">9 est.</span></a><a class="muni-link" href="javea-xabia.html"><span>Jávea/Xàbia</span><span class="mono" style="color:var(--cheap);">9 est.</span></a></div></section>
 </main>
-<footer><div class="wrap">GasolineraHoy · Datos oficiales MITECO (02/12/2026 9:03:08). <a href="../index.html">Buscador nacional</a><div class="gh-footer-links" style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:10px;"><a href="../aviso-legal.html">Aviso Legal</a><a href="../privacidad.html">Privacidad</a><a href="../cookies.html">Cookies</a><a href="../contacto.html">Contacto</a></div></div></footer>
-<div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos cookies técnicas y de analítica/AdSense para mejorar tu experiencia. <a href="../cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
-<script src="../assets/app.js?v=20261203v3"></script>
+<footer><div class="wrap">GasolineraHoy España · Fuente oficial: Ministerio para la Transición Ecológica y el Reto Demográfico (MITERD, 06/12/2026 7:37:29).<div class="gh-footer-links"><a href="../sobre-nosotros.html">Sobre nosotros</a><a href="../contacto.html">Contacto</a><a href="../aviso-legal.html">Aviso Legal</a><a href="../privacidad.html">Privacidad</a><a href="../cookies.html">Cookies</a></div></div></footer>
+<div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos almacenamiento local técnico y cookies publicitarias de terceros (Google AdSense) si las aceptas. <a href="../cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
+<script src="../assets/app.js?v=20261206v1"></script>
 </body></html>

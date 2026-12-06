@@ -4,20 +4,20 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Gasolineras baratas en Gavà (Barcelona) hoy</title>
-  <meta name="description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Gavà. Direcciones, horarios, comparativa provincial y ruta en Google Maps.">
+  <meta name="description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Gavà. Direcciones, horarios, comparativa provincial y ruta directa GPS.">
   <link rel="canonical" href="https://gasolinashoy.com/municipio/gava.html">
   <meta property="og:locale" content="es_ES">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Gasolineras baratas en Gavà (Barcelona) hoy">
-  <meta property="og:description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Gavà. Direcciones, horarios, comparativa provincial y ruta en Google Maps.">
+  <meta property="og:description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Gavà. Direcciones, horarios, comparativa provincial y ruta directa GPS.">
   <meta property="og:url" content="https://gasolinashoy.com/municipio/gava.html">
   <meta property="og:site_name" content="GasolineraHoy España">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/style.css?v=20261203v3">
+  <link rel="stylesheet" href="../assets/style.css?v=20261206v1">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://gasolinashoy.com/"}, {"@type": "ListItem", "position": 2, "name": "Barcelona", "item": "https://gasolinashoy.com/provincia/barcelona.html"}, {"@type": "ListItem", "position": 3, "name": "Gavà", "item": "https://gasolinashoy.com/municipio/gava.html"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuál es la gasolinera más barata en Gavà hoy?", "acceptedAnswer": {"@type": "Answer", "text": "Según el último boletín oficial (02/12/2026 9:03:08), la estación más económica de Gavà es CAMPSA EXPRESS en Avinguda Bertran I Güell, 46."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuál es la gasolinera más barata en Gavà hoy?", "acceptedAnswer": {"@type": "Answer", "text": "Según el boletín oficial del MITERD (06/12/2026 7:37:29), la estación más barata de Gavà es BONAREA, ubicada en Avenida Bertran I Güell, 17,19 (Gavà), con Gasolina 95 E5 a 1,183 €/L y horario L-D: 24H."}}, {"@type": "Question", "name": "¿Cuánto se ahorra al llenar un depósito de 50 litros en Gavà frente a la media nacional?", "acceptedAnswer": {"@type": "Answer", "text": "Repostando Gasolina 95 E5 en la estación más económica de Gavà (1,183 €/L frente a la media nacional de 1,464 €/L), ahorras 14,05 € en un depósito de 50 litros. Entre la estación más barata y la más cara de la zona (1,619 €/L) la diferencia alcanza 21,80 €."}}, {"@type": "Question", "name": "¿Cuántas gasolineras 24 horas hay en Gavà?", "acceptedAnswer": {"@type": "Answer", "text": "En Gavà hay 5 estaciones de servicio abiertas 24 horas de un total de 10 gasolineras activas. La opción 24h más económica es BONAREA (Avenida Bertran I Güell, 17,19) a 1,183 €/L en Gasolina 95 E5."}}]}</script>
 
 </head>
 <body>
@@ -39,13 +39,14 @@
   <nav class="breadcrumbs"><a href="../index.html">España</a> / <a href="../provincia/barcelona.html">Barcelona</a> / <span>Gavà</span></nav>
   <section class="hero" style="padding-top:12px;">
     <h1>Gasolineras más baratas en Gavà</h1>
-    <p class="lead">Comparativa en tiempo real frente a la media de Barcelona (02/12/2026 9:03:08).</p>
-    <div id="media-ref" data-g95="1.447" data-gasoleo="1.661" data-g98="1.675" data-glp="1.147"></div>
+    <p class="lead">Comparativa en tiempo real frente a la media de Barcelona (06/12/2026 7:37:29).</p>
+    <div id="media-ref" data-g95="1.439" data-gasoleo="1.646" data-g98="1.667" data-glp="1.146"></div>
   <div class="fuel-tabs" role="tablist" aria-label="Seleccionar carburante">
     <button type="button" class="fuel-btn active" data-fuel="g95">Gasolina 95 E5</button>
     <button type="button" class="fuel-btn" data-fuel="gasoleo">Gasóleo A</button>
     <button type="button" class="fuel-btn" data-fuel="g98">Gasolina 98 E5</button>
     <button type="button" class="fuel-btn" data-fuel="glp">GLP (Autogás)</button>
+    <button type="button" id="filter-24h" class="filter-24h-btn" aria-pressed="false">🕒 Solo 24h</button>
   </div>
   <div class="controls-panel" style="grid-template-columns: 1fr; max-width:340px;">
     
@@ -55,179 +56,206 @@
     </div>
   </div>
     <div class="kpi-strip">
-      <div class="kpi"><div class="lbl">Media Barcelona</div><div class="val mono" id="kpi-media-val">1,447 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media Barcelona</div><div class="val mono" id="kpi-media-val">1,439 €/L</div></div>
       <div class="kpi"><div class="lbl">Estaciones en Gavà</div><div class="val mono">10</div></div>
-      <div class="kpi"><div class="lbl">Media nacional 95</div><div class="val mono">1,475 €/L</div></div>
-      <div class="kpi"><div class="lbl">Media nacional Diésel</div><div class="val mono">1,707 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media nacional 95</div><div class="val mono">1,464 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media nacional Diésel</div><div class="val mono">1,693 €/L</div></div>
     </div>
   </section>
   <section style="margin-top:20px;">
     <h2>Estaciones ordenadas por precio</h2>
-    <div class="stations-list"><article class="station-card" data-g95="1.179" data-gasoleo="1.465" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">CAMPSA EXPRESS</div>
-    <div class="station-addr">Avinguda Bertran I Güell, 46 · 08850 Gavà (Barcelona)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,179</strong></span>
-      <span>Diésel: <strong class="mono">1,465</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,179 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,268 €/L · Ahorras 13,40 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.295167,2.012306" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.185" data-gasoleo="1.449" data-g98="1.296" data-glp="0.000">
+    <div class="stations-list"><article class="station-card" data-ideess="12219" data-24h="1" data-g95="1.183" data-gasoleo="1.406" data-g98="1.296" data-glp="0.000">
   <div>
     <div class="station-brand">BONAREA</div>
     <div class="station-addr">Avenida Bertran I Güell, 17,19 · 08850 Gavà (Barcelona)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,185</strong></span>
-      <span>Diésel: <strong class="mono">1,449</strong></span>
+      <span>95: <strong class="mono">1,183</strong></span>
+      <span>Diésel: <strong class="mono">1,406</strong></span>
       <span>98: <strong class="mono">1,296</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,185 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,262 €/L · Ahorras 13,10 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.300000,2.009000" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,183 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,256 €/L · Ahorras 12,80 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.300000,2.009000" data-apple-href="https://maps.apple.com/?daddr=41.300000,2.009000&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.529" data-gasoleo="1.699" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="12822" data-24h="1" data-g95="1.205" data-gasoleo="1.415" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">CAMPSA EXPRESS</div>
+    <div class="station-addr">Avinguda Bertran I Güell, 46 · 08850 Gavà (Barcelona)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,205</strong></span>
+      <span>Diésel: <strong class="mono">1,415</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,205 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,234 €/L · Ahorras 11,70 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.295167,2.012306" data-apple-href="https://maps.apple.com/?daddr=41.295167,2.012306&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="1800" data-24h="0" data-g95="1.525" data-gasoleo="1.705" data-g98="1.635" data-glp="1.219">
+  <div>
+    <div class="station-brand">PETROCAT</div>
+    <div class="station-addr">Carretera C-32 Km. 49,61 · 08850 Gavà (Barcelona)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 06:00-22:00</span>
+      <span>95: <strong class="mono">1,525</strong></span>
+      <span>Diésel: <strong class="mono">1,705</strong></span>
+      <span>98: <strong class="mono">1,635</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,525 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,086 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.288472,2.000694" data-apple-href="https://maps.apple.com/?daddr=41.288472,2.000694&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="1801" data-24h="1" data-g95="1.525" data-gasoleo="1.705" data-g98="1.635" data-glp="1.219">
+  <div>
+    <div class="station-brand">PETROCAT</div>
+    <div class="station-addr">Cr C-32, 49,61 · 08850 Gavà (Barcelona)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 00:00-23:59</span>
+      <span>95: <strong class="mono">1,525</strong></span>
+      <span>Diésel: <strong class="mono">1,705</strong></span>
+      <span>98: <strong class="mono">1,635</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,525 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,086 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.287083,2.001778" data-apple-href="https://maps.apple.com/?daddr=41.287083,2.001778&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="14812" data-24h="1" data-g95="1.529" data-gasoleo="1.679" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">Q8</div>
     <div class="station-addr">Carrer Enginy, 30 · 08850 Gavà (Barcelona)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
       <span>95: <strong class="mono">1,529</strong></span>
-      <span>Diésel: <strong class="mono">1,699</strong></span>
+      <span>Diésel: <strong class="mono">1,679</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
     <div class="price-val mono">1,529 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,082 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.302250,2.016917" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-high diff-badge">+0,090 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.302250,2.016917" data-apple-href="https://maps.apple.com/?daddr=41.302250,2.016917&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.535" data-gasoleo="1.759" data-g98="1.645" data-glp="1.219">
+</article><article class="station-card" data-ideess="2871" data-24h="0" data-g95="1.564" data-gasoleo="1.759" data-g98="0.000" data-glp="0.000">
   <div>
-    <div class="station-brand">PETROCAT</div>
-    <div class="station-addr">Cr C-32, 49,61 · 08850 Gavà (Barcelona)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 00:00-23:59</span>
-      <span>95: <strong class="mono">1,535</strong></span>
-      <span>Diésel: <strong class="mono">1,759</strong></span>
-      <span>98: <strong class="mono">1,645</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,535 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,088 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.287083,2.001778" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.535" data-gasoleo="1.759" data-g98="1.645" data-glp="1.219">
-  <div>
-    <div class="station-brand">PETROCAT</div>
-    <div class="station-addr">Carretera C-32 Km. 49,61 · 08850 Gavà (Barcelona)</div>
+    <div class="station-brand">MOEVE</div>
+    <div class="station-addr">Carretera Santa Creu De Calafell Km. 5 · 08850 Gavà (Barcelona)</div>
     <div class="station-meta">
       <span>Horario: L-D: 06:00-22:00</span>
-      <span>95: <strong class="mono">1,535</strong></span>
+      <span>95: <strong class="mono">1,564</strong></span>
       <span>Diésel: <strong class="mono">1,759</strong></span>
-      <span>98: <strong class="mono">1,645</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,535 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,088 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.288472,2.000694" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,564 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,125 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.298250,2.002833" data-apple-href="https://maps.apple.com/?daddr=41.298250,2.002833&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.569" data-gasoleo="1.749" data-g98="1.709" data-glp="0.000">
+</article><article class="station-card" data-ideess="2785" data-24h="0" data-g95="1.569" data-gasoleo="1.729" data-g98="1.709" data-glp="0.000">
   <div>
     <div class="station-brand">BP LA BOBILA</div>
     <div class="station-addr">Avenida Joan Carles I Esq C/ Argila, 0 · 08850 Gavà (Barcelona)</div>
     <div class="station-meta">
       <span>Horario: L-D: 06:00-22:00</span>
       <span>95: <strong class="mono">1,569</strong></span>
-      <span>Diésel: <strong class="mono">1,749</strong></span>
+      <span>Diésel: <strong class="mono">1,729</strong></span>
       <span>98: <strong class="mono">1,709</strong></span>
     </div>
   </div>
   <div class="price-box">
     <div class="price-val mono">1,569 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,122 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.307389,1.991083" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-high diff-badge">+0,130 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.307389,1.991083" data-apple-href="https://maps.apple.com/?daddr=41.307389,1.991083&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.579" data-gasoleo="1.789" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">MOEVE</div>
-    <div class="station-addr">Carretera Santa Creu De Calafell Km. 5 · 08850 Gavà (Barcelona)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 06:00-22:00</span>
-      <span>95: <strong class="mono">1,579</strong></span>
-      <span>Diésel: <strong class="mono">1,789</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,579 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,132 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.298250,2.002833" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.589" data-gasoleo="1.755" data-g98="0.000" data-glp="1.219">
+</article><article class="station-card" data-ideess="2793" data-24h="0" data-g95="1.605" data-gasoleo="1.739" data-g98="0.000" data-glp="1.219">
   <div>
     <div class="station-brand">REPSOL</div>
     <div class="station-addr">Calle Tarragona, 29 · 08850 Gavà (Barcelona)</div>
     <div class="station-meta">
       <span>Horario: L-S: 05:30-21:30</span>
-      <span>95: <strong class="mono">1,589</strong></span>
-      <span>Diésel: <strong class="mono">1,755</strong></span>
+      <span>95: <strong class="mono">1,605</strong></span>
+      <span>Diésel: <strong class="mono">1,739</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,589 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,142 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.296861,2.013639" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,605 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,166 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.296861,2.013639" data-apple-href="https://maps.apple.com/?daddr=41.296861,2.013639&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.629" data-gasoleo="1.729" data-g98="1.739" data-glp="0.000">
+</article><article class="station-card" data-ideess="3030" data-24h="0" data-g95="1.619" data-gasoleo="1.719" data-g98="1.729" data-glp="0.000">
   <div>
     <div class="station-brand">REPSOL</div>
     <div class="station-addr">Carretera Autovia De Castelldefels Km. 16,600 · 08850 Gavà (Barcelona)</div>
     <div class="station-meta">
       <span>Horario: L-D: 06:00-22:00</span>
-      <span>95: <strong class="mono">1,629</strong></span>
-      <span>Diésel: <strong class="mono">1,729</strong></span>
-      <span>98: <strong class="mono">1,739</strong></span>
+      <span>95: <strong class="mono">1,619</strong></span>
+      <span>Diésel: <strong class="mono">1,719</strong></span>
+      <span>98: <strong class="mono">1,729</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,629 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,182 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.269111,2.001167" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,619 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,180 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.269111,2.001167" data-apple-href="https://maps.apple.com/?daddr=41.269111,2.001167&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.629" data-gasoleo="1.729" data-g98="1.739" data-glp="0.000">
+</article><article class="station-card" data-ideess="3029" data-24h="1" data-g95="1.619" data-gasoleo="1.719" data-g98="1.729" data-glp="0.000">
   <div>
     <div class="station-brand">REPSOL</div>
     <div class="station-addr">Carretera Autovia Castelldefels Km. 16,600 · 08850 Gavà (Barcelona)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,629</strong></span>
-      <span>Diésel: <strong class="mono">1,729</strong></span>
-      <span>98: <strong class="mono">1,739</strong></span>
+      <span>95: <strong class="mono">1,619</strong></span>
+      <span>Diésel: <strong class="mono">1,719</strong></span>
+      <span>98: <strong class="mono">1,729</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,629 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,182 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.269694,2.000528" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,619 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,180 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.269694,2.000528" data-apple-href="https://maps.apple.com/?daddr=41.269694,2.000528&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
 </article></div>
+    <div id="no-24h-msg" class="empty-filter-msg" hidden>No hay estaciones abiertas 24 horas con este carburante en Gavà. Pulsa de nuevo <strong>Solo 24h</strong> para ver todas las estaciones.</div>
   </section>
-  <section style="margin-top:32px;"><h2>Municipios cercanos en Barcelona</h2><div class="search-results"><a class="muni-link" href="barcelona.html"><span>Barcelona</span><span class="mono" style="color:var(--cheap);">74 est.</span></a><a class="muni-link" href="terrassa.html"><span>Terrassa</span><span class="mono" style="color:var(--cheap);">35 est.</span></a><a class="muni-link" href="hospitalet-de-llobregat-l.html"><span>Hospitalet De Llobregat (L&#x27;)</span><span class="mono" style="color:var(--cheap);">28 est.</span></a><a class="muni-link" href="sabadell.html"><span>Sabadell</span><span class="mono" style="color:var(--cheap);">23 est.</span></a><a class="muni-link" href="badalona.html"><span>Badalona</span><span class="mono" style="color:var(--cheap);">17 est.</span></a><a class="muni-link" href="manresa.html"><span>Manresa</span><span class="mono" style="color:var(--cheap);">16 est.</span></a><a class="muni-link" href="mataro.html"><span>Mataró</span><span class="mono" style="color:var(--cheap);">16 est.</span></a><a class="muni-link" href="granollers.html"><span>Granollers</span><span class="mono" style="color:var(--cheap);">14 est.</span></a><a class="muni-link" href="vic.html"><span>Vic</span><span class="mono" style="color:var(--cheap);">14 est.</span></a><a class="muni-link" href="rubi.html"><span>Rubí</span><span class="mono" style="color:var(--cheap);">13 est.</span></a><a class="muni-link" href="montcada-i-reixac.html"><span>Montcada I Reixac</span><span class="mono" style="color:var(--cheap);">12 est.</span></a><a class="muni-link" href="santa-perpetua-de-mogoda.html"><span>Santa Perpètua De Mogoda</span><span class="mono" style="color:var(--cheap);">12 est.</span></a></div></section>
+  <section id="local-summary-block" class="info-section" data-stats="{&quot;g95&quot;: {&quot;min&quot;: 1.183, &quot;max&quot;: 1.619, &quot;avg&quot;: 1.494, &quot;nac&quot;: 1.464}, &quot;gasoleo&quot;: {&quot;min&quot;: 1.406, &quot;max&quot;: 1.759, &quot;avg&quot;: 1.657, &quot;nac&quot;: 1.693}, &quot;g98&quot;: {&quot;min&quot;: 1.296, &quot;max&quot;: 1.729, &quot;avg&quot;: 1.622, &quot;nac&quot;: 1.661}, &quot;glp&quot;: {&quot;min&quot;: 1.219, &quot;max&quot;: 1.219, &quot;avg&quot;: 1.219, &quot;nac&quot;: 1.132}}">
+  <h2>Comparativa y ahorro en Gavà</h2>
+  <div class="info-grid">
+    <div class="info-card">
+      <h3>Frente a la media nacional</h3>
+      <div class="info-highlight mono" id="local-comp-val" style="color:var(--high);">+0,030 €/L</div>
+      <p id="local-comp-detail">Media local (1,494 €/L) frente a la media nacional (1,464 €/L): un 2,0% más cara.</p>
+    </div>
+    <div class="info-card">
+      <h3>Ahorro con depósito de <span class="js-litros-txt">50</span> L</h3>
+      <div class="info-highlight mono" id="local-save-val" style="color:var(--cheap);">14,05 €</div>
+      <p id="local-save-detail">En la estación más económica (1,183 €/L) ahorras 14,05 € vs la media nacional y hasta 21,80 € frente a la más cara local (1,619 €/L).</p>
+    </div>
+    <div class="info-card">
+      <h3>Estaciones abiertas 24 horas</h3>
+      <div class="info-highlight mono">5 de 10</div>
+      <p>De 10 estaciones registradas en Gavà. Más barata 24h: BONAREA (1,183 €/L).</p>
+    </div>
+  </div>
+  <h2 style="margin-top:26px;">Preguntas frecuentes en Gavà</h2>
+  <div class="faq-grid">
+    <article class="faq-card"><h3>¿Cuál es la gasolinera más barata en Gavà hoy?</h3><p>Según el boletín oficial del MITERD (06/12/2026 7:37:29), la estación más barata de Gavà es BONAREA, ubicada en Avenida Bertran I Güell, 17,19 (Gavà), con Gasolina 95 E5 a 1,183 €/L y horario L-D: 24H.</p></article>
+    <article class="faq-card"><h3>¿Cuánto se ahorra al llenar un depósito de 50 litros en Gavà frente a la media nacional?</h3><p>Repostando Gasolina 95 E5 en la estación más económica de Gavà (1,183 €/L frente a la media nacional de 1,464 €/L), ahorras 14,05 € en un depósito de 50 litros. Entre la estación más barata y la más cara de la zona (1,619 €/L) la diferencia alcanza 21,80 €.</p></article>
+    <article class="faq-card"><h3>¿Cuántas gasolineras 24 horas hay en Gavà?</h3><p>En Gavà hay 5 estaciones de servicio abiertas 24 horas de un total de 10 gasolineras activas. La opción 24h más económica es BONAREA (Avenida Bertran I Güell, 17,19) a 1,183 €/L en Gasolina 95 E5.</p></article>
+  </div>
+</section>
+  <section style="margin-top:32px;"><h2>Municipios cercanos en Barcelona</h2><div class="search-results"><a class="muni-link" href="barcelona.html"><span>Barcelona</span><span class="mono" style="color:var(--cheap);">74 est.</span></a><a class="muni-link" href="terrassa.html"><span>Terrassa</span><span class="mono" style="color:var(--cheap);">32 est.</span></a><a class="muni-link" href="hospitalet-de-llobregat-l.html"><span>Hospitalet De Llobregat (L&#x27;)</span><span class="mono" style="color:var(--cheap);">28 est.</span></a><a class="muni-link" href="sabadell.html"><span>Sabadell</span><span class="mono" style="color:var(--cheap);">23 est.</span></a><a class="muni-link" href="badalona.html"><span>Badalona</span><span class="mono" style="color:var(--cheap);">17 est.</span></a><a class="muni-link" href="manresa.html"><span>Manresa</span><span class="mono" style="color:var(--cheap);">17 est.</span></a><a class="muni-link" href="mataro.html"><span>Mataró</span><span class="mono" style="color:var(--cheap);">16 est.</span></a><a class="muni-link" href="granollers.html"><span>Granollers</span><span class="mono" style="color:var(--cheap);">14 est.</span></a><a class="muni-link" href="vic.html"><span>Vic</span><span class="mono" style="color:var(--cheap);">14 est.</span></a><a class="muni-link" href="rubi.html"><span>Rubí</span><span class="mono" style="color:var(--cheap);">13 est.</span></a><a class="muni-link" href="montcada-i-reixac.html"><span>Montcada I Reixac</span><span class="mono" style="color:var(--cheap);">12 est.</span></a><a class="muni-link" href="santa-perpetua-de-mogoda.html"><span>Santa Perpètua De Mogoda</span><span class="mono" style="color:var(--cheap);">12 est.</span></a></div></section>
 </main>
-<footer><div class="wrap">GasolineraHoy · Datos oficiales MITECO (02/12/2026 9:03:08). <a href="../index.html">Buscador nacional</a><div class="gh-footer-links" style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:10px;"><a href="../aviso-legal.html">Aviso Legal</a><a href="../privacidad.html">Privacidad</a><a href="../cookies.html">Cookies</a><a href="../contacto.html">Contacto</a></div></div></footer>
-<div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos cookies técnicas y de analítica/AdSense para mejorar tu experiencia. <a href="../cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
-<script src="../assets/app.js?v=20261203v3"></script>
+<footer><div class="wrap">GasolineraHoy España · Fuente oficial: Ministerio para la Transición Ecológica y el Reto Demográfico (MITERD, 06/12/2026 7:37:29).<div class="gh-footer-links"><a href="../sobre-nosotros.html">Sobre nosotros</a><a href="../contacto.html">Contacto</a><a href="../aviso-legal.html">Aviso Legal</a><a href="../privacidad.html">Privacidad</a><a href="../cookies.html">Cookies</a></div></div></footer>
+<div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos almacenamiento local técnico y cookies publicitarias de terceros (Google AdSense) si las aceptas. <a href="../cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
+<script src="../assets/app.js?v=20261206v1"></script>
 </body></html>

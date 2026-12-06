@@ -4,20 +4,20 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Gasolineras baratas en Dos Hermanas (Sevilla) hoy</title>
-  <meta name="description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Dos Hermanas. Direcciones, horarios, comparativa provincial y ruta en Google Maps.">
+  <meta name="description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Dos Hermanas. Direcciones, horarios, comparativa provincial y ruta directa GPS.">
   <link rel="canonical" href="https://gasolinashoy.com/municipio/dos-hermanas.html">
   <meta property="og:locale" content="es_ES">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Gasolineras baratas en Dos Hermanas (Sevilla) hoy">
-  <meta property="og:description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Dos Hermanas. Direcciones, horarios, comparativa provincial y ruta en Google Maps.">
+  <meta property="og:description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Dos Hermanas. Direcciones, horarios, comparativa provincial y ruta directa GPS.">
   <meta property="og:url" content="https://gasolinashoy.com/municipio/dos-hermanas.html">
   <meta property="og:site_name" content="GasolineraHoy España">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/style.css?v=20261203v3">
+  <link rel="stylesheet" href="../assets/style.css?v=20261206v1">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://gasolinashoy.com/"}, {"@type": "ListItem", "position": 2, "name": "Sevilla", "item": "https://gasolinashoy.com/provincia/sevilla.html"}, {"@type": "ListItem", "position": 3, "name": "Dos Hermanas", "item": "https://gasolinashoy.com/municipio/dos-hermanas.html"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuál es la gasolinera más barata en Dos Hermanas hoy?", "acceptedAnswer": {"@type": "Answer", "text": "Según el último boletín oficial (02/12/2026 9:03:08), la estación más económica de Dos Hermanas es PETROPRIX en Avenida 4 De Diciembre, 554."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuál es la gasolinera más barata en Dos Hermanas hoy?", "acceptedAnswer": {"@type": "Answer", "text": "Según el boletín oficial del MITERD (06/12/2026 7:37:29), la estación más barata de Dos Hermanas es BALLENOIL, ubicada en A-4 Km 552,4 (Dos Hermanas), con Gasolina 95 E5 a 1,369 €/L y horario L-D: 24H."}}, {"@type": "Question", "name": "¿Cuánto se ahorra al llenar un depósito de 50 litros en Dos Hermanas frente a la media nacional?", "acceptedAnswer": {"@type": "Answer", "text": "Repostando Gasolina 95 E5 en la estación más económica de Dos Hermanas (1,369 €/L frente a la media nacional de 1,464 €/L), ahorras 4,75 € en un depósito de 50 litros. Entre la estación más barata y la más cara de la zona (1,635 €/L) la diferencia alcanza 13,30 €."}}, {"@type": "Question", "name": "¿Cuántas gasolineras 24 horas hay en Dos Hermanas?", "acceptedAnswer": {"@type": "Answer", "text": "En Dos Hermanas hay 16 estaciones de servicio abiertas 24 horas de un total de 25 gasolineras activas. La opción 24h más económica es BALLENOIL (A-4 Km 552,4) a 1,369 €/L en Gasolina 95 E5."}}]}</script>
 
 </head>
 <body>
@@ -39,13 +39,14 @@
   <nav class="breadcrumbs"><a href="../index.html">España</a> / <a href="../provincia/sevilla.html">Sevilla</a> / <span>Dos Hermanas</span></nav>
   <section class="hero" style="padding-top:12px;">
     <h1>Gasolineras más baratas en Dos Hermanas</h1>
-    <p class="lead">Comparativa en tiempo real frente a la media de Sevilla (02/12/2026 9:03:08).</p>
-    <div id="media-ref" data-g95="1.488" data-gasoleo="1.725" data-g98="1.717" data-glp="1.130"></div>
+    <p class="lead">Comparativa en tiempo real frente a la media de Sevilla (06/12/2026 7:37:29).</p>
+    <div id="media-ref" data-g95="1.474" data-gasoleo="1.711" data-g98="1.703" data-glp="1.134"></div>
   <div class="fuel-tabs" role="tablist" aria-label="Seleccionar carburante">
     <button type="button" class="fuel-btn active" data-fuel="g95">Gasolina 95 E5</button>
     <button type="button" class="fuel-btn" data-fuel="gasoleo">Gasóleo A</button>
     <button type="button" class="fuel-btn" data-fuel="g98">Gasolina 98 E5</button>
     <button type="button" class="fuel-btn" data-fuel="glp">GLP (Autogás)</button>
+    <button type="button" id="filter-24h" class="filter-24h-btn" aria-pressed="false">🕒 Solo 24h</button>
   </div>
   <div class="controls-panel" style="grid-template-columns: 1fr; max-width:340px;">
     
@@ -55,31 +56,15 @@
     </div>
   </div>
     <div class="kpi-strip">
-      <div class="kpi"><div class="lbl">Media Sevilla</div><div class="val mono" id="kpi-media-val">1,488 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media Sevilla</div><div class="val mono" id="kpi-media-val">1,474 €/L</div></div>
       <div class="kpi"><div class="lbl">Estaciones en Dos Hermanas</div><div class="val mono">25</div></div>
-      <div class="kpi"><div class="lbl">Media nacional 95</div><div class="val mono">1,475 €/L</div></div>
-      <div class="kpi"><div class="lbl">Media nacional Diésel</div><div class="val mono">1,707 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media nacional 95</div><div class="val mono">1,464 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media nacional Diésel</div><div class="val mono">1,693 €/L</div></div>
     </div>
   </section>
   <section style="margin-top:20px;">
     <h2>Estaciones ordenadas por precio</h2>
-    <div class="stations-list"><article class="station-card" data-g95="1.369" data-gasoleo="1.569" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">PETROPRIX</div>
-    <div class="station-addr">Avenida 4 De Diciembre, 554 · 41730 Dos Hermanas (Sevilla)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,369</strong></span>
-      <span>Diésel: <strong class="mono">1,569</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,369 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,119 €/L · Ahorras 5,95 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.278333,-5.934167" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.369" data-gasoleo="1.569" data-g98="0.000" data-glp="0.000">
+    <div class="stations-list"><article class="station-card" data-ideess="7333" data-24h="1" data-g95="1.369" data-gasoleo="1.569" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">BALLENOIL</div>
     <div class="station-addr">A-4 Km 552,4 · 41700 Dos Hermanas (Sevilla)</div>
@@ -92,10 +77,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,369 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,119 €/L · Ahorras 5,95 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.296389,-5.952556" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,105 €/L · Ahorras 5,25 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.296389,-5.952556" data-apple-href="https://maps.apple.com/?daddr=37.296389,-5.952556&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.369" data-gasoleo="1.569" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="7332" data-24h="1" data-g95="1.369" data-gasoleo="1.569" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">BALLENOIL</div>
     <div class="station-addr">Carrera N Iv K.M.552,4, 2 · 41700 Dos Hermanas (Sevilla)</div>
@@ -108,10 +93,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,369 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,119 €/L · Ahorras 5,95 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.295583,-5.952611" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,105 €/L · Ahorras 5,25 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.295583,-5.952611" data-apple-href="https://maps.apple.com/?daddr=37.295583,-5.952611&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.369" data-gasoleo="1.569" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="16227" data-24h="1" data-g95="1.369" data-gasoleo="1.569" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">PLENERGY</div>
     <div class="station-addr">Avenida 4 De Diciembre, 553 · 41700 Dos Hermanas (Sevilla)</div>
@@ -124,10 +109,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,369 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,119 €/L · Ahorras 5,95 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.288806,-5.943333" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,105 €/L · Ahorras 5,25 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.288806,-5.943333" data-apple-href="https://maps.apple.com/?daddr=37.288806,-5.943333&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.369" data-gasoleo="1.569" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="13396" data-24h="1" data-g95="1.369" data-gasoleo="1.569" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">PETROPRIX</div>
     <div class="station-addr">Avenida Andalucia, 183 · 41700 Dos Hermanas (Sevilla)</div>
@@ -140,26 +125,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,369 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,119 €/L · Ahorras 5,95 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.264111,-5.920167" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,105 €/L · Ahorras 5,25 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.264111,-5.920167" data-apple-href="https://maps.apple.com/?daddr=37.264111,-5.920167&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.369" data-gasoleo="1.569" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">PETROPRIX</div>
-    <div class="station-addr">Avenida De La Libertad, 7 · 41089 Dos Hermanas (Sevilla)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,369</strong></span>
-      <span>Diésel: <strong class="mono">1,569</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,369 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,119 €/L · Ahorras 5,95 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.290000,-5.933694" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.369" data-gasoleo="1.569" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="12645" data-24h="1" data-g95="1.369" data-gasoleo="1.569" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">BALLENOIL</div>
     <div class="station-addr">Carretera E-05/N-Iv Km. 553,800 · 41089 Dos Hermanas (Sevilla)</div>
@@ -172,10 +141,42 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,369 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,119 €/L · Ahorras 5,95 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.280972,-5.937583" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,105 €/L · Ahorras 5,25 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.280972,-5.937583" data-apple-href="https://maps.apple.com/?daddr=37.280972,-5.937583&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.370" data-gasoleo="1.590" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="13248" data-24h="1" data-g95="1.369" data-gasoleo="1.569" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">PETROPRIX</div>
+    <div class="station-addr">Avenida De La Libertad, 7 · 41089 Dos Hermanas (Sevilla)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,369</strong></span>
+      <span>Diésel: <strong class="mono">1,569</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,369 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,105 €/L · Ahorras 5,25 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.290000,-5.933694" data-apple-href="https://maps.apple.com/?daddr=37.290000,-5.933694&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="15828" data-24h="1" data-g95="1.369" data-gasoleo="1.569" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">PETROPRIX</div>
+    <div class="station-addr">Avenida 4 De Diciembre, 554 · 41730 Dos Hermanas (Sevilla)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,369</strong></span>
+      <span>Diésel: <strong class="mono">1,569</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,369 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,105 €/L · Ahorras 5,25 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.278333,-5.934167" data-apple-href="https://maps.apple.com/?daddr=37.278333,-5.934167&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="15882" data-24h="1" data-g95="1.370" data-gasoleo="1.590" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">CONIYDE DOSHERMANAS</div>
     <div class="station-addr">Carretera Isla Menor S/N Km. S/N · 41700 Dos Hermanas (Sevilla)</div>
@@ -188,10 +189,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,370 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,118 €/L · Ahorras 5,90 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.281611,-5.990278" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,104 €/L · Ahorras 5,20 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.281611,-5.990278" data-apple-href="https://maps.apple.com/?daddr=37.281611,-5.990278&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.398" data-gasoleo="1.598" data-g98="1.538" data-glp="0.000">
+</article><article class="station-card" data-ideess="12438" data-24h="0" data-g95="1.398" data-gasoleo="1.598" data-g98="1.538" data-glp="0.000">
   <div>
     <div class="station-brand">SHELL</div>
     <div class="station-addr">Carretera E-05/N-Iv Km. 554,50 · 41700 Dos Hermanas (Sevilla)</div>
@@ -204,10 +205,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,398 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,090 €/L · Ahorras 4,50 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.277194,-5.934306" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,076 €/L · Ahorras 3,80 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.277194,-5.934306" data-apple-href="https://maps.apple.com/?daddr=37.277194,-5.934306&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.489" data-gasoleo="1.689" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="13798" data-24h="0" data-g95="1.489" data-gasoleo="1.689" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">OCTANOS</div>
     <div class="station-addr">Calle Rio Viejo Esq.Ctra.El Copero.P.Ind.Ctra. De La Isla, S/N · 41089 Dos Hermanas (Sevilla)</div>
@@ -220,26 +221,42 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,489 €/L</div>
-    <div><span class="badge badge-mid diff-badge">+0,001 €/L vs media</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.293222,-5.989333" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-mid diff-badge">+0,015 €/L vs media</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.293222,-5.989333" data-apple-href="https://maps.apple.com/?daddr=37.293222,-5.989333&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.499" data-gasoleo="1.699" data-g98="1.739" data-glp="0.000">
+</article><article class="station-card" data-ideess="14675" data-24h="1" data-g95="1.499" data-gasoleo="1.729" data-g98="1.719" data-glp="0.000">
   <div>
     <div class="station-brand">CARREFOUR</div>
     <div class="station-addr">Carretera Sevilla - Cadiz Km 555 Esquina Calle Doctor Fleming Km. 555 · 41700 Dos Hermanas (Sevilla)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
       <span>95: <strong class="mono">1,499</strong></span>
-      <span>Diésel: <strong class="mono">1,699</strong></span>
-      <span>98: <strong class="mono">1,739</strong></span>
+      <span>Diésel: <strong class="mono">1,729</strong></span>
+      <span>98: <strong class="mono">1,719</strong></span>
     </div>
   </div>
   <div class="price-box">
     <div class="price-val mono">1,499 €/L</div>
-    <div><span class="badge badge-mid diff-badge">+0,011 €/L vs media</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.283139,-5.936778" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-mid diff-badge">+0,025 €/L vs media</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.283139,-5.936778" data-apple-href="https://maps.apple.com/?daddr=37.283139,-5.936778&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.519" data-gasoleo="1.719" data-g98="1.739" data-glp="0.000">
+</article><article class="station-card" data-ideess="13457" data-24h="1" data-g95="1.519" data-gasoleo="1.679" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">AUTOFUEL EXPRESS</div>
+    <div class="station-addr">Calle Tajo, S/N · 41700 Dos Hermanas (Sevilla)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,519</strong></span>
+      <span>Diésel: <strong class="mono">1,679</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,519 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,045 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.287806,-5.905750" data-apple-href="https://maps.apple.com/?daddr=37.287806,-5.905750&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="12972" data-24h="0" data-g95="1.519" data-gasoleo="1.719" data-g98="1.739" data-glp="0.000">
   <div>
     <div class="station-brand">OCTANOS</div>
     <div class="station-addr">Rotonda Adolfo Suarez, 54 · 41700 Dos Hermanas (Sevilla)</div>
@@ -252,10 +269,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,519 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,031 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.298500,-5.925028" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-high diff-badge">+0,045 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.298500,-5.925028" data-apple-href="https://maps.apple.com/?daddr=37.298500,-5.925028&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.519" data-gasoleo="1.719" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="16493" data-24h="0" data-g95="1.519" data-gasoleo="1.719" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">OCTANOS</div>
     <div class="station-addr">Ronda Adolfo Suarez, 56 · 41089 Dos Hermanas (Sevilla)</div>
@@ -268,10 +285,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,519 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,031 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.299000,-5.927639" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-high diff-badge">+0,045 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.299000,-5.927639" data-apple-href="https://maps.apple.com/?daddr=37.299000,-5.927639&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.524" data-gasoleo="1.689" data-g98="1.664" data-glp="0.000">
+</article><article class="station-card" data-ideess="7281" data-24h="1" data-g95="1.524" data-gasoleo="1.689" data-g98="1.664" data-glp="0.000">
   <div>
     <div class="station-brand">SHELL</div>
     <div class="station-addr">Gl Cataelgallo · 41700 Dos Hermanas (Sevilla)</div>
@@ -284,26 +301,26 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,524 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,036 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.279944,-5.909611" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-high diff-badge">+0,050 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.279944,-5.909611" data-apple-href="https://maps.apple.com/?daddr=37.279944,-5.909611&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.539" data-gasoleo="1.699" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="11176" data-24h="0" data-g95="1.529" data-gasoleo="1.729" data-g98="1.669" data-glp="0.000">
   <div>
-    <div class="station-brand">AUTOFUEL EXPRESS</div>
-    <div class="station-addr">Calle Tajo, S/N · 41700 Dos Hermanas (Sevilla)</div>
+    <div class="station-brand">SHELL</div>
+    <div class="station-addr">Calle As, Sn · 41700 Dos Hermanas (Sevilla)</div>
     <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,539</strong></span>
-      <span>Diésel: <strong class="mono">1,699</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
+      <span>Horario: L-V: 06:00-22:00; S: 08:00-15:00</span>
+      <span>95: <strong class="mono">1,529</strong></span>
+      <span>Diésel: <strong class="mono">1,729</strong></span>
+      <span>98: <strong class="mono">1,669</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,539 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,051 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.287806,-5.905750" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,529 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,055 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.279806,-5.990528" data-apple-href="https://maps.apple.com/?daddr=37.279806,-5.990528&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.549" data-gasoleo="1.749" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="12620" data-24h="0" data-g95="1.549" data-gasoleo="1.749" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">AGLA</div>
     <div class="station-addr">Calle Anfora, 5 · 41700 Dos Hermanas (Sevilla)</div>
@@ -316,10 +333,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,549 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,061 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.266778,-5.998722" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-high diff-badge">+0,075 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.266778,-5.998722" data-apple-href="https://maps.apple.com/?daddr=37.266778,-5.998722&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.549" data-gasoleo="1.819" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="7093" data-24h="0" data-g95="1.549" data-gasoleo="1.819" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">SHELL</div>
     <div class="station-addr">Cr N-Iv Km.  560.75 · 41700 Dos Hermanas (Sevilla)</div>
@@ -332,90 +349,90 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,549 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,061 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.229889,-5.927750" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-high diff-badge">+0,075 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.229889,-5.927750" data-apple-href="https://maps.apple.com/?daddr=37.229889,-5.927750&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.579" data-gasoleo="1.799" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="6471" data-24h="1" data-g95="1.549" data-gasoleo="1.769" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">GALP</div>
     <div class="station-addr">Autovia Sevilla Utrera Margen Derecha Km. 2,500 · 41089 Dos Hermanas (Sevilla)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,579</strong></span>
-      <span>Diésel: <strong class="mono">1,799</strong></span>
+      <span>95: <strong class="mono">1,549</strong></span>
+      <span>Diésel: <strong class="mono">1,769</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,579 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,091 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.345028,-5.934250" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,549 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,075 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.345028,-5.934250" data-apple-href="https://maps.apple.com/?daddr=37.345028,-5.934250&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.589" data-gasoleo="1.779" data-g98="1.729" data-glp="0.000">
+</article><article class="station-card" data-ideess="6477" data-24h="1" data-g95="1.614" data-gasoleo="1.828" data-g98="1.754" data-glp="0.000">
   <div>
-    <div class="station-brand">SHELL</div>
-    <div class="station-addr">Calle As, Sn · 41700 Dos Hermanas (Sevilla)</div>
+    <div class="station-brand">CEPSA</div>
+    <div class="station-addr">Avenida De Andalucia, 230 · 41700 Dos Hermanas (Sevilla)</div>
     <div class="station-meta">
-      <span>Horario: L-V: 06:00-22:00; S: 08:00-15:00</span>
-      <span>95: <strong class="mono">1,589</strong></span>
-      <span>Diésel: <strong class="mono">1,779</strong></span>
-      <span>98: <strong class="mono">1,729</strong></span>
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,614</strong></span>
+      <span>Diésel: <strong class="mono">1,828</strong></span>
+      <span>98: <strong class="mono">1,754</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,589 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,101 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.279806,-5.990528" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,614 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,140 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.270389,-5.920611" data-apple-href="https://maps.apple.com/?daddr=37.270389,-5.920611&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.615" data-gasoleo="1.829" data-g98="1.755" data-glp="0.000">
+</article><article class="station-card" data-ideess="7280" data-24h="1" data-g95="1.615" data-gasoleo="1.819" data-g98="1.755" data-glp="0.000">
   <div>
     <div class="station-brand">BP GALISES II</div>
     <div class="station-addr">Rd Circunvalacion Con N-Iv · 41700 Dos Hermanas (Sevilla)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
       <span>95: <strong class="mono">1,615</strong></span>
-      <span>Diésel: <strong class="mono">1,829</strong></span>
+      <span>Diésel: <strong class="mono">1,819</strong></span>
       <span>98: <strong class="mono">1,755</strong></span>
     </div>
   </div>
   <div class="price-box">
     <div class="price-val mono">1,615 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,127 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.286750,-5.936694" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-high diff-badge">+0,141 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.286750,-5.936694" data-apple-href="https://maps.apple.com/?daddr=37.286750,-5.936694&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.615" data-gasoleo="1.829" data-g98="1.755" data-glp="0.000">
+</article><article class="station-card" data-ideess="7250" data-24h="0" data-g95="1.615" data-gasoleo="1.819" data-g98="1.755" data-glp="0.000">
   <div>
     <div class="station-brand">BP NUESTRA SEÑORA DE VALME</div>
     <div class="station-addr">Carretera Madrid-Cadiz Km. 555,5 · 41700 Dos Hermanas (Sevilla)</div>
     <div class="station-meta">
       <span>Horario: L-D: 06:00-22:00</span>
       <span>95: <strong class="mono">1,615</strong></span>
-      <span>Diésel: <strong class="mono">1,829</strong></span>
+      <span>Diésel: <strong class="mono">1,819</strong></span>
       <span>98: <strong class="mono">1,755</strong></span>
     </div>
   </div>
   <div class="price-box">
     <div class="price-val mono">1,615 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,127 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.274028,-5.931194" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-high diff-badge">+0,141 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.274028,-5.931194" data-apple-href="https://maps.apple.com/?daddr=37.274028,-5.931194&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.615" data-gasoleo="1.829" data-g98="1.755" data-glp="0.000">
+</article><article class="station-card" data-ideess="13670" data-24h="1" data-g95="1.615" data-gasoleo="1.819" data-g98="1.755" data-glp="0.000">
   <div>
     <div class="station-brand">BP ENTRENUCLEOS</div>
     <div class="station-addr">Avenida De Las Universidades, S/N · 41089 Dos Hermanas (Sevilla)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
       <span>95: <strong class="mono">1,615</strong></span>
-      <span>Diésel: <strong class="mono">1,829</strong></span>
+      <span>Diésel: <strong class="mono">1,819</strong></span>
       <span>98: <strong class="mono">1,755</strong></span>
     </div>
   </div>
   <div class="price-box">
     <div class="price-val mono">1,615 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,127 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.315611,-5.941583" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-high diff-badge">+0,141 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.315611,-5.941583" data-apple-href="https://maps.apple.com/?daddr=37.315611,-5.941583&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.625" data-gasoleo="1.839" data-g98="1.795" data-glp="0.000">
+</article><article class="station-card" data-ideess="7238" data-24h="0" data-g95="1.625" data-gasoleo="1.839" data-g98="1.795" data-glp="0.000">
   <div>
     <div class="station-brand">REPSOL</div>
     <div class="station-addr">Avenida 28 De Febrero, 12 · 41700 Dos Hermanas (Sevilla)</div>
@@ -428,10 +445,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,625 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,137 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.288194,-5.915750" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-high diff-badge">+0,151 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.288194,-5.915750" data-apple-href="https://maps.apple.com/?daddr=37.288194,-5.915750&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.635" data-gasoleo="1.845" data-g98="1.775" data-glp="0.000">
+</article><article class="station-card" data-ideess="7285" data-24h="1" data-g95="1.635" data-gasoleo="1.845" data-g98="1.775" data-glp="0.000">
   <div>
     <div class="station-brand">REPSOL MONTEQUINTO</div>
     <div class="station-addr">Calle Via Apia, 62 · 41089 Dos Hermanas (Sevilla)</div>
@@ -444,30 +461,41 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,635 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,147 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.347611,-5.938278" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.656" data-gasoleo="1.866" data-g98="1.796" data-glp="0.000">
-  <div>
-    <div class="station-brand">CEPSA</div>
-    <div class="station-addr">Avenida De Andalucia, 230 · 41700 Dos Hermanas (Sevilla)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,656</strong></span>
-      <span>Diésel: <strong class="mono">1,866</strong></span>
-      <span>98: <strong class="mono">1,796</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,656 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,168 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=37.270389,-5.920611" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-high diff-badge">+0,161 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=37.347611,-5.938278" data-apple-href="https://maps.apple.com/?daddr=37.347611,-5.938278&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
 </article></div>
+    <div id="no-24h-msg" class="empty-filter-msg" hidden>No hay estaciones abiertas 24 horas con este carburante en Dos Hermanas. Pulsa de nuevo <strong>Solo 24h</strong> para ver todas las estaciones.</div>
   </section>
+  <section id="local-summary-block" class="info-section" data-stats="{&quot;g95&quot;: {&quot;min&quot;: 1.369, &quot;max&quot;: 1.635, &quot;avg&quot;: 1.493, &quot;nac&quot;: 1.464}, &quot;gasoleo&quot;: {&quot;min&quot;: 1.569, &quot;max&quot;: 1.845, &quot;avg&quot;: 1.697, &quot;nac&quot;: 1.693}, &quot;g98&quot;: {&quot;min&quot;: 1.538, &quot;max&quot;: 1.795, &quot;avg&quot;: 1.72, &quot;nac&quot;: 1.661}, &quot;glp&quot;: {&quot;min&quot;: 0.0, &quot;max&quot;: 0.0, &quot;avg&quot;: 0.0, &quot;nac&quot;: 1.132}}">
+  <h2>Comparativa y ahorro en Dos Hermanas</h2>
+  <div class="info-grid">
+    <div class="info-card">
+      <h3>Frente a la media nacional</h3>
+      <div class="info-highlight mono" id="local-comp-val" style="color:var(--high);">+0,029 €/L</div>
+      <p id="local-comp-detail">Media local (1,493 €/L) frente a la media nacional (1,464 €/L): un 2,0% más cara.</p>
+    </div>
+    <div class="info-card">
+      <h3>Ahorro con depósito de <span class="js-litros-txt">50</span> L</h3>
+      <div class="info-highlight mono" id="local-save-val" style="color:var(--cheap);">4,75 €</div>
+      <p id="local-save-detail">En la estación más económica (1,369 €/L) ahorras 4,75 € vs la media nacional y hasta 13,30 € frente a la más cara local (1,635 €/L).</p>
+    </div>
+    <div class="info-card">
+      <h3>Estaciones abiertas 24 horas</h3>
+      <div class="info-highlight mono">16 de 25</div>
+      <p>De 25 estaciones registradas en Dos Hermanas. Más barata 24h: BALLENOIL (1,369 €/L).</p>
+    </div>
+  </div>
+  <h2 style="margin-top:26px;">Preguntas frecuentes en Dos Hermanas</h2>
+  <div class="faq-grid">
+    <article class="faq-card"><h3>¿Cuál es la gasolinera más barata en Dos Hermanas hoy?</h3><p>Según el boletín oficial del MITERD (06/12/2026 7:37:29), la estación más barata de Dos Hermanas es BALLENOIL, ubicada en A-4 Km 552,4 (Dos Hermanas), con Gasolina 95 E5 a 1,369 €/L y horario L-D: 24H.</p></article>
+    <article class="faq-card"><h3>¿Cuánto se ahorra al llenar un depósito de 50 litros en Dos Hermanas frente a la media nacional?</h3><p>Repostando Gasolina 95 E5 en la estación más económica de Dos Hermanas (1,369 €/L frente a la media nacional de 1,464 €/L), ahorras 4,75 € en un depósito de 50 litros. Entre la estación más barata y la más cara de la zona (1,635 €/L) la diferencia alcanza 13,30 €.</p></article>
+    <article class="faq-card"><h3>¿Cuántas gasolineras 24 horas hay en Dos Hermanas?</h3><p>En Dos Hermanas hay 16 estaciones de servicio abiertas 24 horas de un total de 25 gasolineras activas. La opción 24h más económica es BALLENOIL (A-4 Km 552,4) a 1,369 €/L en Gasolina 95 E5.</p></article>
+  </div>
+</section>
   <section style="margin-top:32px;"><h2>Municipios cercanos en Sevilla</h2><div class="search-results"><a class="muni-link" href="sevilla.html"><span>Sevilla</span><span class="mono" style="color:var(--cheap);">70 est.</span></a><a class="muni-link" href="alcala-de-guadaira.html"><span>Alcalá De Guadaíra</span><span class="mono" style="color:var(--cheap);">27 est.</span></a><a class="muni-link" href="carmona.html"><span>Carmona</span><span class="mono" style="color:var(--cheap);">15 est.</span></a><a class="muni-link" href="ecija.html"><span>Écija</span><span class="mono" style="color:var(--cheap);">15 est.</span></a><a class="muni-link" href="utrera.html"><span>Utrera</span><span class="mono" style="color:var(--cheap);">15 est.</span></a><a class="muni-link" href="rinconada-la.html"><span>Rinconada (La)</span><span class="mono" style="color:var(--cheap);">13 est.</span></a></div></section>
 </main>
-<footer><div class="wrap">GasolineraHoy · Datos oficiales MITECO (02/12/2026 9:03:08). <a href="../index.html">Buscador nacional</a><div class="gh-footer-links" style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:10px;"><a href="../aviso-legal.html">Aviso Legal</a><a href="../privacidad.html">Privacidad</a><a href="../cookies.html">Cookies</a><a href="../contacto.html">Contacto</a></div></div></footer>
-<div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos cookies técnicas y de analítica/AdSense para mejorar tu experiencia. <a href="../cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
-<script src="../assets/app.js?v=20261203v3"></script>
+<footer><div class="wrap">GasolineraHoy España · Fuente oficial: Ministerio para la Transición Ecológica y el Reto Demográfico (MITERD, 06/12/2026 7:37:29).<div class="gh-footer-links"><a href="../sobre-nosotros.html">Sobre nosotros</a><a href="../contacto.html">Contacto</a><a href="../aviso-legal.html">Aviso Legal</a><a href="../privacidad.html">Privacidad</a><a href="../cookies.html">Cookies</a></div></div></footer>
+<div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos almacenamiento local técnico y cookies publicitarias de terceros (Google AdSense) si las aceptas. <a href="../cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
+<script src="../assets/app.js?v=20261206v1"></script>
 </body></html>

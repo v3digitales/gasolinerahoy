@@ -4,20 +4,20 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Gasolineras baratas en Alcorcón (Madrid) hoy</title>
-  <meta name="description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Alcorcón. Direcciones, horarios, comparativa provincial y ruta en Google Maps.">
+  <meta name="description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Alcorcón. Direcciones, horarios, comparativa provincial y ruta directa GPS.">
   <link rel="canonical" href="https://gasolinashoy.com/municipio/alcorcon.html">
   <meta property="og:locale" content="es_ES">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Gasolineras baratas en Alcorcón (Madrid) hoy">
-  <meta property="og:description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Alcorcón. Direcciones, horarios, comparativa provincial y ruta en Google Maps.">
+  <meta property="og:description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Alcorcón. Direcciones, horarios, comparativa provincial y ruta directa GPS.">
   <meta property="og:url" content="https://gasolinashoy.com/municipio/alcorcon.html">
   <meta property="og:site_name" content="GasolineraHoy España">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/style.css?v=20261203v3">
+  <link rel="stylesheet" href="../assets/style.css?v=20261206v1">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://gasolinashoy.com/"}, {"@type": "ListItem", "position": 2, "name": "Madrid", "item": "https://gasolinashoy.com/provincia/madrid.html"}, {"@type": "ListItem", "position": 3, "name": "Alcorcón", "item": "https://gasolinashoy.com/municipio/alcorcon.html"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuál es la gasolinera más barata en Alcorcón hoy?", "acceptedAnswer": {"@type": "Answer", "text": "Según el último boletín oficial (02/12/2026 9:03:08), la estación más económica de Alcorcón es BALLENOIL en Calle Dublin, 4."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuál es la gasolinera más barata en Alcorcón hoy?", "acceptedAnswer": {"@type": "Answer", "text": "Según el boletín oficial del MITERD (06/12/2026 7:37:29), la estación más barata de Alcorcón es BALLENOIL, ubicada en Calle Dublin, 4 (Alcorcón), con Gasolina 95 E5 a 1,229 €/L y horario L-D: 24H."}}, {"@type": "Question", "name": "¿Cuánto se ahorra al llenar un depósito de 50 litros en Alcorcón frente a la media nacional?", "acceptedAnswer": {"@type": "Answer", "text": "Repostando Gasolina 95 E5 en la estación más económica de Alcorcón (1,229 €/L frente a la media nacional de 1,464 €/L), ahorras 11,75 € en un depósito de 50 litros. Entre la estación más barata y la más cara de la zona (1,599 €/L) la diferencia alcanza 18,50 €."}}, {"@type": "Question", "name": "¿Cuántas gasolineras 24 horas hay en Alcorcón?", "acceptedAnswer": {"@type": "Answer", "text": "En Alcorcón hay 24 estaciones de servicio abiertas 24 horas de un total de 30 gasolineras activas. La opción 24h más económica es BALLENOIL (Calle Dublin, 4) a 1,229 €/L en Gasolina 95 E5."}}]}</script>
 
 </head>
 <body>
@@ -39,13 +39,14 @@
   <nav class="breadcrumbs"><a href="../index.html">España</a> / <a href="../provincia/madrid.html">Madrid</a> / <span>Alcorcón</span></nav>
   <section class="hero" style="padding-top:12px;">
     <h1>Gasolineras más baratas en Alcorcón</h1>
-    <p class="lead">Comparativa en tiempo real frente a la media de Madrid (02/12/2026 9:03:08).</p>
-    <div id="media-ref" data-g95="1.479" data-gasoleo="1.718" data-g98="1.689" data-glp="1.135"></div>
+    <p class="lead">Comparativa en tiempo real frente a la media de Madrid (06/12/2026 7:37:29).</p>
+    <div id="media-ref" data-g95="1.471" data-gasoleo="1.705" data-g98="1.681" data-glp="1.134"></div>
   <div class="fuel-tabs" role="tablist" aria-label="Seleccionar carburante">
     <button type="button" class="fuel-btn active" data-fuel="g95">Gasolina 95 E5</button>
     <button type="button" class="fuel-btn" data-fuel="gasoleo">Gasóleo A</button>
     <button type="button" class="fuel-btn" data-fuel="g98">Gasolina 98 E5</button>
     <button type="button" class="fuel-btn" data-fuel="glp">GLP (Autogás)</button>
+    <button type="button" id="filter-24h" class="filter-24h-btn" aria-pressed="false">🕒 Solo 24h</button>
   </div>
   <div class="controls-panel" style="grid-template-columns: 1fr; max-width:340px;">
     
@@ -55,95 +56,31 @@
     </div>
   </div>
     <div class="kpi-strip">
-      <div class="kpi"><div class="lbl">Media Madrid</div><div class="val mono" id="kpi-media-val">1,479 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media Madrid</div><div class="val mono" id="kpi-media-val">1,471 €/L</div></div>
       <div class="kpi"><div class="lbl">Estaciones en Alcorcón</div><div class="val mono">30</div></div>
-      <div class="kpi"><div class="lbl">Media nacional 95</div><div class="val mono">1,475 €/L</div></div>
-      <div class="kpi"><div class="lbl">Media nacional Diésel</div><div class="val mono">1,707 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media nacional 95</div><div class="val mono">1,464 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media nacional Diésel</div><div class="val mono">1,693 €/L</div></div>
     </div>
   </section>
   <section style="margin-top:20px;">
     <h2>Estaciones ordenadas por precio</h2>
-    <div class="stations-list"><article class="station-card" data-g95="1.199" data-gasoleo="1.499" data-g98="0.000" data-glp="0.000">
+    <div class="stations-list"><article class="station-card" data-ideess="12035" data-24h="1" data-g95="1.229" data-gasoleo="1.499" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">BALLENOIL</div>
     <div class="station-addr">Calle Dublin, 4 · 28922 Alcorcón (Madrid)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,199</strong></span>
+      <span>95: <strong class="mono">1,229</strong></span>
       <span>Diésel: <strong class="mono">1,499</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,199 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,280 €/L · Ahorras 14,00 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.353889,-3.837083" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,229 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,242 €/L · Ahorras 12,10 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.353889,-3.837083" data-apple-href="https://maps.apple.com/?daddr=40.353889,-3.837083&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.199" data-gasoleo="1.469" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">PLENERGY</div>
-    <div class="station-addr">Cr M-506 Mostoles-Fuenlabrada Km. 4 · 28922 Alcorcón (Madrid)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,199</strong></span>
-      <span>Diésel: <strong class="mono">1,469</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,199 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,280 €/L · Ahorras 14,00 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.325139,-3.847444" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.199" data-gasoleo="1.469" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">PLENERGY</div>
-    <div class="station-addr">Travesía De Móstoles, 6 · 28922 Alcorcón (Madrid)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,199</strong></span>
-      <span>Diésel: <strong class="mono">1,469</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,199 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,280 €/L · Ahorras 14,00 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.333556,-3.854639" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.199" data-gasoleo="1.469" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">PLENERGY</div>
-    <div class="station-addr">Autovia M-506, Km 9, Sentido, 28922 Alcorcón, Madrid Km. 9 · 28922 Alcorcón (Madrid)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,199</strong></span>
-      <span>Diésel: <strong class="mono">1,469</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,199 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,280 €/L · Ahorras 14,00 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.326528,-3.847611" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.209" data-gasoleo="1.485" data-g98="1.529" data-glp="0.000">
-  <div>
-    <div class="station-brand">ALCAMPO</div>
-    <div class="station-addr">Avenida Europa, S/N · 28922 Alcorcón (Madrid)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 00:00-23:59</span>
-      <span>95: <strong class="mono">1,209</strong></span>
-      <span>Diésel: <strong class="mono">1,485</strong></span>
-      <span>98: <strong class="mono">1,529</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,209 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,270 €/L · Ahorras 13,50 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.348639,-3.852389" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.229" data-gasoleo="1.499" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="14959" data-24h="1" data-g95="1.229" data-gasoleo="1.499" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">PLENERGY</div>
     <div class="station-addr">Avenida San Martin De Valdeiglesias, 9 · 28095 Alcorcón (Madrid)</div>
@@ -156,10 +93,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,229 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,250 €/L · Ahorras 12,50 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.356528,-3.825444" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,242 €/L · Ahorras 12,10 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.356528,-3.825444" data-apple-href="https://maps.apple.com/?daddr=40.356528,-3.825444&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.229" data-gasoleo="1.499" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="12990" data-24h="1" data-g95="1.229" data-gasoleo="1.499" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">PETROPRIX</div>
     <div class="station-addr">Calle Paraguay Esquina Avenida De America, Sn · 28095 Alcorcón (Madrid)</div>
@@ -172,26 +109,90 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,229 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,250 €/L · Ahorras 12,50 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.358778,-3.828611" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,242 €/L · Ahorras 12,10 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.358778,-3.828611" data-apple-href="https://maps.apple.com/?daddr=40.358778,-3.828611&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.229" data-gasoleo="1.479" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="10658" data-24h="1" data-g95="1.249" data-gasoleo="1.495" data-g98="1.515" data-glp="0.000">
+  <div>
+    <div class="station-brand">ALCAMPO</div>
+    <div class="station-addr">Avenida Europa, S/N · 28922 Alcorcón (Madrid)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 00:00-23:59</span>
+      <span>95: <strong class="mono">1,249</strong></span>
+      <span>Diésel: <strong class="mono">1,495</strong></span>
+      <span>98: <strong class="mono">1,515</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,249 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,222 €/L · Ahorras 11,10 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.348639,-3.852389" data-apple-href="https://maps.apple.com/?daddr=40.348639,-3.852389&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="3098" data-24h="1" data-g95="1.249" data-gasoleo="1.495" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">PLENERGY</div>
+    <div class="station-addr">Autovia M-506, Km 9, Sentido, 28922 Alcorcón, Madrid Km. 9 · 28922 Alcorcón (Madrid)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,249</strong></span>
+      <span>Diésel: <strong class="mono">1,495</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,249 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,222 €/L · Ahorras 11,10 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.326528,-3.847611" data-apple-href="https://maps.apple.com/?daddr=40.326528,-3.847611&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="16534" data-24h="1" data-g95="1.249" data-gasoleo="1.495" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">PLENERGY</div>
+    <div class="station-addr">Travesía De Móstoles, 6 · 28922 Alcorcón (Madrid)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,249</strong></span>
+      <span>Diésel: <strong class="mono">1,495</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,249 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,222 €/L · Ahorras 11,10 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.333556,-3.854639" data-apple-href="https://maps.apple.com/?daddr=40.333556,-3.854639&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="3092" data-24h="1" data-g95="1.249" data-gasoleo="1.495" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">PLENERGY</div>
+    <div class="station-addr">Cr M-506 Mostoles-Fuenlabrada Km. 4 · 28922 Alcorcón (Madrid)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,249</strong></span>
+      <span>Diésel: <strong class="mono">1,495</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,249 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,222 €/L · Ahorras 11,10 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.325139,-3.847444" data-apple-href="https://maps.apple.com/?daddr=40.325139,-3.847444&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="15849" data-24h="1" data-g95="1.249" data-gasoleo="1.495" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">LAVAPLUS</div>
     <div class="station-addr">Avenida De Europa, 15 · 28095 Alcorcón (Madrid)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,229</strong></span>
-      <span>Diésel: <strong class="mono">1,479</strong></span>
+      <span>95: <strong class="mono">1,249</strong></span>
+      <span>Diésel: <strong class="mono">1,495</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,229 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,250 €/L · Ahorras 12,50 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.346917,-3.851500" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,249 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,222 €/L · Ahorras 11,10 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.346917,-3.851500" data-apple-href="https://maps.apple.com/?daddr=40.346917,-3.851500&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.279" data-gasoleo="1.549" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="12772" data-24h="1" data-g95="1.279" data-gasoleo="1.549" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">BALLENOIL</div>
     <div class="station-addr">Calle Laguna, 88 · 28095 Alcorcón (Madrid)</div>
@@ -204,10 +205,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,279 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,200 €/L · Ahorras 10,00 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.332500,-3.818250" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,192 €/L · Ahorras 9,60 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.332500,-3.818250" data-apple-href="https://maps.apple.com/?daddr=40.332500,-3.818250&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.279" data-gasoleo="1.549" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="15032" data-24h="1" data-g95="1.279" data-gasoleo="1.549" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">PLENERGY</div>
     <div class="station-addr">Calle Polvoranca, 65 · 28923 Alcorcón (Madrid)</div>
@@ -220,42 +221,42 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,279 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,200 €/L · Ahorras 10,00 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.336861,-3.811639" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,192 €/L · Ahorras 9,60 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.336861,-3.811639" data-apple-href="https://maps.apple.com/?daddr=40.336861,-3.811639&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.299" data-gasoleo="1.559" data-g98="1.539" data-glp="0.000">
-  <div>
-    <div class="station-brand">AVIA</div>
-    <div class="station-addr">Carretera M 506 Km. 4,900 · 28925 Alcorcón (Madrid)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 06:00-22:00</span>
-      <span>95: <strong class="mono">1,299</strong></span>
-      <span>Diésel: <strong class="mono">1,559</strong></span>
-      <span>98: <strong class="mono">1,539</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,299 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,180 €/L · Ahorras 9,00 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.353861,-3.867889" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.299" data-gasoleo="1.559" data-g98="1.539" data-glp="0.000">
+</article><article class="station-card" data-ideess="4336" data-24h="1" data-g95="1.299" data-gasoleo="1.569" data-g98="1.529" data-glp="0.000">
   <div>
     <div class="station-brand">AVIA</div>
     <div class="station-addr">Carretera M-506 Km. 4 · 28925 Alcorcón (Madrid)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
       <span>95: <strong class="mono">1,299</strong></span>
-      <span>Diésel: <strong class="mono">1,559</strong></span>
-      <span>98: <strong class="mono">1,539</strong></span>
+      <span>Diésel: <strong class="mono">1,569</strong></span>
+      <span>98: <strong class="mono">1,529</strong></span>
     </div>
   </div>
   <div class="price-box">
     <div class="price-val mono">1,299 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,180 €/L · Ahorras 9,00 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.354111,-3.868639" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,172 €/L · Ahorras 8,60 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.354111,-3.868639" data-apple-href="https://maps.apple.com/?daddr=40.354111,-3.868639&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.369" data-gasoleo="1.649" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="10489" data-24h="0" data-g95="1.299" data-gasoleo="1.569" data-g98="1.529" data-glp="0.000">
+  <div>
+    <div class="station-brand">AVIA</div>
+    <div class="station-addr">Carretera M 506 Km. 4,900 · 28925 Alcorcón (Madrid)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 06:00-22:00</span>
+      <span>95: <strong class="mono">1,299</strong></span>
+      <span>Diésel: <strong class="mono">1,569</strong></span>
+      <span>98: <strong class="mono">1,529</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,299 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,172 €/L · Ahorras 8,60 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.353861,-3.867889" data-apple-href="https://maps.apple.com/?daddr=40.353861,-3.867889&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="13320" data-24h="1" data-g95="1.369" data-gasoleo="1.649" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">SOLNER</div>
     <div class="station-addr">Calle Telecomunicaciones, 2 · 28095 Alcorcón (Madrid)</div>
@@ -268,286 +269,313 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,369 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,110 €/L · Ahorras 5,50 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.336083,-3.817278" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,102 €/L · Ahorras 5,10 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.336083,-3.817278" data-apple-href="https://maps.apple.com/?daddr=40.336083,-3.817278&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.429" data-gasoleo="1.659" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="8445" data-24h="1" data-g95="1.399" data-gasoleo="1.649" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">SHELL</div>
     <div class="station-addr">Avenida De Los Castillos, 9 · 28925 Alcorcón (Madrid)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,429</strong></span>
-      <span>Diésel: <strong class="mono">1,659</strong></span>
+      <span>95: <strong class="mono">1,399</strong></span>
+      <span>Diésel: <strong class="mono">1,649</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,429 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,050 €/L · Ahorras 2,50 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.352833,-3.808361" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,399 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,072 €/L · Ahorras 3,60 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.352833,-3.808361" data-apple-href="https://maps.apple.com/?daddr=40.352833,-3.808361&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.449" data-gasoleo="1.669" data-g98="1.599" data-glp="0.000">
-  <div>
-    <div class="station-brand">SHELL</div>
-    <div class="station-addr">Calle Polvoranca, 158 · 28921 Alcorcón (Madrid)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,449</strong></span>
-      <span>Diésel: <strong class="mono">1,669</strong></span>
-      <span>98: <strong class="mono">1,599</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,449 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,030 €/L · Ahorras 1,50 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.336306,-3.811500" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.469" data-gasoleo="1.719" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">BALLENOIL</div>
-    <div class="station-addr">Avenida Tranvia, 4 · 28925 Alcorcón (Madrid)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,469</strong></span>
-      <span>Diésel: <strong class="mono">1,719</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,469 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,010 €/L · Ahorras 0,50 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.394667,-3.841722" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.469" data-gasoleo="1.719" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="16093" data-24h="1" data-g95="1.419" data-gasoleo="1.639" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">PLENERGY</div>
     <div class="station-addr">Calle Patones, 81 · 28925 Alcorcón (Madrid)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,469</strong></span>
-      <span>Diésel: <strong class="mono">1,719</strong></span>
+      <span>95: <strong class="mono">1,419</strong></span>
+      <span>Diésel: <strong class="mono">1,639</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,469 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,010 €/L · Ahorras 0,50 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.395056,-3.841139" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,419 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,052 €/L · Ahorras 2,60 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.395056,-3.841139" data-apple-href="https://maps.apple.com/?daddr=40.395056,-3.841139&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.469" data-gasoleo="1.709" data-g98="1.609" data-glp="1.059">
+</article><article class="station-card" data-ideess="13356" data-24h="1" data-g95="1.420" data-gasoleo="1.639" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">BALLENOIL</div>
+    <div class="station-addr">Avenida Tranvia, 4 · 28925 Alcorcón (Madrid)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,420</strong></span>
+      <span>Diésel: <strong class="mono">1,639</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,420 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,051 €/L · Ahorras 2,55 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.394667,-3.841722" data-apple-href="https://maps.apple.com/?daddr=40.394667,-3.841722&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="10105" data-24h="1" data-g95="1.439" data-gasoleo="1.699" data-g98="1.579" data-glp="0.000">
+  <div>
+    <div class="station-brand">SHELL</div>
+    <div class="station-addr">Calle Polvoranca, 158 · 28921 Alcorcón (Madrid)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,439</strong></span>
+      <span>Diésel: <strong class="mono">1,699</strong></span>
+      <span>98: <strong class="mono">1,579</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,439 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,032 €/L · Ahorras 1,60 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.336306,-3.811500" data-apple-href="https://maps.apple.com/?daddr=40.336306,-3.811500&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="4713" data-24h="1" data-g95="1.449" data-gasoleo="1.689" data-g98="1.589" data-glp="1.059">
   <div>
     <div class="station-brand">SHELL</div>
     <div class="station-addr">Ctra. N-V Km 12,5 · 28924 Alcorcón (Madrid)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,469</strong></span>
-      <span>Diésel: <strong class="mono">1,709</strong></span>
-      <span>98: <strong class="mono">1,609</strong></span>
+      <span>95: <strong class="mono">1,449</strong></span>
+      <span>Diésel: <strong class="mono">1,689</strong></span>
+      <span>98: <strong class="mono">1,589</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,469 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,010 €/L · Ahorras 0,50 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.356500,-3.819417" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,449 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,022 €/L · Ahorras 1,10 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.356500,-3.819417" data-apple-href="https://maps.apple.com/?daddr=40.356500,-3.819417&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.529" data-gasoleo="1.779" data-g98="1.679" data-glp="1.099">
-  <div>
-    <div class="station-brand">REPSOL URTINSA 365</div>
-    <div class="station-addr">Calle Ebanistas,, 2 · 28923 Alcorcón (Madrid)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,529</strong></span>
-      <span>Diésel: <strong class="mono">1,779</strong></span>
-      <span>98: <strong class="mono">1,679</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,529 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,050 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.342167,-3.805333" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.549" data-gasoleo="1.739" data-g98="1.769" data-glp="0.000">
-  <div>
-    <div class="station-brand">REPSOL</div>
-    <div class="station-addr">Calle Laguna, 36 · 28095 Alcorcón (Madrid)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,549</strong></span>
-      <span>Diésel: <strong class="mono">1,739</strong></span>
-      <span>98: <strong class="mono">1,769</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,549 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,070 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.335528,-3.811139" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.569" data-gasoleo="1.799" data-g98="1.879" data-glp="0.000">
-  <div>
-    <div class="station-brand">REPSOL</div>
-    <div class="station-addr">Carretera San Martin De Valdeiglesias Km. 0,300 · 28921 Alcorcón (Madrid)</div>
-    <div class="station-meta">
-      <span>Horario: L-V: 06:30-23:30; S-D: 07:00-23:00</span>
-      <span>95: <strong class="mono">1,569</strong></span>
-      <span>Diésel: <strong class="mono">1,799</strong></span>
-      <span>98: <strong class="mono">1,879</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,569 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,090 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.357028,-3.825028" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.569" data-gasoleo="1.825" data-g98="1.709" data-glp="0.000">
-  <div>
-    <div class="station-brand">BP MOSTOLES II</div>
-    <div class="station-addr">Avenida Mostoles, 16 · 28922 Alcorcón (Madrid)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,569</strong></span>
-      <span>Diésel: <strong class="mono">1,825</strong></span>
-      <span>98: <strong class="mono">1,709</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,569 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,090 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.333306,-3.854306" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.569" data-gasoleo="1.825" data-g98="1.709" data-glp="0.000">
-  <div>
-    <div class="station-brand">BP SAN MARTIN I</div>
-    <div class="station-addr">Carretera Alcorcon-S.M.Valdeigl. Km. 1,5 · 28922 Alcorcón (Madrid)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,569</strong></span>
-      <span>Diésel: <strong class="mono">1,825</strong></span>
-      <span>98: <strong class="mono">1,709</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,569 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,090 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.357056,-3.837083" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.569" data-gasoleo="1.825" data-g98="1.709" data-glp="0.000">
-  <div>
-    <div class="station-brand">BP SAN MARTIN II</div>
-    <div class="station-addr">Carretera Alcorcon-S.M.Valdeiglesias Km. 1,5 · 28922 Alcorcón (Madrid)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 06:00-22:00</span>
-      <span>95: <strong class="mono">1,569</strong></span>
-      <span>Diésel: <strong class="mono">1,825</strong></span>
-      <span>98: <strong class="mono">1,709</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,569 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,090 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.357472,-3.837444" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.569" data-gasoleo="1.805" data-g98="1.679" data-glp="1.219">
-  <div>
-    <div class="station-brand">REPSOL</div>
-    <div class="station-addr">Cl Avda Del Pinar, S.N. · 28925 Alcorcón (Madrid)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,569</strong></span>
-      <span>Diésel: <strong class="mono">1,805</strong></span>
-      <span>98: <strong class="mono">1,679</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,569 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,090 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.346389,-3.805417" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.569" data-gasoleo="1.825" data-g98="1.709" data-glp="0.000">
-  <div>
-    <div class="station-brand">BP VALDERAS</div>
-    <div class="station-addr">Cl Mazo,  S/N · 28925 Alcorcón (Madrid)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 06:00-23:00</span>
-      <span>95: <strong class="mono">1,569</strong></span>
-      <span>Diésel: <strong class="mono">1,825</strong></span>
-      <span>98: <strong class="mono">1,709</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,569 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,090 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.343222,-3.805472" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.574" data-gasoleo="1.819" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">MOEVE</div>
-    <div class="station-addr">Calle Laguna, 2 · 28924 Alcorcón (Madrid)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 06:00-23:59</span>
-      <span>95: <strong class="mono">1,574</strong></span>
-      <span>Diésel: <strong class="mono">1,819</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,574 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,095 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.340778,-3.802472" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.579" data-gasoleo="1.825" data-g98="1.689" data-glp="1.229">
-  <div>
-    <div class="station-brand">REPSOL</div>
-    <div class="station-addr">Calle Camino Leganes, 55 · 28922 Alcorcón (Madrid)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,579</strong></span>
-      <span>Diésel: <strong class="mono">1,825</strong></span>
-      <span>98: <strong class="mono">1,689</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,579 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,100 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.324333,-3.847306" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.584" data-gasoleo="1.809" data-g98="0.000" data-glp="1.090">
+</article><article class="station-card" data-ideess="4569" data-24h="1" data-g95="1.559" data-gasoleo="1.779" data-g98="0.000" data-glp="1.090">
   <div>
     <div class="station-brand">MOEVE</div>
     <div class="station-addr">Av  De Mostoles, Nº 6 · 28925 Alcorcón (Madrid)</div>
     <div class="station-meta">
       <span>Horario: L-D: 00:00-23:59</span>
-      <span>95: <strong class="mono">1,584</strong></span>
-      <span>Diésel: <strong class="mono">1,809</strong></span>
+      <span>95: <strong class="mono">1,559</strong></span>
+      <span>Diésel: <strong class="mono">1,779</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,584 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,105 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.350389,-3.831694" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,559 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,088 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.350389,-3.831694" data-apple-href="https://maps.apple.com/?daddr=40.350389,-3.831694&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.599" data-gasoleo="1.839" data-g98="1.799" data-glp="0.000">
+</article><article class="station-card" data-ideess="4664" data-24h="0" data-g95="1.559" data-gasoleo="1.779" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">MOEVE</div>
+    <div class="station-addr">Calle Laguna, 2 · 28924 Alcorcón (Madrid)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 06:00-23:59</span>
+      <span>95: <strong class="mono">1,559</strong></span>
+      <span>Diésel: <strong class="mono">1,779</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,559 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,088 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.340778,-3.802472" data-apple-href="https://maps.apple.com/?daddr=40.340778,-3.802472&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="4640" data-24h="1" data-g95="1.565" data-gasoleo="1.825" data-g98="1.675" data-glp="1.229">
+  <div>
+    <div class="station-brand">REPSOL</div>
+    <div class="station-addr">Calle Camino Leganes, 55 · 28922 Alcorcón (Madrid)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,565</strong></span>
+      <span>Diésel: <strong class="mono">1,825</strong></span>
+      <span>98: <strong class="mono">1,675</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,565 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,094 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.324333,-3.847306" data-apple-href="https://maps.apple.com/?daddr=40.324333,-3.847306&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="4614" data-24h="1" data-g95="1.565" data-gasoleo="1.785" data-g98="1.675" data-glp="1.219">
+  <div>
+    <div class="station-brand">REPSOL</div>
+    <div class="station-addr">Cl Avda Del Pinar, S.N. · 28925 Alcorcón (Madrid)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,565</strong></span>
+      <span>Diésel: <strong class="mono">1,785</strong></span>
+      <span>98: <strong class="mono">1,675</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,565 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,094 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.346389,-3.805417" data-apple-href="https://maps.apple.com/?daddr=40.346389,-3.805417&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="8321" data-24h="1" data-g95="1.569" data-gasoleo="1.749" data-g98="1.699" data-glp="1.099">
+  <div>
+    <div class="station-brand">REPSOL URTINSA 365</div>
+    <div class="station-addr">Calle Ebanistas,, 2 · 28923 Alcorcón (Madrid)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,569</strong></span>
+      <span>Diésel: <strong class="mono">1,749</strong></span>
+      <span>98: <strong class="mono">1,699</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,569 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,098 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.342167,-3.805333" data-apple-href="https://maps.apple.com/?daddr=40.342167,-3.805333&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="4470" data-24h="1" data-g95="1.575" data-gasoleo="1.805" data-g98="1.715" data-glp="0.000">
+  <div>
+    <div class="station-brand">BP SAN MARTIN I</div>
+    <div class="station-addr">Carretera Alcorcon-S.M.Valdeigl. Km. 1,5 · 28922 Alcorcón (Madrid)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,575</strong></span>
+      <span>Diésel: <strong class="mono">1,805</strong></span>
+      <span>98: <strong class="mono">1,715</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,575 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,104 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.357056,-3.837083" data-apple-href="https://maps.apple.com/?daddr=40.357056,-3.837083&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="10494" data-24h="0" data-g95="1.575" data-gasoleo="1.805" data-g98="1.715" data-glp="0.000">
+  <div>
+    <div class="station-brand">BP SAN MARTIN II</div>
+    <div class="station-addr">Carretera Alcorcon-S.M.Valdeiglesias Km. 1,5 · 28922 Alcorcón (Madrid)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 06:00-22:00</span>
+      <span>95: <strong class="mono">1,575</strong></span>
+      <span>Diésel: <strong class="mono">1,805</strong></span>
+      <span>98: <strong class="mono">1,715</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,575 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,104 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.357472,-3.837444" data-apple-href="https://maps.apple.com/?daddr=40.357472,-3.837444&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="10487" data-24h="1" data-g95="1.575" data-gasoleo="1.805" data-g98="1.715" data-glp="0.000">
+  <div>
+    <div class="station-brand">BP MOSTOLES II</div>
+    <div class="station-addr">Avenida Mostoles, 16 · 28922 Alcorcón (Madrid)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,575</strong></span>
+      <span>Diésel: <strong class="mono">1,805</strong></span>
+      <span>98: <strong class="mono">1,715</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,575 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,104 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.333306,-3.854306" data-apple-href="https://maps.apple.com/?daddr=40.333306,-3.854306&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="3107" data-24h="0" data-g95="1.575" data-gasoleo="1.805" data-g98="1.715" data-glp="0.000">
+  <div>
+    <div class="station-brand">BP VALDERAS</div>
+    <div class="station-addr">Cl Mazo,  S/N · 28925 Alcorcón (Madrid)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 06:00-23:00</span>
+      <span>95: <strong class="mono">1,575</strong></span>
+      <span>Diésel: <strong class="mono">1,805</strong></span>
+      <span>98: <strong class="mono">1,715</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,575 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,104 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.343222,-3.805472" data-apple-href="https://maps.apple.com/?daddr=40.343222,-3.805472&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="4612" data-24h="0" data-g95="1.579" data-gasoleo="1.789" data-g98="1.879" data-glp="0.000">
+  <div>
+    <div class="station-brand">REPSOL</div>
+    <div class="station-addr">Carretera San Martin De Valdeiglesias Km. 0,300 · 28921 Alcorcón (Madrid)</div>
+    <div class="station-meta">
+      <span>Horario: L-V: 06:30-23:30; S-D: 07:00-23:00</span>
+      <span>95: <strong class="mono">1,579</strong></span>
+      <span>Diésel: <strong class="mono">1,789</strong></span>
+      <span>98: <strong class="mono">1,879</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,579 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,108 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.357028,-3.825028" data-apple-href="https://maps.apple.com/?daddr=40.357028,-3.825028&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="3117" data-24h="0" data-g95="1.579" data-gasoleo="1.829" data-g98="1.779" data-glp="0.000">
   <div>
     <div class="station-brand">BP OLIMPICA</div>
     <div class="station-addr">Calle Fraguas, 1 · 28923 Alcorcón (Madrid)</div>
     <div class="station-meta">
       <span>Horario: L-V: 06:00-23:00; S-D: 07:00-23:00</span>
+      <span>95: <strong class="mono">1,579</strong></span>
+      <span>Diésel: <strong class="mono">1,829</strong></span>
+      <span>98: <strong class="mono">1,779</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,579 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,108 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.342250,-3.814444" data-apple-href="https://maps.apple.com/?daddr=40.342250,-3.814444&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="12190" data-24h="1" data-g95="1.599" data-gasoleo="1.739" data-g98="1.679" data-glp="0.000">
+  <div>
+    <div class="station-brand">REPSOL</div>
+    <div class="station-addr">Calle Laguna, 36 · 28095 Alcorcón (Madrid)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
       <span>95: <strong class="mono">1,599</strong></span>
-      <span>Diésel: <strong class="mono">1,839</strong></span>
-      <span>98: <strong class="mono">1,799</strong></span>
+      <span>Diésel: <strong class="mono">1,739</strong></span>
+      <span>98: <strong class="mono">1,679</strong></span>
     </div>
   </div>
   <div class="price-box">
     <div class="price-val mono">1,599 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,120 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.342250,-3.814444" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-high diff-badge">+0,128 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.335528,-3.811139" data-apple-href="https://maps.apple.com/?daddr=40.335528,-3.811139&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
 </article></div>
+    <div id="no-24h-msg" class="empty-filter-msg" hidden>No hay estaciones abiertas 24 horas con este carburante en Alcorcón. Pulsa de nuevo <strong>Solo 24h</strong> para ver todas las estaciones.</div>
   </section>
-  <section style="margin-top:32px;"><h2>Municipios cercanos en Madrid</h2><div class="search-results"><a class="muni-link" href="madrid.html"><span>Madrid</span><span class="mono" style="color:var(--cheap);">227 est.</span></a><a class="muni-link" href="alcala-de-henares.html"><span>Alcalá De Henares</span><span class="mono" style="color:var(--cheap);">31 est.</span></a><a class="muni-link" href="leganes.html"><span>Leganés</span><span class="mono" style="color:var(--cheap);">30 est.</span></a><a class="muni-link" href="torrejon-de-ardoz.html"><span>Torrejón De Ardoz</span><span class="mono" style="color:var(--cheap);">28 est.</span></a><a class="muni-link" href="getafe.html"><span>Getafe</span><span class="mono" style="color:var(--cheap);">25 est.</span></a><a class="muni-link" href="fuenlabrada.html"><span>Fuenlabrada</span><span class="mono" style="color:var(--cheap);">24 est.</span></a><a class="muni-link" href="alcobendas.html"><span>Alcobendas</span><span class="mono" style="color:var(--cheap);">23 est.</span></a><a class="muni-link" href="mostoles.html"><span>Móstoles</span><span class="mono" style="color:var(--cheap);">23 est.</span></a><a class="muni-link" href="valdemoro.html"><span>Valdemoro</span><span class="mono" style="color:var(--cheap);">18 est.</span></a><a class="muni-link" href="san-sebastian-de-los-reyes.html"><span>San Sebastián De Los Reyes</span><span class="mono" style="color:var(--cheap);">17 est.</span></a><a class="muni-link" href="rivas-vaciamadrid.html"><span>Rivas-Vaciamadrid</span><span class="mono" style="color:var(--cheap);">16 est.</span></a><a class="muni-link" href="parla.html"><span>Parla</span><span class="mono" style="color:var(--cheap);">15 est.</span></a></div></section>
+  <section id="local-summary-block" class="info-section" data-stats="{&quot;g95&quot;: {&quot;min&quot;: 1.229, &quot;max&quot;: 1.599, &quot;avg&quot;: 1.415, &quot;nac&quot;: 1.464}, &quot;gasoleo&quot;: {&quot;min&quot;: 1.495, &quot;max&quot;: 1.829, &quot;avg&quot;: 1.656, &quot;nac&quot;: 1.693}, &quot;g98&quot;: {&quot;min&quot;: 1.515, &quot;max&quot;: 1.879, &quot;avg&quot;: 1.666, &quot;nac&quot;: 1.661}, &quot;glp&quot;: {&quot;min&quot;: 1.059, &quot;max&quot;: 1.229, &quot;avg&quot;: 1.139, &quot;nac&quot;: 1.132}}">
+  <h2>Comparativa y ahorro en Alcorcón</h2>
+  <div class="info-grid">
+    <div class="info-card">
+      <h3>Frente a la media nacional</h3>
+      <div class="info-highlight mono" id="local-comp-val" style="color:var(--cheap);">-0,049 €/L</div>
+      <p id="local-comp-detail">Media local (1,415 €/L) frente a la media nacional (1,464 €/L): un 3,3% más barata.</p>
+    </div>
+    <div class="info-card">
+      <h3>Ahorro con depósito de <span class="js-litros-txt">50</span> L</h3>
+      <div class="info-highlight mono" id="local-save-val" style="color:var(--cheap);">11,75 €</div>
+      <p id="local-save-detail">En la estación más económica (1,229 €/L) ahorras 11,75 € vs la media nacional y hasta 18,50 € frente a la más cara local (1,599 €/L).</p>
+    </div>
+    <div class="info-card">
+      <h3>Estaciones abiertas 24 horas</h3>
+      <div class="info-highlight mono">24 de 30</div>
+      <p>De 30 estaciones registradas en Alcorcón. Más barata 24h: BALLENOIL (1,229 €/L).</p>
+    </div>
+  </div>
+  <h2 style="margin-top:26px;">Preguntas frecuentes en Alcorcón</h2>
+  <div class="faq-grid">
+    <article class="faq-card"><h3>¿Cuál es la gasolinera más barata en Alcorcón hoy?</h3><p>Según el boletín oficial del MITERD (06/12/2026 7:37:29), la estación más barata de Alcorcón es BALLENOIL, ubicada en Calle Dublin, 4 (Alcorcón), con Gasolina 95 E5 a 1,229 €/L y horario L-D: 24H.</p></article>
+    <article class="faq-card"><h3>¿Cuánto se ahorra al llenar un depósito de 50 litros en Alcorcón frente a la media nacional?</h3><p>Repostando Gasolina 95 E5 en la estación más económica de Alcorcón (1,229 €/L frente a la media nacional de 1,464 €/L), ahorras 11,75 € en un depósito de 50 litros. Entre la estación más barata y la más cara de la zona (1,599 €/L) la diferencia alcanza 18,50 €.</p></article>
+    <article class="faq-card"><h3>¿Cuántas gasolineras 24 horas hay en Alcorcón?</h3><p>En Alcorcón hay 24 estaciones de servicio abiertas 24 horas de un total de 30 gasolineras activas. La opción 24h más económica es BALLENOIL (Calle Dublin, 4) a 1,229 €/L en Gasolina 95 E5.</p></article>
+  </div>
+</section>
+  <section style="margin-top:32px;"><h2>Municipios cercanos en Madrid</h2><div class="search-results"><a class="muni-link" href="madrid.html"><span>Madrid</span><span class="mono" style="color:var(--cheap);">227 est.</span></a><a class="muni-link" href="alcala-de-henares.html"><span>Alcalá De Henares</span><span class="mono" style="color:var(--cheap);">31 est.</span></a><a class="muni-link" href="leganes.html"><span>Leganés</span><span class="mono" style="color:var(--cheap);">30 est.</span></a><a class="muni-link" href="torrejon-de-ardoz.html"><span>Torrejón De Ardoz</span><span class="mono" style="color:var(--cheap);">28 est.</span></a><a class="muni-link" href="getafe.html"><span>Getafe</span><span class="mono" style="color:var(--cheap);">26 est.</span></a><a class="muni-link" href="fuenlabrada.html"><span>Fuenlabrada</span><span class="mono" style="color:var(--cheap);">24 est.</span></a><a class="muni-link" href="alcobendas.html"><span>Alcobendas</span><span class="mono" style="color:var(--cheap);">23 est.</span></a><a class="muni-link" href="mostoles.html"><span>Móstoles</span><span class="mono" style="color:var(--cheap);">23 est.</span></a><a class="muni-link" href="valdemoro.html"><span>Valdemoro</span><span class="mono" style="color:var(--cheap);">18 est.</span></a><a class="muni-link" href="san-sebastian-de-los-reyes.html"><span>San Sebastián De Los Reyes</span><span class="mono" style="color:var(--cheap);">17 est.</span></a><a class="muni-link" href="rivas-vaciamadrid.html"><span>Rivas-Vaciamadrid</span><span class="mono" style="color:var(--cheap);">16 est.</span></a><a class="muni-link" href="parla.html"><span>Parla</span><span class="mono" style="color:var(--cheap);">15 est.</span></a></div></section>
 </main>
-<footer><div class="wrap">GasolineraHoy · Datos oficiales MITECO (02/12/2026 9:03:08). <a href="../index.html">Buscador nacional</a><div class="gh-footer-links" style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:10px;"><a href="../aviso-legal.html">Aviso Legal</a><a href="../privacidad.html">Privacidad</a><a href="../cookies.html">Cookies</a><a href="../contacto.html">Contacto</a></div></div></footer>
-<div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos cookies técnicas y de analítica/AdSense para mejorar tu experiencia. <a href="../cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
-<script src="../assets/app.js?v=20261203v3"></script>
+<footer><div class="wrap">GasolineraHoy España · Fuente oficial: Ministerio para la Transición Ecológica y el Reto Demográfico (MITERD, 06/12/2026 7:37:29).<div class="gh-footer-links"><a href="../sobre-nosotros.html">Sobre nosotros</a><a href="../contacto.html">Contacto</a><a href="../aviso-legal.html">Aviso Legal</a><a href="../privacidad.html">Privacidad</a><a href="../cookies.html">Cookies</a></div></div></footer>
+<div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos almacenamiento local técnico y cookies publicitarias de terceros (Google AdSense) si las aceptas. <a href="../cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
+<script src="../assets/app.js?v=20261206v1"></script>
 </body></html>

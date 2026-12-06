@@ -4,20 +4,20 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Gasolineras baratas en Jumilla (Murcia) hoy</title>
-  <meta name="description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Jumilla. Direcciones, horarios, comparativa provincial y ruta en Google Maps.">
+  <meta name="description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Jumilla. Direcciones, horarios, comparativa provincial y ruta directa GPS.">
   <link rel="canonical" href="https://gasolinashoy.com/municipio/jumilla.html">
   <meta property="og:locale" content="es_ES">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Gasolineras baratas en Jumilla (Murcia) hoy">
-  <meta property="og:description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Jumilla. Direcciones, horarios, comparativa provincial y ruta en Google Maps.">
+  <meta property="og:description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Jumilla. Direcciones, horarios, comparativa provincial y ruta directa GPS.">
   <meta property="og:url" content="https://gasolinashoy.com/municipio/jumilla.html">
   <meta property="og:site_name" content="GasolineraHoy España">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/style.css?v=20261203v3">
+  <link rel="stylesheet" href="../assets/style.css?v=20261206v1">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://gasolinashoy.com/"}, {"@type": "ListItem", "position": 2, "name": "Murcia", "item": "https://gasolinashoy.com/provincia/murcia.html"}, {"@type": "ListItem", "position": 3, "name": "Jumilla", "item": "https://gasolinashoy.com/municipio/jumilla.html"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuál es la gasolinera más barata en Jumilla hoy?", "acceptedAnswer": {"@type": "Answer", "text": "Según el último boletín oficial (02/12/2026 9:03:08), la estación más económica de Jumilla es URBAN OIL en Poligono Industrial 2, 4B, 4."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuál es la gasolinera más barata en Jumilla hoy?", "acceptedAnswer": {"@type": "Answer", "text": "Según el boletín oficial del MITERD (06/12/2026 7:37:29), la estación más barata de Jumilla es BALLENOIL, ubicada en Avenida Levante (De), 42 (Jumilla), con Gasolina 95 E5 a 1,459 €/L y horario L-D: 24H."}}, {"@type": "Question", "name": "¿Cuánto se ahorra al llenar un depósito de 50 litros en Jumilla frente a la media nacional?", "acceptedAnswer": {"@type": "Answer", "text": "Repostando Gasolina 95 E5 en la estación más económica de Jumilla (1,459 €/L frente a la media nacional de 1,464 €/L), ahorras 0,25 € en un depósito de 50 litros. Entre la estación más barata y la más cara de la zona (1,529 €/L) la diferencia alcanza 3,50 €."}}, {"@type": "Question", "name": "¿Cuántas gasolineras 24 horas hay en Jumilla?", "acceptedAnswer": {"@type": "Answer", "text": "En Jumilla hay 5 estaciones de servicio abiertas 24 horas de un total de 9 gasolineras activas. La opción 24h más económica es BALLENOIL (Avenida Levante (De), 42) a 1,459 €/L en Gasolina 95 E5."}}]}</script>
 
 </head>
 <body>
@@ -39,13 +39,14 @@
   <nav class="breadcrumbs"><a href="../index.html">España</a> / <a href="../provincia/murcia.html">Murcia</a> / <span>Jumilla</span></nav>
   <section class="hero" style="padding-top:12px;">
     <h1>Gasolineras más baratas en Jumilla</h1>
-    <p class="lead">Comparativa en tiempo real frente a la media de Murcia (02/12/2026 9:03:08).</p>
-    <div id="media-ref" data-g95="1.461" data-gasoleo="1.684" data-g98="1.641" data-glp="1.098"></div>
+    <p class="lead">Comparativa en tiempo real frente a la media de Murcia (06/12/2026 7:37:29).</p>
+    <div id="media-ref" data-g95="1.446" data-gasoleo="1.666" data-g98="1.628" data-glp="1.096"></div>
   <div class="fuel-tabs" role="tablist" aria-label="Seleccionar carburante">
     <button type="button" class="fuel-btn active" data-fuel="g95">Gasolina 95 E5</button>
     <button type="button" class="fuel-btn" data-fuel="gasoleo">Gasóleo A</button>
     <button type="button" class="fuel-btn" data-fuel="g98">Gasolina 98 E5</button>
     <button type="button" class="fuel-btn" data-fuel="glp">GLP (Autogás)</button>
+    <button type="button" id="filter-24h" class="filter-24h-btn" aria-pressed="false">🕒 Solo 24h</button>
   </div>
   <div class="controls-panel" style="grid-template-columns: 1fr; max-width:340px;">
     
@@ -55,31 +56,15 @@
     </div>
   </div>
     <div class="kpi-strip">
-      <div class="kpi"><div class="lbl">Media Murcia</div><div class="val mono" id="kpi-media-val">1,461 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media Murcia</div><div class="val mono" id="kpi-media-val">1,446 €/L</div></div>
       <div class="kpi"><div class="lbl">Estaciones en Jumilla</div><div class="val mono">9</div></div>
-      <div class="kpi"><div class="lbl">Media nacional 95</div><div class="val mono">1,475 €/L</div></div>
-      <div class="kpi"><div class="lbl">Media nacional Diésel</div><div class="val mono">1,707 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media nacional 95</div><div class="val mono">1,464 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media nacional Diésel</div><div class="val mono">1,693 €/L</div></div>
     </div>
   </section>
   <section style="margin-top:20px;">
     <h2>Estaciones ordenadas por precio</h2>
-    <div class="stations-list"><article class="station-card" data-g95="1.459" data-gasoleo="1.689" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">URBAN OIL</div>
-    <div class="station-addr">Poligono Industrial 2, 4B, 4 · 30520 Jumilla (Murcia)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,459</strong></span>
-      <span>Diésel: <strong class="mono">1,689</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,459 €/L</div>
-    <div><span class="badge badge-mid diff-badge">-0,002 €/L vs media</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.488500,-1.323111" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.459" data-gasoleo="1.689" data-g98="0.000" data-glp="0.000">
+    <div class="stations-list"><article class="station-card" data-ideess="14049" data-24h="1" data-g95="1.459" data-gasoleo="1.689" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">BALLENOIL</div>
     <div class="station-addr">Avenida Levante (De), 42 · 30520 Jumilla (Murcia)</div>
@@ -92,10 +77,42 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,459 €/L</div>
-    <div><span class="badge badge-mid diff-badge">-0,002 €/L vs media</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.475028,-1.321806" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-mid diff-badge">+0,013 €/L vs media</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.475028,-1.321806" data-apple-href="https://maps.apple.com/?daddr=38.475028,-1.321806&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.498" data-gasoleo="1.588" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="15777" data-24h="1" data-g95="1.459" data-gasoleo="1.689" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">URBAN OIL</div>
+    <div class="station-addr">Poligono Industrial 2, 4B, 4 · 30520 Jumilla (Murcia)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,459</strong></span>
+      <span>Diésel: <strong class="mono">1,689</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,459 €/L</div>
+    <div><span class="badge badge-mid diff-badge">+0,013 €/L vs media</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.488500,-1.323111" data-apple-href="https://maps.apple.com/?daddr=38.488500,-1.323111&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="9790" data-24h="0" data-g95="1.485" data-gasoleo="1.695" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">REPSOL</div>
+    <div class="station-addr">Ctra. N-344 Km 73.3 · 30520 Jumilla (Murcia)</div>
+    <div class="station-meta">
+      <span>Horario: L-V: 06:00-20:00; S: 07:00-20:00; D: 08:00-20:00</span>
+      <span>95: <strong class="mono">1,485</strong></span>
+      <span>Diésel: <strong class="mono">1,695</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,485 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,039 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.506139,-1.318139" data-apple-href="https://maps.apple.com/?daddr=38.506139,-1.318139&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="2130" data-24h="1" data-g95="1.498" data-gasoleo="1.588" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">RENESUR-EL ALTIPLANO</div>
     <div class="station-addr">Ctra. Nal. 344  Jumilla - Yecla  (Altiplano), · 30520 Jumilla (Murcia)</div>
@@ -108,10 +125,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,498 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,037 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.560000,-1.270611" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-high diff-badge">+0,052 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.560000,-1.270611" data-apple-href="https://maps.apple.com/?daddr=38.560000,-1.270611&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.499" data-gasoleo="1.749" data-g98="1.679" data-glp="0.000">
+</article><article class="station-card" data-ideess="2167" data-24h="1" data-g95="1.499" data-gasoleo="1.749" data-g98="1.679" data-glp="0.000">
   <div>
     <div class="station-brand">REPSOL</div>
     <div class="station-addr">Avenida Yecla, 46 · 30520 Jumilla (Murcia)</div>
@@ -124,74 +141,58 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,499 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,038 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.480111,-1.321444" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-high diff-badge">+0,053 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.480111,-1.321444" data-apple-href="https://maps.apple.com/?daddr=38.480111,-1.321444&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.539" data-gasoleo="1.789" data-g98="1.755" data-glp="0.000">
-  <div>
-    <div class="station-brand">CEPSA-MOEVE</div>
-    <div class="station-addr">Carretera N-344A Km. 69,1 · 30520 Jumilla (Murcia)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 06:00-22:00</span>
-      <span>95: <strong class="mono">1,539</strong></span>
-      <span>Diésel: <strong class="mono">1,789</strong></span>
-      <span>98: <strong class="mono">1,755</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,539 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,078 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.472917,-1.316861" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.539" data-gasoleo="1.769" data-g98="1.679" data-glp="0.000">
-  <div>
-    <div class="station-brand">BP JUMILLA</div>
-    <div class="station-addr">Carretera Rm714 Km. 1,1 · 30520 Jumilla (Murcia)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 06:00-22:00</span>
-      <span>95: <strong class="mono">1,539</strong></span>
-      <span>Diésel: <strong class="mono">1,769</strong></span>
-      <span>98: <strong class="mono">1,679</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,539 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,078 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.456139,-1.335083" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.539" data-gasoleo="1.769" data-g98="1.679" data-glp="0.000">
+</article><article class="station-card" data-ideess="2112" data-24h="0" data-g95="1.509" data-gasoleo="1.739" data-g98="1.649" data-glp="0.000">
   <div>
     <div class="station-brand">BP JUMILLA CENTRO</div>
     <div class="station-addr">Avenida Murcia (De), S/N · 30520 Jumilla (Murcia)</div>
     <div class="station-meta">
       <span>Horario: L-D: 06:00-22:00</span>
-      <span>95: <strong class="mono">1,539</strong></span>
-      <span>Diésel: <strong class="mono">1,769</strong></span>
-      <span>98: <strong class="mono">1,679</strong></span>
+      <span>95: <strong class="mono">1,509</strong></span>
+      <span>Diésel: <strong class="mono">1,739</strong></span>
+      <span>98: <strong class="mono">1,649</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,539 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,078 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.467389,-1.307833" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,509 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,063 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.467389,-1.307833" data-apple-href="https://maps.apple.com/?daddr=38.467389,-1.307833&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.595" data-gasoleo="1.795" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="2144" data-24h="0" data-g95="1.509" data-gasoleo="1.739" data-g98="1.649" data-glp="0.000">
   <div>
-    <div class="station-brand">REPSOL</div>
-    <div class="station-addr">Ctra. N-344 Km 73.3 · 30520 Jumilla (Murcia)</div>
+    <div class="station-brand">BP JUMILLA</div>
+    <div class="station-addr">Carretera Rm714 Km. 1,1 · 30520 Jumilla (Murcia)</div>
     <div class="station-meta">
-      <span>Horario: L-V: 06:00-20:00; S: 07:00-20:00; D: 08:00-20:00</span>
-      <span>95: <strong class="mono">1,595</strong></span>
-      <span>Diésel: <strong class="mono">1,795</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
+      <span>Horario: L-D: 06:00-22:00</span>
+      <span>95: <strong class="mono">1,509</strong></span>
+      <span>Diésel: <strong class="mono">1,739</strong></span>
+      <span>98: <strong class="mono">1,649</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,595 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,134 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.506139,-1.318139" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,509 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,063 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.456139,-1.335083" data-apple-href="https://maps.apple.com/?daddr=38.456139,-1.335083&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="0.000" data-gasoleo="1.729" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="4236" data-24h="0" data-g95="1.529" data-gasoleo="1.769" data-g98="1.749" data-glp="0.000">
+  <div>
+    <div class="station-brand">CEPSA-MOEVE</div>
+    <div class="station-addr">Carretera N-344A Km. 69,1 · 30520 Jumilla (Murcia)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 06:00-22:00</span>
+      <span>95: <strong class="mono">1,529</strong></span>
+      <span>Diésel: <strong class="mono">1,769</strong></span>
+      <span>98: <strong class="mono">1,749</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,529 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,083 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.472917,-1.316861" data-apple-href="https://maps.apple.com/?daddr=38.472917,-1.316861&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="11541" data-24h="1" data-g95="0.000" data-gasoleo="1.729" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">MULTIGAS ENERTICA S.L.</div>
     <div class="station-addr">Carretera 3314 Km. 2,2 · 30520 Jumilla (Murcia)</div>
@@ -204,14 +205,41 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,729 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,268 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=38.457000,-1.334194" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-high diff-badge">+0,283 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=38.457000,-1.334194" data-apple-href="https://maps.apple.com/?daddr=38.457000,-1.334194&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
 </article></div>
+    <div id="no-24h-msg" class="empty-filter-msg" hidden>No hay estaciones abiertas 24 horas con este carburante en Jumilla. Pulsa de nuevo <strong>Solo 24h</strong> para ver todas las estaciones.</div>
   </section>
-  <section style="margin-top:32px;"><h2>Municipios cercanos en Murcia</h2><div class="search-results"><a class="muni-link" href="murcia.html"><span>Murcia</span><span class="mono" style="color:var(--cheap);">108 est.</span></a><a class="muni-link" href="cartagena.html"><span>Cartagena</span><span class="mono" style="color:var(--cheap);">57 est.</span></a><a class="muni-link" href="lorca.html"><span>Lorca</span><span class="mono" style="color:var(--cheap);">35 est.</span></a><a class="muni-link" href="molina-de-segura.html"><span>Molina De Segura</span><span class="mono" style="color:var(--cheap);">23 est.</span></a><a class="muni-link" href="torre-pacheco.html"><span>Torre-Pacheco</span><span class="mono" style="color:var(--cheap);">18 est.</span></a><a class="muni-link" href="mazarron.html"><span>Mazarrón</span><span class="mono" style="color:var(--cheap);">14 est.</span></a><a class="muni-link" href="san-javier.html"><span>San Javier</span><span class="mono" style="color:var(--cheap);">14 est.</span></a><a class="muni-link" href="alcantarilla.html"><span>Alcantarilla</span><span class="mono" style="color:var(--cheap);">13 est.</span></a><a class="muni-link" href="caravaca-de-la-cruz.html"><span>Caravaca De La Cruz</span><span class="mono" style="color:var(--cheap);">11 est.</span></a><a class="muni-link" href="totana.html"><span>Totana</span><span class="mono" style="color:var(--cheap);">11 est.</span></a><a class="muni-link" href="aguilas.html"><span>Águilas</span><span class="mono" style="color:var(--cheap);">10 est.</span></a><a class="muni-link" href="alhama-de-murcia.html"><span>Alhama De Murcia</span><span class="mono" style="color:var(--cheap);">10 est.</span></a></div></section>
+  <section id="local-summary-block" class="info-section" data-stats="{&quot;g95&quot;: {&quot;min&quot;: 1.459, &quot;max&quot;: 1.529, &quot;avg&quot;: 1.493, &quot;nac&quot;: 1.464}, &quot;gasoleo&quot;: {&quot;min&quot;: 1.588, &quot;max&quot;: 1.769, &quot;avg&quot;: 1.71, &quot;nac&quot;: 1.693}, &quot;g98&quot;: {&quot;min&quot;: 1.649, &quot;max&quot;: 1.749, &quot;avg&quot;: 1.681, &quot;nac&quot;: 1.661}, &quot;glp&quot;: {&quot;min&quot;: 0.0, &quot;max&quot;: 0.0, &quot;avg&quot;: 0.0, &quot;nac&quot;: 1.132}}">
+  <h2>Comparativa y ahorro en Jumilla</h2>
+  <div class="info-grid">
+    <div class="info-card">
+      <h3>Frente a la media nacional</h3>
+      <div class="info-highlight mono" id="local-comp-val" style="color:var(--high);">+0,029 €/L</div>
+      <p id="local-comp-detail">Media local (1,493 €/L) frente a la media nacional (1,464 €/L): un 2,0% más cara.</p>
+    </div>
+    <div class="info-card">
+      <h3>Ahorro con depósito de <span class="js-litros-txt">50</span> L</h3>
+      <div class="info-highlight mono" id="local-save-val" style="color:var(--cheap);">0,25 €</div>
+      <p id="local-save-detail">En la estación más económica (1,459 €/L) ahorras 0,25 € vs la media nacional y hasta 3,50 € frente a la más cara local (1,529 €/L).</p>
+    </div>
+    <div class="info-card">
+      <h3>Estaciones abiertas 24 horas</h3>
+      <div class="info-highlight mono">5 de 9</div>
+      <p>De 9 estaciones registradas en Jumilla. Más barata 24h: BALLENOIL (1,459 €/L).</p>
+    </div>
+  </div>
+  <h2 style="margin-top:26px;">Preguntas frecuentes en Jumilla</h2>
+  <div class="faq-grid">
+    <article class="faq-card"><h3>¿Cuál es la gasolinera más barata en Jumilla hoy?</h3><p>Según el boletín oficial del MITERD (06/12/2026 7:37:29), la estación más barata de Jumilla es BALLENOIL, ubicada en Avenida Levante (De), 42 (Jumilla), con Gasolina 95 E5 a 1,459 €/L y horario L-D: 24H.</p></article>
+    <article class="faq-card"><h3>¿Cuánto se ahorra al llenar un depósito de 50 litros en Jumilla frente a la media nacional?</h3><p>Repostando Gasolina 95 E5 en la estación más económica de Jumilla (1,459 €/L frente a la media nacional de 1,464 €/L), ahorras 0,25 € en un depósito de 50 litros. Entre la estación más barata y la más cara de la zona (1,529 €/L) la diferencia alcanza 3,50 €.</p></article>
+    <article class="faq-card"><h3>¿Cuántas gasolineras 24 horas hay en Jumilla?</h3><p>En Jumilla hay 5 estaciones de servicio abiertas 24 horas de un total de 9 gasolineras activas. La opción 24h más económica es BALLENOIL (Avenida Levante (De), 42) a 1,459 €/L en Gasolina 95 E5.</p></article>
+  </div>
+</section>
+  <section style="margin-top:32px;"><h2>Municipios cercanos en Murcia</h2><div class="search-results"><a class="muni-link" href="murcia.html"><span>Murcia</span><span class="mono" style="color:var(--cheap);">106 est.</span></a><a class="muni-link" href="cartagena.html"><span>Cartagena</span><span class="mono" style="color:var(--cheap);">57 est.</span></a><a class="muni-link" href="lorca.html"><span>Lorca</span><span class="mono" style="color:var(--cheap);">36 est.</span></a><a class="muni-link" href="molina-de-segura.html"><span>Molina De Segura</span><span class="mono" style="color:var(--cheap);">23 est.</span></a><a class="muni-link" href="torre-pacheco.html"><span>Torre-Pacheco</span><span class="mono" style="color:var(--cheap);">18 est.</span></a><a class="muni-link" href="mazarron.html"><span>Mazarrón</span><span class="mono" style="color:var(--cheap);">14 est.</span></a><a class="muni-link" href="san-javier.html"><span>San Javier</span><span class="mono" style="color:var(--cheap);">14 est.</span></a><a class="muni-link" href="alcantarilla.html"><span>Alcantarilla</span><span class="mono" style="color:var(--cheap);">13 est.</span></a><a class="muni-link" href="caravaca-de-la-cruz.html"><span>Caravaca De La Cruz</span><span class="mono" style="color:var(--cheap);">11 est.</span></a><a class="muni-link" href="totana.html"><span>Totana</span><span class="mono" style="color:var(--cheap);">11 est.</span></a><a class="muni-link" href="aguilas.html"><span>Águilas</span><span class="mono" style="color:var(--cheap);">10 est.</span></a><a class="muni-link" href="alhama-de-murcia.html"><span>Alhama De Murcia</span><span class="mono" style="color:var(--cheap);">10 est.</span></a></div></section>
 </main>
-<footer><div class="wrap">GasolineraHoy · Datos oficiales MITECO (02/12/2026 9:03:08). <a href="../index.html">Buscador nacional</a><div class="gh-footer-links" style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:10px;"><a href="../aviso-legal.html">Aviso Legal</a><a href="../privacidad.html">Privacidad</a><a href="../cookies.html">Cookies</a><a href="../contacto.html">Contacto</a></div></div></footer>
-<div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos cookies técnicas y de analítica/AdSense para mejorar tu experiencia. <a href="../cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
-<script src="../assets/app.js?v=20261203v3"></script>
+<footer><div class="wrap">GasolineraHoy España · Fuente oficial: Ministerio para la Transición Ecológica y el Reto Demográfico (MITERD, 06/12/2026 7:37:29).<div class="gh-footer-links"><a href="../sobre-nosotros.html">Sobre nosotros</a><a href="../contacto.html">Contacto</a><a href="../aviso-legal.html">Aviso Legal</a><a href="../privacidad.html">Privacidad</a><a href="../cookies.html">Cookies</a></div></div></footer>
+<div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos almacenamiento local técnico y cookies publicitarias de terceros (Google AdSense) si las aceptas. <a href="../cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
+<script src="../assets/app.js?v=20261206v1"></script>
 </body></html>

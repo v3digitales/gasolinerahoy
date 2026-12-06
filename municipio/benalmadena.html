@@ -4,20 +4,20 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Gasolineras baratas en Benalmádena (Málaga) hoy</title>
-  <meta name="description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Benalmádena. Direcciones, horarios, comparativa provincial y ruta en Google Maps.">
+  <meta name="description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Benalmádena. Direcciones, horarios, comparativa provincial y ruta directa GPS.">
   <link rel="canonical" href="https://gasolinashoy.com/municipio/benalmadena.html">
   <meta property="og:locale" content="es_ES">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Gasolineras baratas en Benalmádena (Málaga) hoy">
-  <meta property="og:description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Benalmádena. Direcciones, horarios, comparativa provincial y ruta en Google Maps.">
+  <meta property="og:description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Benalmádena. Direcciones, horarios, comparativa provincial y ruta directa GPS.">
   <meta property="og:url" content="https://gasolinashoy.com/municipio/benalmadena.html">
   <meta property="og:site_name" content="GasolineraHoy España">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/style.css?v=20261203v3">
+  <link rel="stylesheet" href="../assets/style.css?v=20261206v1">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://gasolinashoy.com/"}, {"@type": "ListItem", "position": 2, "name": "Málaga", "item": "https://gasolinashoy.com/provincia/malaga.html"}, {"@type": "ListItem", "position": 3, "name": "Benalmádena", "item": "https://gasolinashoy.com/municipio/benalmadena.html"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuál es la gasolinera más barata en Benalmádena hoy?", "acceptedAnswer": {"@type": "Answer", "text": "Según el último boletín oficial (02/12/2026 9:03:08), la estación más económica de Benalmádena es PLENERGY en Calle Moscatel, 11."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuál es la gasolinera más barata en Benalmádena hoy?", "acceptedAnswer": {"@type": "Answer", "text": "Según el boletín oficial del MITERD (06/12/2026 7:37:29), la estación más barata de Benalmádena es PLENERGY, ubicada en Calle Moscatel, 11 (Benalmádena), con Gasolina 95 E5 a 1,327 €/L y horario L-D: 24H."}}, {"@type": "Question", "name": "¿Cuánto se ahorra al llenar un depósito de 50 litros en Benalmádena frente a la media nacional?", "acceptedAnswer": {"@type": "Answer", "text": "Repostando Gasolina 95 E5 en la estación más económica de Benalmádena (1,327 €/L frente a la media nacional de 1,464 €/L), ahorras 6,85 € en un depósito de 50 litros. Entre la estación más barata y la más cara de la zona (1,579 €/L) la diferencia alcanza 12,60 €."}}, {"@type": "Question", "name": "¿Cuántas gasolineras 24 horas hay en Benalmádena?", "acceptedAnswer": {"@type": "Answer", "text": "En Benalmádena hay 10 estaciones de servicio abiertas 24 horas de un total de 14 gasolineras activas. La opción 24h más económica es PLENERGY (Calle Moscatel, 11) a 1,327 €/L en Gasolina 95 E5."}}]}</script>
 
 </head>
 <body>
@@ -39,13 +39,14 @@
   <nav class="breadcrumbs"><a href="../index.html">España</a> / <a href="../provincia/malaga.html">Málaga</a> / <span>Benalmádena</span></nav>
   <section class="hero" style="padding-top:12px;">
     <h1>Gasolineras más baratas en Benalmádena</h1>
-    <p class="lead">Comparativa en tiempo real frente a la media de Málaga (02/12/2026 9:03:08).</p>
-    <div id="media-ref" data-g95="1.527" data-gasoleo="1.752" data-g98="1.692" data-glp="1.128"></div>
+    <p class="lead">Comparativa en tiempo real frente a la media de Málaga (06/12/2026 7:37:29).</p>
+    <div id="media-ref" data-g95="1.514" data-gasoleo="1.738" data-g98="1.682" data-glp="1.128"></div>
   <div class="fuel-tabs" role="tablist" aria-label="Seleccionar carburante">
     <button type="button" class="fuel-btn active" data-fuel="g95">Gasolina 95 E5</button>
     <button type="button" class="fuel-btn" data-fuel="gasoleo">Gasóleo A</button>
     <button type="button" class="fuel-btn" data-fuel="g98">Gasolina 98 E5</button>
     <button type="button" class="fuel-btn" data-fuel="glp">GLP (Autogás)</button>
+    <button type="button" id="filter-24h" class="filter-24h-btn" aria-pressed="false">🕒 Solo 24h</button>
   </div>
   <div class="controls-panel" style="grid-template-columns: 1fr; max-width:340px;">
     
@@ -55,15 +56,15 @@
     </div>
   </div>
     <div class="kpi-strip">
-      <div class="kpi"><div class="lbl">Media Málaga</div><div class="val mono" id="kpi-media-val">1,527 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media Málaga</div><div class="val mono" id="kpi-media-val">1,514 €/L</div></div>
       <div class="kpi"><div class="lbl">Estaciones en Benalmádena</div><div class="val mono">14</div></div>
-      <div class="kpi"><div class="lbl">Media nacional 95</div><div class="val mono">1,475 €/L</div></div>
-      <div class="kpi"><div class="lbl">Media nacional Diésel</div><div class="val mono">1,707 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media nacional 95</div><div class="val mono">1,464 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media nacional Diésel</div><div class="val mono">1,693 €/L</div></div>
     </div>
   </section>
   <section style="margin-top:20px;">
     <h2>Estaciones ordenadas por precio</h2>
-    <div class="stations-list"><article class="station-card" data-g95="1.327" data-gasoleo="1.527" data-g98="0.000" data-glp="0.000">
+    <div class="stations-list"><article class="station-card" data-ideess="16540" data-24h="1" data-g95="1.327" data-gasoleo="1.527" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">PLENERGY</div>
     <div class="station-addr">Calle Moscatel, 11 · 29631 Benalmádena (Málaga)</div>
@@ -76,10 +77,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,327 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,200 €/L · Ahorras 10,00 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=36.606333,-4.532250" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,187 €/L · Ahorras 9,35 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=36.606333,-4.532250" data-apple-href="https://maps.apple.com/?daddr=36.606333,-4.532250&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.327" data-gasoleo="1.527" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="13860" data-24h="1" data-g95="1.327" data-gasoleo="1.527" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">PETROPRIX</div>
     <div class="station-addr">Urbanización La Leala, 22 · 29631 Benalmádena (Málaga)</div>
@@ -92,10 +93,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,327 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,200 €/L · Ahorras 10,00 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=36.606639,-4.529333" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,187 €/L · Ahorras 9,35 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=36.606639,-4.529333" data-apple-href="https://maps.apple.com/?daddr=36.606639,-4.529333&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.327" data-gasoleo="1.527" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="14112" data-24h="1" data-g95="1.327" data-gasoleo="1.527" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">BALLENOIL</div>
     <div class="station-addr">Calle Pacharan, 25 · 29631 Benalmádena (Málaga)</div>
@@ -108,10 +109,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,327 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,200 €/L · Ahorras 10,00 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=36.604500,-4.530389" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,187 €/L · Ahorras 9,35 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=36.604500,-4.530389" data-apple-href="https://maps.apple.com/?daddr=36.604500,-4.530389&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.327" data-gasoleo="1.527" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="13066" data-24h="1" data-g95="1.327" data-gasoleo="1.527" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">BALLENOIL</div>
     <div class="station-addr">Calle Santo Tomas Urbaniz. La Leala Parcela 3 Y 4, 3 · 29630 Benalmádena (Málaga)</div>
@@ -124,42 +125,42 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,327 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,200 €/L · Ahorras 10,00 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=36.605806,-4.530500" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,187 €/L · Ahorras 9,35 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=36.605806,-4.530500" data-apple-href="https://maps.apple.com/?daddr=36.605806,-4.530500&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.398" data-gasoleo="1.598" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="7125" data-24h="1" data-g95="1.348" data-gasoleo="1.548" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">MADESE-BENAMAINA</div>
     <div class="station-addr">Avenida Tivoli, 19 · 29631 Benalmádena (Málaga)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,398</strong></span>
-      <span>Diésel: <strong class="mono">1,598</strong></span>
+      <span>95: <strong class="mono">1,348</strong></span>
+      <span>Diésel: <strong class="mono">1,548</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,398 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,129 €/L · Ahorras 6,45 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=36.600889,-4.545472" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,348 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,166 €/L · Ahorras 8,30 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=36.600889,-4.545472" data-apple-href="https://maps.apple.com/?daddr=36.600889,-4.545472&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.399" data-gasoleo="1.589" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="14332" data-24h="1" data-g95="1.379" data-gasoleo="1.569" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">PETROMARKT</div>
     <div class="station-addr">Calle Sidra, 4 · 29631 Benalmádena (Málaga)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,399</strong></span>
-      <span>Diésel: <strong class="mono">1,589</strong></span>
+      <span>95: <strong class="mono">1,379</strong></span>
+      <span>Diésel: <strong class="mono">1,569</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,399 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,128 €/L · Ahorras 6,40 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=36.606361,-4.533167" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,379 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,135 €/L · Ahorras 6,75 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=36.606361,-4.533167" data-apple-href="https://maps.apple.com/?daddr=36.606361,-4.533167&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.418" data-gasoleo="1.598" data-g98="1.558" data-glp="0.000">
+</article><article class="station-card" data-ideess="8467" data-24h="0" data-g95="1.418" data-gasoleo="1.598" data-g98="1.558" data-glp="0.000">
   <div>
     <div class="station-brand">SHELL</div>
     <div class="station-addr">Carretera N-340 Km. 2 · 29630 Benalmádena (Málaga)</div>
@@ -172,10 +173,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,418 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,109 €/L · Ahorras 5,45 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=36.583194,-4.536056" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,096 €/L · Ahorras 4,80 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=36.583194,-4.536056" data-apple-href="https://maps.apple.com/?daddr=36.583194,-4.536056&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.419" data-gasoleo="1.599" data-g98="1.519" data-glp="0.000">
+</article><article class="station-card" data-ideess="8356" data-24h="0" data-g95="1.419" data-gasoleo="1.599" data-g98="1.519" data-glp="0.000">
   <div>
     <div class="station-brand">M3 PETROLEOS</div>
     <div class="station-addr">Av. Antonio Machado,11O · 29630 Benalmádena (Málaga)</div>
@@ -188,110 +189,137 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,419 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,108 €/L · Ahorras 5,40 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=36.590500,-4.527667" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,095 €/L · Ahorras 4,75 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=36.590500,-4.527667" data-apple-href="https://maps.apple.com/?daddr=36.590500,-4.527667&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.449" data-gasoleo="1.629" data-g98="1.569" data-glp="0.000">
+</article><article class="station-card" data-ideess="9160" data-24h="1" data-g95="1.459" data-gasoleo="1.669" data-g98="1.579" data-glp="0.000">
   <div>
     <div class="station-brand">GALP</div>
     <div class="station-addr">Avda. De Arroyo Hondo S/N · 29639 Benalmádena (Málaga)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,449</strong></span>
-      <span>Diésel: <strong class="mono">1,629</strong></span>
-      <span>98: <strong class="mono">1,569</strong></span>
+      <span>95: <strong class="mono">1,459</strong></span>
+      <span>Diésel: <strong class="mono">1,669</strong></span>
+      <span>98: <strong class="mono">1,579</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,449 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,078 €/L · Ahorras 3,90 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=36.600306,-4.561528" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,459 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,055 €/L · Ahorras 2,75 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=36.600306,-4.561528" data-apple-href="https://maps.apple.com/?daddr=36.600306,-4.561528&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.499" data-gasoleo="1.669" data-g98="1.619" data-glp="0.000">
+</article><article class="station-card" data-ideess="7069" data-24h="0" data-g95="1.489" data-gasoleo="1.689" data-g98="1.609" data-glp="0.000">
   <div>
     <div class="station-brand">GALP</div>
     <div class="station-addr">Carretera N-340- Sector 97 Km. S/N · 29639 Benalmádena (Málaga)</div>
     <div class="station-meta">
       <span>Horario: L-D: 06:00-22:00</span>
-      <span>95: <strong class="mono">1,499</strong></span>
-      <span>Diésel: <strong class="mono">1,669</strong></span>
-      <span>98: <strong class="mono">1,619</strong></span>
+      <span>95: <strong class="mono">1,489</strong></span>
+      <span>Diésel: <strong class="mono">1,689</strong></span>
+      <span>98: <strong class="mono">1,609</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,499 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,028 €/L · Ahorras 1,40 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=36.572361,-4.590167" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,489 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,025 €/L · Ahorras 1,25 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=36.572361,-4.590167" data-apple-href="https://maps.apple.com/?daddr=36.572361,-4.590167&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.529" data-gasoleo="1.729" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="12286" data-24h="0" data-g95="1.539" data-gasoleo="1.769" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">CARREFOUR</div>
     <div class="station-addr">Avenida Aguamarina, S/N · 29639 Benalmádena (Málaga)</div>
     <div class="station-meta">
       <span>Horario: L: 09:00-21:30</span>
-      <span>95: <strong class="mono">1,529</strong></span>
-      <span>Diésel: <strong class="mono">1,729</strong></span>
+      <span>95: <strong class="mono">1,539</strong></span>
+      <span>Diésel: <strong class="mono">1,769</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,529 €/L</div>
-    <div><span class="badge badge-mid diff-badge">+0,002 €/L vs media</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=36.602806,-4.541583" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,539 €/L</div>
+    <div><span class="badge badge-mid diff-badge">+0,025 €/L vs media</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=36.602806,-4.541583" data-apple-href="https://maps.apple.com/?daddr=36.602806,-4.541583&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.555" data-gasoleo="1.819" data-g98="1.665" data-glp="0.000">
+</article><article class="station-card" data-ideess="7263" data-24h="1" data-g95="1.545" data-gasoleo="1.805" data-g98="1.655" data-glp="0.000">
   <div>
     <div class="station-brand">REPSOL</div>
     <div class="station-addr">Cl Av.Garcia Lorca-Arroyo Miel, 17 · 29639 Benalmádena (Málaga)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,555</strong></span>
-      <span>Diésel: <strong class="mono">1,819</strong></span>
-      <span>98: <strong class="mono">1,665</strong></span>
+      <span>95: <strong class="mono">1,545</strong></span>
+      <span>Diésel: <strong class="mono">1,805</strong></span>
+      <span>98: <strong class="mono">1,655</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,555 €/L</div>
-    <div><span class="badge badge-mid diff-badge">+0,028 €/L vs media</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=36.594417,-4.528028" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,545 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,031 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=36.594417,-4.528028" data-apple-href="https://maps.apple.com/?daddr=36.594417,-4.528028&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.569" data-gasoleo="1.768" data-g98="1.709" data-glp="0.999">
+</article><article class="station-card" data-ideess="8466" data-24h="1" data-g95="1.549" data-gasoleo="1.749" data-g98="1.689" data-glp="0.999">
   <div>
     <div class="station-brand">SHELL</div>
     <div class="station-addr">Carretera Mijas-Benalmadena Km. 217 · 29639 Benalmádena (Málaga)</div>
     <div class="station-meta">
       <span>Horario: L-D: 00:00-23:59</span>
-      <span>95: <strong class="mono">1,569</strong></span>
-      <span>Diésel: <strong class="mono">1,768</strong></span>
-      <span>98: <strong class="mono">1,709</strong></span>
+      <span>95: <strong class="mono">1,549</strong></span>
+      <span>Diésel: <strong class="mono">1,749</strong></span>
+      <span>98: <strong class="mono">1,689</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,569 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,042 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=36.586028,-4.593389" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,549 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,035 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=36.586028,-4.593389" data-apple-href="https://maps.apple.com/?daddr=36.586028,-4.593389&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.585" data-gasoleo="1.819" data-g98="1.725" data-glp="0.000">
+</article><article class="station-card" data-ideess="7066" data-24h="1" data-g95="1.579" data-gasoleo="1.809" data-g98="1.719" data-glp="0.000">
   <div>
     <div class="station-brand">BP MIRAMAR BENALMADENA</div>
     <div class="station-addr">Terrenos Parcela I.C. En P.V.I. En V.A.-I Santangelo - Arroyo De La Miel, 1 · 29639 Benalmádena (Málaga)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,585</strong></span>
-      <span>Diésel: <strong class="mono">1,819</strong></span>
-      <span>98: <strong class="mono">1,725</strong></span>
+      <span>95: <strong class="mono">1,579</strong></span>
+      <span>Diésel: <strong class="mono">1,809</strong></span>
+      <span>98: <strong class="mono">1,719</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,585 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,058 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=36.607583,-4.539889" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,579 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,065 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=36.607583,-4.539889" data-apple-href="https://maps.apple.com/?daddr=36.607583,-4.539889&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
 </article></div>
+    <div id="no-24h-msg" class="empty-filter-msg" hidden>No hay estaciones abiertas 24 horas con este carburante en Benalmádena. Pulsa de nuevo <strong>Solo 24h</strong> para ver todas las estaciones.</div>
   </section>
-  <section style="margin-top:32px;"><h2>Municipios cercanos en Málaga</h2><div class="search-results"><a class="muni-link" href="malaga.html"><span>Málaga</span><span class="mono" style="color:var(--cheap);">58 est.</span></a><a class="muni-link" href="marbella.html"><span>Marbella</span><span class="mono" style="color:var(--cheap);">28 est.</span></a><a class="muni-link" href="antequera.html"><span>Antequera</span><span class="mono" style="color:var(--cheap);">20 est.</span></a><a class="muni-link" href="estepona.html"><span>Estepona</span><span class="mono" style="color:var(--cheap);">20 est.</span></a><a class="muni-link" href="velez-malaga.html"><span>Vélez-Málaga</span><span class="mono" style="color:var(--cheap);">18 est.</span></a><a class="muni-link" href="mijas.html"><span>Mijas</span><span class="mono" style="color:var(--cheap);">14 est.</span></a><a class="muni-link" href="torremolinos.html"><span>Torremolinos</span><span class="mono" style="color:var(--cheap);">13 est.</span></a><a class="muni-link" href="fuengirola.html"><span>Fuengirola</span><span class="mono" style="color:var(--cheap);">12 est.</span></a><a class="muni-link" href="ronda.html"><span>Ronda</span><span class="mono" style="color:var(--cheap);">12 est.</span></a></div></section>
+  <section id="local-summary-block" class="info-section" data-stats="{&quot;g95&quot;: {&quot;min&quot;: 1.327, &quot;max&quot;: 1.579, &quot;avg&quot;: 1.431, &quot;nac&quot;: 1.464}, &quot;gasoleo&quot;: {&quot;min&quot;: 1.527, &quot;max&quot;: 1.809, &quot;avg&quot;: 1.637, &quot;nac&quot;: 1.693}, &quot;g98&quot;: {&quot;min&quot;: 1.519, &quot;max&quot;: 1.719, &quot;avg&quot;: 1.618, &quot;nac&quot;: 1.661}, &quot;glp&quot;: {&quot;min&quot;: 0.999, &quot;max&quot;: 0.999, &quot;avg&quot;: 0.999, &quot;nac&quot;: 1.132}}">
+  <h2>Comparativa y ahorro en Benalmádena</h2>
+  <div class="info-grid">
+    <div class="info-card">
+      <h3>Frente a la media nacional</h3>
+      <div class="info-highlight mono" id="local-comp-val" style="color:var(--cheap);">-0,033 €/L</div>
+      <p id="local-comp-detail">Media local (1,431 €/L) frente a la media nacional (1,464 €/L): un 2,3% más barata.</p>
+    </div>
+    <div class="info-card">
+      <h3>Ahorro con depósito de <span class="js-litros-txt">50</span> L</h3>
+      <div class="info-highlight mono" id="local-save-val" style="color:var(--cheap);">6,85 €</div>
+      <p id="local-save-detail">En la estación más económica (1,327 €/L) ahorras 6,85 € vs la media nacional y hasta 12,60 € frente a la más cara local (1,579 €/L).</p>
+    </div>
+    <div class="info-card">
+      <h3>Estaciones abiertas 24 horas</h3>
+      <div class="info-highlight mono">10 de 14</div>
+      <p>De 14 estaciones registradas en Benalmádena. Más barata 24h: PLENERGY (1,327 €/L).</p>
+    </div>
+  </div>
+  <h2 style="margin-top:26px;">Preguntas frecuentes en Benalmádena</h2>
+  <div class="faq-grid">
+    <article class="faq-card"><h3>¿Cuál es la gasolinera más barata en Benalmádena hoy?</h3><p>Según el boletín oficial del MITERD (06/12/2026 7:37:29), la estación más barata de Benalmádena es PLENERGY, ubicada en Calle Moscatel, 11 (Benalmádena), con Gasolina 95 E5 a 1,327 €/L y horario L-D: 24H.</p></article>
+    <article class="faq-card"><h3>¿Cuánto se ahorra al llenar un depósito de 50 litros en Benalmádena frente a la media nacional?</h3><p>Repostando Gasolina 95 E5 en la estación más económica de Benalmádena (1,327 €/L frente a la media nacional de 1,464 €/L), ahorras 6,85 € en un depósito de 50 litros. Entre la estación más barata y la más cara de la zona (1,579 €/L) la diferencia alcanza 12,60 €.</p></article>
+    <article class="faq-card"><h3>¿Cuántas gasolineras 24 horas hay en Benalmádena?</h3><p>En Benalmádena hay 10 estaciones de servicio abiertas 24 horas de un total de 14 gasolineras activas. La opción 24h más económica es PLENERGY (Calle Moscatel, 11) a 1,327 €/L en Gasolina 95 E5.</p></article>
+  </div>
+</section>
+  <section style="margin-top:32px;"><h2>Municipios cercanos en Málaga</h2><div class="search-results"><a class="muni-link" href="malaga.html"><span>Málaga</span><span class="mono" style="color:var(--cheap);">56 est.</span></a><a class="muni-link" href="marbella.html"><span>Marbella</span><span class="mono" style="color:var(--cheap);">28 est.</span></a><a class="muni-link" href="antequera.html"><span>Antequera</span><span class="mono" style="color:var(--cheap);">20 est.</span></a><a class="muni-link" href="estepona.html"><span>Estepona</span><span class="mono" style="color:var(--cheap);">20 est.</span></a><a class="muni-link" href="velez-malaga.html"><span>Vélez-Málaga</span><span class="mono" style="color:var(--cheap);">18 est.</span></a><a class="muni-link" href="mijas.html"><span>Mijas</span><span class="mono" style="color:var(--cheap);">14 est.</span></a><a class="muni-link" href="torremolinos.html"><span>Torremolinos</span><span class="mono" style="color:var(--cheap);">13 est.</span></a><a class="muni-link" href="fuengirola.html"><span>Fuengirola</span><span class="mono" style="color:var(--cheap);">12 est.</span></a><a class="muni-link" href="ronda.html"><span>Ronda</span><span class="mono" style="color:var(--cheap);">12 est.</span></a></div></section>
 </main>
-<footer><div class="wrap">GasolineraHoy · Datos oficiales MITECO (02/12/2026 9:03:08). <a href="../index.html">Buscador nacional</a><div class="gh-footer-links" style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:10px;"><a href="../aviso-legal.html">Aviso Legal</a><a href="../privacidad.html">Privacidad</a><a href="../cookies.html">Cookies</a><a href="../contacto.html">Contacto</a></div></div></footer>
-<div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos cookies técnicas y de analítica/AdSense para mejorar tu experiencia. <a href="../cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
-<script src="../assets/app.js?v=20261203v3"></script>
+<footer><div class="wrap">GasolineraHoy España · Fuente oficial: Ministerio para la Transición Ecológica y el Reto Demográfico (MITERD, 06/12/2026 7:37:29).<div class="gh-footer-links"><a href="../sobre-nosotros.html">Sobre nosotros</a><a href="../contacto.html">Contacto</a><a href="../aviso-legal.html">Aviso Legal</a><a href="../privacidad.html">Privacidad</a><a href="../cookies.html">Cookies</a></div></div></footer>
+<div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos almacenamiento local técnico y cookies publicitarias de terceros (Google AdSense) si las aceptas. <a href="../cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
+<script src="../assets/app.js?v=20261206v1"></script>
 </body></html>

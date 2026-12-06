@@ -4,20 +4,20 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Gasolineras baratas en Madrid (Madrid) hoy</title>
-  <meta name="description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Madrid. Direcciones, horarios, comparativa provincial y ruta en Google Maps.">
+  <meta name="description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Madrid. Direcciones, horarios, comparativa provincial y ruta directa GPS.">
   <link rel="canonical" href="https://gasolinashoy.com/municipio/madrid.html">
   <meta property="og:locale" content="es_ES">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Gasolineras baratas en Madrid (Madrid) hoy">
-  <meta property="og:description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Madrid. Direcciones, horarios, comparativa provincial y ruta en Google Maps.">
+  <meta property="og:description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Madrid. Direcciones, horarios, comparativa provincial y ruta directa GPS.">
   <meta property="og:url" content="https://gasolinashoy.com/municipio/madrid.html">
   <meta property="og:site_name" content="GasolineraHoy España">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/style.css?v=20261203v3">
+  <link rel="stylesheet" href="../assets/style.css?v=20261206v1">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://gasolinashoy.com/"}, {"@type": "ListItem", "position": 2, "name": "Madrid", "item": "https://gasolinashoy.com/provincia/madrid.html"}, {"@type": "ListItem", "position": 3, "name": "Madrid", "item": "https://gasolinashoy.com/municipio/madrid.html"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuál es la gasolinera más barata en Madrid hoy?", "acceptedAnswer": {"@type": "Answer", "text": "Según el último boletín oficial (02/12/2026 9:03:08), la estación más económica de Madrid es MADRID WETAXI GLP en Calle Isaac Jimenez, 3."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuál es la gasolinera más barata en Madrid hoy?", "acceptedAnswer": {"@type": "Answer", "text": "Según el boletín oficial del MITERD (06/12/2026 7:37:29), la estación más barata de Madrid es ALCAMPO, ubicada en Calle Jose Paulete, (Madrid), con Gasolina 95 E5 a 1,299 €/L y horario L-D: 24H."}}, {"@type": "Question", "name": "¿Cuánto se ahorra al llenar un depósito de 50 litros en Madrid frente a la media nacional?", "acceptedAnswer": {"@type": "Answer", "text": "Repostando Gasolina 95 E5 en la estación más económica de Madrid (1,299 €/L frente a la media nacional de 1,464 €/L), ahorras 8,25 € en un depósito de 50 litros. Entre la estación más barata y la más cara de la zona (1,648 €/L) la diferencia alcanza 17,45 €."}}, {"@type": "Question", "name": "¿Cuántas gasolineras 24 horas hay en Madrid?", "acceptedAnswer": {"@type": "Answer", "text": "En Madrid hay 147 estaciones de servicio abiertas 24 horas de un total de 227 gasolineras activas. La opción 24h más económica es ALCAMPO (Calle Jose Paulete,) a 1,299 €/L en Gasolina 95 E5."}}]}</script>
 
 </head>
 <body>
@@ -39,13 +39,14 @@
   <nav class="breadcrumbs"><a href="../index.html">España</a> / <a href="../provincia/madrid.html">Madrid</a> / <span>Madrid</span></nav>
   <section class="hero" style="padding-top:12px;">
     <h1>Gasolineras más baratas en Madrid</h1>
-    <p class="lead">Comparativa en tiempo real frente a la media de Madrid (02/12/2026 9:03:08).</p>
-    <div id="media-ref" data-g95="1.479" data-gasoleo="1.718" data-g98="1.689" data-glp="1.135"></div>
+    <p class="lead">Comparativa en tiempo real frente a la media de Madrid (06/12/2026 7:37:29).</p>
+    <div id="media-ref" data-g95="1.471" data-gasoleo="1.705" data-g98="1.681" data-glp="1.134"></div>
   <div class="fuel-tabs" role="tablist" aria-label="Seleccionar carburante">
     <button type="button" class="fuel-btn active" data-fuel="g95">Gasolina 95 E5</button>
     <button type="button" class="fuel-btn" data-fuel="gasoleo">Gasóleo A</button>
     <button type="button" class="fuel-btn" data-fuel="g98">Gasolina 98 E5</button>
     <button type="button" class="fuel-btn" data-fuel="glp">GLP (Autogás)</button>
+    <button type="button" id="filter-24h" class="filter-24h-btn" aria-pressed="false">🕒 Solo 24h</button>
   </div>
   <div class="controls-panel" style="grid-template-columns: 1fr; max-width:340px;">
     
@@ -55,15 +56,15 @@
     </div>
   </div>
     <div class="kpi-strip">
-      <div class="kpi"><div class="lbl">Media Madrid</div><div class="val mono" id="kpi-media-val">1,479 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media Madrid</div><div class="val mono" id="kpi-media-val">1,471 €/L</div></div>
       <div class="kpi"><div class="lbl">Estaciones en Madrid</div><div class="val mono">227</div></div>
-      <div class="kpi"><div class="lbl">Media nacional 95</div><div class="val mono">1,475 €/L</div></div>
-      <div class="kpi"><div class="lbl">Media nacional Diésel</div><div class="val mono">1,707 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media nacional 95</div><div class="val mono">1,464 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media nacional Diésel</div><div class="val mono">1,693 €/L</div></div>
     </div>
   </section>
   <section style="margin-top:20px;">
     <h2>Estaciones ordenadas por precio</h2>
-    <div class="stations-list"><article class="station-card" data-g95="0.000" data-gasoleo="0.000" data-g98="0.000" data-glp="0.889">
+    <div class="stations-list"><article class="station-card" data-ideess="14773" data-24h="1" data-g95="0.000" data-gasoleo="0.000" data-g98="0.000" data-glp="0.889">
   <div>
     <div class="station-brand">MADRID WETAXI GLP</div>
     <div class="station-addr">Calle Isaac Jimenez, 3 · 28037 Madrid (Madrid)</div>
@@ -76,10 +77,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">0,889 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,590 €/L · Ahorras 29,50 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.436528,-3.629889" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,582 €/L · Ahorras 29,10 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.436528,-3.629889" data-apple-href="https://maps.apple.com/?daddr=40.436528,-3.629889&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="0.000" data-gasoleo="0.000" data-g98="0.000" data-glp="1.249">
+</article><article class="station-card" data-ideess="12562" data-24h="0" data-g95="0.000" data-gasoleo="0.000" data-g98="0.000" data-glp="1.249">
   <div>
     <div class="station-brand">REPSOL BUTANO</div>
     <div class="station-addr">Paseo Ermita Del Santo, 80 · 28019 Madrid (Madrid)</div>
@@ -92,10 +93,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,249 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,230 €/L · Ahorras 11,50 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.399583,-3.732944" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,222 €/L · Ahorras 11,10 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.399583,-3.732944" data-apple-href="https://maps.apple.com/?daddr=40.399583,-3.732944&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.299" data-gasoleo="1.579" data-g98="1.349" data-glp="0.000">
+</article><article class="station-card" data-ideess="12145" data-24h="1" data-g95="1.299" data-gasoleo="1.579" data-g98="1.349" data-glp="0.000">
   <div>
     <div class="station-brand">ALCAMPO</div>
     <div class="station-addr">Calle Jose Paulete, · 28000 Madrid (Madrid)</div>
@@ -108,26 +109,298 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,299 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,180 €/L · Ahorras 9,00 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.393806,-3.654528" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,172 €/L · Ahorras 8,60 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.393806,-3.654528" data-apple-href="https://maps.apple.com/?daddr=40.393806,-3.654528&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.329" data-gasoleo="1.559" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="15138" data-24h="1" data-g95="1.327" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
   <div>
-    <div class="station-brand">OIL+</div>
-    <div class="station-addr">Calle Muguet, 12 · 28044 Madrid (Madrid)</div>
+    <div class="station-brand">PLENERGY</div>
+    <div class="station-addr">Calle Camino De Las Hormigueras, 177 · 28031 Madrid (Madrid)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,327</strong></span>
+      <span>Diésel: <strong class="mono">1,599</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,327 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,144 €/L · Ahorras 7,20 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.377389,-3.630972" data-apple-href="https://maps.apple.com/?daddr=40.377389,-3.630972&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="15688" data-24h="1" data-g95="1.327" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">SUPECO</div>
+    <div class="station-addr">Calle Bruno Abundez, 56 · 28031 Madrid (Madrid)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,327</strong></span>
+      <span>Diésel: <strong class="mono">1,599</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,327 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,144 €/L · Ahorras 7,20 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.382611,-3.628056" data-apple-href="https://maps.apple.com/?daddr=40.382611,-3.628056&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="13329" data-24h="1" data-g95="1.327" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">PLENERGY</div>
+    <div class="station-addr">Carretera Villaverde A Vallecas Km. 267 · 28031 Madrid (Madrid)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,327</strong></span>
+      <span>Diésel: <strong class="mono">1,599</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,327 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,144 €/L · Ahorras 7,20 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.371417,-3.642306" data-apple-href="https://maps.apple.com/?daddr=40.371417,-3.642306&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="13167" data-24h="1" data-g95="1.327" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">BALLENOIL</div>
+    <div class="station-addr">Camino Pozo Del Tio Raimundo, 6 · 28031 Madrid (Madrid)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,327</strong></span>
+      <span>Diésel: <strong class="mono">1,599</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,327 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,144 €/L · Ahorras 7,20 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.373306,-3.649611" data-apple-href="https://maps.apple.com/?daddr=40.373306,-3.649611&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="14585" data-24h="1" data-g95="1.327" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">BALLENOIL</div>
+    <div class="station-addr">Calle G, 2 · 28031 Madrid (Madrid)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,327</strong></span>
+      <span>Diésel: <strong class="mono">1,599</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,327 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,144 €/L · Ahorras 7,20 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.383444,-3.629750" data-apple-href="https://maps.apple.com/?daddr=40.383444,-3.629750&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="14815" data-24h="1" data-g95="1.327" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">BALLENOIL</div>
+    <div class="station-addr">Camino Hormigueras, 153 · 28031 Madrid (Madrid)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,327</strong></span>
+      <span>Diésel: <strong class="mono">1,599</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,327 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,144 €/L · Ahorras 7,20 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.375861,-3.639083" data-apple-href="https://maps.apple.com/?daddr=40.375861,-3.639083&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="16048" data-24h="1" data-g95="1.327" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">PLENERGY</div>
+    <div class="station-addr">Avenida Del Mayorazgo, S/N · 28031 Madrid (Madrid)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,327</strong></span>
+      <span>Diésel: <strong class="mono">1,599</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,327 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,144 €/L · Ahorras 7,20 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.371306,-3.635444" data-apple-href="https://maps.apple.com/?daddr=40.371306,-3.635444&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="15055" data-24h="1" data-g95="1.327" data-gasoleo="1.599" data-g98="0.000" data-glp="0.969">
+  <div>
+    <div class="station-brand">ÁREA 117</div>
+    <div class="station-addr">Avenida Democracia, 15 · 28031 Madrid (Madrid)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,327</strong></span>
+      <span>Diésel: <strong class="mono">1,599</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,327 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,144 €/L · Ahorras 7,20 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.388028,-3.623250" data-apple-href="https://maps.apple.com/?daddr=40.388028,-3.623250&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="15591" data-24h="1" data-g95="1.327" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">BALLENOIL</div>
+    <div class="station-addr">Calle Francisca Torres Catalan, 24 · 28032 Madrid (Madrid)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,327</strong></span>
+      <span>Diésel: <strong class="mono">1,599</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,327 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,144 €/L · Ahorras 7,20 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.406056,-3.590722" data-apple-href="https://maps.apple.com/?daddr=40.406056,-3.590722&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="3194" data-24h="1" data-g95="1.327" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">BALLENOIL</div>
+    <div class="station-addr">Avda. Democracia, 41 · 28032 Madrid (Madrid)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,327</strong></span>
+      <span>Diésel: <strong class="mono">1,599</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,327 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,144 €/L · Ahorras 7,20 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.400500,-3.615833" data-apple-href="https://maps.apple.com/?daddr=40.400500,-3.615833&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="3195" data-24h="1" data-g95="1.327" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">BALLENOIL</div>
+    <div class="station-addr">Avda. De La Democracia 62 · 28032 Madrid (Madrid)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,327</strong></span>
+      <span>Diésel: <strong class="mono">1,599</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,327 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,144 €/L · Ahorras 7,20 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.400500,-3.615333" data-apple-href="https://maps.apple.com/?daddr=40.400500,-3.615333&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="12878" data-24h="1" data-g95="1.327" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">BALLENOIL</div>
+    <div class="station-addr">Carretera Vicalvaro A Estacion De O`Donnell Km. 22 · 28032 Madrid (Madrid)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,327</strong></span>
+      <span>Diésel: <strong class="mono">1,599</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,327 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,144 €/L · Ahorras 7,20 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.405167,-3.590750" data-apple-href="https://maps.apple.com/?daddr=40.405167,-3.590750&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="16535" data-24h="1" data-g95="1.327" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">PLENERGY</div>
+    <div class="station-addr">Calle Calle De Ladera De Los Almendros, 34 · 28032 Madrid (Madrid)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,327</strong></span>
+      <span>Diésel: <strong class="mono">1,599</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,327 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,144 €/L · Ahorras 7,20 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.397778,-3.625500" data-apple-href="https://maps.apple.com/?daddr=40.397778,-3.625500&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="15760" data-24h="1" data-g95="1.327" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">PLENERGY</div>
+    <div class="station-addr">Carretera Vicalvaro Estacion Odonnell Km. 20 · 28032 Madrid (Madrid)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,327</strong></span>
+      <span>Diésel: <strong class="mono">1,599</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,327 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,144 €/L · Ahorras 7,20 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.404889,-3.590944" data-apple-href="https://maps.apple.com/?daddr=40.404889,-3.590944&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="16088" data-24h="1" data-g95="1.327" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">PETROPRIX</div>
+    <div class="station-addr">Calle Herce, 41 · 28032 Madrid (Madrid)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,327</strong></span>
+      <span>Diésel: <strong class="mono">1,599</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,327 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,144 €/L · Ahorras 7,20 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.403472,-3.615639" data-apple-href="https://maps.apple.com/?daddr=40.403472,-3.615639&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="14806" data-24h="1" data-g95="1.327" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">PLENERGY</div>
+    <div class="station-addr">Calle Pirotecnia, 2 · 28052 Madrid (Madrid)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,327</strong></span>
+      <span>Diésel: <strong class="mono">1,599</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,327 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,144 €/L · Ahorras 7,20 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.397722,-3.599361" data-apple-href="https://maps.apple.com/?daddr=40.397722,-3.599361&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="16084" data-24h="1" data-g95="1.327" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">PLENERGY</div>
+    <div class="station-addr">Calle Suertes De La Villa, 81 · 28052 Madrid (Madrid)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,327</strong></span>
+      <span>Diésel: <strong class="mono">1,599</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,327 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,144 €/L · Ahorras 7,20 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.409528,-3.546611" data-apple-href="https://maps.apple.com/?daddr=40.409528,-3.546611&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="14402" data-24h="1" data-g95="1.329" data-gasoleo="1.589" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">SIMON GRUP</div>
+    <div class="station-addr">Carretera Villaverde A Vallecas Km. 283 · 28000 Madrid (Madrid)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
       <span>95: <strong class="mono">1,329</strong></span>
-      <span>Diésel: <strong class="mono">1,559</strong></span>
+      <span>Diésel: <strong class="mono">1,589</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
     <div class="price-val mono">1,329 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,150 €/L · Ahorras 7,50 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.369500,-3.748472" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,142 €/L · Ahorras 7,10 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.373139,-3.638250" data-apple-href="https://maps.apple.com/?daddr=40.373139,-3.638250&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.329" data-gasoleo="1.559" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="14932" data-24h="1" data-g95="1.329" data-gasoleo="1.559" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">BALLENOIL</div>
     <div class="station-addr">Calle Reus, 13 · 28044 Madrid (Madrid)</div>
@@ -140,10 +413,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,329 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,150 €/L · Ahorras 7,50 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.371694,-3.742750" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,142 €/L · Ahorras 7,10 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.371694,-3.742750" data-apple-href="https://maps.apple.com/?daddr=40.371694,-3.742750&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.329" data-gasoleo="1.559" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="15564" data-24h="1" data-g95="1.329" data-gasoleo="1.559" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">PETROPRIX</div>
     <div class="station-addr">Calle Secoya, 12 · 28044 Madrid (Madrid)</div>
@@ -156,26 +429,26 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,329 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,150 €/L · Ahorras 7,50 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.370694,-3.743639" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,142 €/L · Ahorras 7,10 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.370694,-3.743639" data-apple-href="https://maps.apple.com/?daddr=40.370694,-3.743639&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.329" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="13935" data-24h="1" data-g95="1.329" data-gasoleo="1.559" data-g98="0.000" data-glp="0.000">
   <div>
-    <div class="station-brand">E.LECLERC</div>
-    <div class="station-addr">Calle Calderilla, 1 · 28054 Madrid (Madrid)</div>
+    <div class="station-brand">OIL+</div>
+    <div class="station-addr">Calle Muguet, 12 · 28044 Madrid (Madrid)</div>
     <div class="station-meta">
-      <span>Horario: L-D: 06:00-00:00</span>
+      <span>Horario: L-D: 24H</span>
       <span>95: <strong class="mono">1,329</strong></span>
-      <span>Diésel: <strong class="mono">1,599</strong></span>
+      <span>Diésel: <strong class="mono">1,559</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
     <div class="price-val mono">1,329 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,150 €/L · Ahorras 7,50 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.363611,-3.735139" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,142 €/L · Ahorras 7,10 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.369500,-3.748472" data-apple-href="https://maps.apple.com/?daddr=40.369500,-3.748472&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.329" data-gasoleo="1.559" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="16441" data-24h="1" data-g95="1.329" data-gasoleo="1.559" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">PETROPRIX</div>
     <div class="station-addr">Avenida Aviacion, 22 · 28054 Madrid (Madrid)</div>
@@ -188,10 +461,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,329 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,150 €/L · Ahorras 7,50 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.374250,-3.775056" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,142 €/L · Ahorras 7,10 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.374250,-3.775056" data-apple-href="https://maps.apple.com/?daddr=40.374250,-3.775056&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.329" data-gasoleo="1.559" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="14358" data-24h="1" data-g95="1.329" data-gasoleo="1.559" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">BALLENOIL</div>
     <div class="station-addr">Calle Sinfonia, 9 · 28054 Madrid (Madrid)</div>
@@ -204,350 +477,105 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,329 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,150 €/L · Ahorras 7,50 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.374056,-3.776889" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,142 €/L · Ahorras 7,10 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.374056,-3.776889" data-apple-href="https://maps.apple.com/?daddr=40.374056,-3.776889&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.349" data-gasoleo="1.699" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="12643" data-24h="0" data-g95="1.329" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
   <div>
-    <div class="station-brand">GALP</div>
-    <div class="station-addr">Avenida Mayorazgo, 20 · 28051 Madrid (Madrid)</div>
+    <div class="station-brand">E.LECLERC</div>
+    <div class="station-addr">Calle Calderilla, 1 · 28054 Madrid (Madrid)</div>
     <div class="station-meta">
-      <span>Horario: L-D: 06:00-22:00</span>
-      <span>95: <strong class="mono">1,349</strong></span>
-      <span>Diésel: <strong class="mono">1,699</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,349 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,130 €/L · Ahorras 6,50 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.369139,-3.631083" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.359" data-gasoleo="1.629" data-g98="1.559" data-glp="0.000">
-  <div>
-    <div class="station-brand">BP LA GAVIA 365</div>
-    <div class="station-addr">Avenida Gran Via Del Sureste, 60 · 28031 Madrid (Madrid)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,359</strong></span>
-      <span>Diésel: <strong class="mono">1,629</strong></span>
-      <span>98: <strong class="mono">1,559</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,359 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,120 €/L · Ahorras 6,00 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.355167,-3.596556" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.359" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">ÁREA117</div>
-    <div class="station-addr">Carretera N-Iii Km. 11,8 · 28031 Madrid (Madrid)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,359</strong></span>
+      <span>Horario: L-D: 06:00-00:00</span>
+      <span>95: <strong class="mono">1,329</strong></span>
       <span>Diésel: <strong class="mono">1,599</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,359 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,120 €/L · Ahorras 6,00 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.368056,-3.586556" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,329 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,142 €/L · Ahorras 7,10 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.363611,-3.735139" data-apple-href="https://maps.apple.com/?daddr=40.363611,-3.735139&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.359" data-gasoleo="1.659" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="16321" data-24h="1" data-g95="1.329" data-gasoleo="1.599" data-g98="0.000" data-glp="0.969">
+  <div>
+    <div class="station-brand">NOVEL OIL SYSTEM</div>
+    <div class="station-addr">Calle Pirotecnia, 83 · 28052 Madrid (Madrid)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,329</strong></span>
+      <span>Diésel: <strong class="mono">1,599</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,329 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,142 €/L · Ahorras 7,10 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.394222,-3.585333" data-apple-href="https://maps.apple.com/?daddr=40.394222,-3.585333&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="8447" data-24h="1" data-g95="1.349" data-gasoleo="1.579" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">ÁREA117</div>
+    <div class="station-addr">Carretera N-Iii Km. 11,8 · 28031 Madrid (Madrid)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,349</strong></span>
+      <span>Diésel: <strong class="mono">1,579</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,349 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,122 €/L · Ahorras 6,10 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.368056,-3.586556" data-apple-href="https://maps.apple.com/?daddr=40.368056,-3.586556&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="4464" data-24h="1" data-g95="1.349" data-gasoleo="1.579" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">BALLENOIL</div>
-    <div class="station-addr">Calle Sagitario, 2 · 28023 Madrid (Madrid)</div>
+    <div class="station-addr">Avenida Nuestra Sra. De Fatima, 22 · 28047 Madrid (Madrid)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,359</strong></span>
-      <span>Diésel: <strong class="mono">1,659</strong></span>
+      <span>95: <strong class="mono">1,349</strong></span>
+      <span>Diésel: <strong class="mono">1,579</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,359 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,120 €/L · Ahorras 6,00 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.465111,-3.801333" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.369" data-gasoleo="1.589" data-g98="1.549" data-glp="0.000">
-  <div>
-    <div class="station-brand">BP MAYORAZGO 365</div>
-    <div class="station-addr">Avenida Mayorazgo, 16 · 28031 Madrid (Madrid)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,369</strong></span>
-      <span>Diésel: <strong class="mono">1,589</strong></span>
-      <span>98: <strong class="mono">1,549</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,369 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,110 €/L · Ahorras 5,50 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.370500,-3.633944" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.379" data-gasoleo="1.629" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">PLENERGY</div>
-    <div class="station-addr">Calle Camino De Las Hormigueras, 177 · 28031 Madrid (Madrid)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,379</strong></span>
-      <span>Diésel: <strong class="mono">1,629</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,379 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,100 €/L · Ahorras 5,00 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.377389,-3.630972" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.379" data-gasoleo="1.629" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">PLENERGY</div>
-    <div class="station-addr">Avenida Del Mayorazgo, S/N · 28031 Madrid (Madrid)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,379</strong></span>
-      <span>Diésel: <strong class="mono">1,629</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,379 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,100 €/L · Ahorras 5,00 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.371306,-3.635444" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.379" data-gasoleo="1.619" data-g98="0.000" data-glp="0.969">
-  <div>
-    <div class="station-brand">ÁREA 117</div>
-    <div class="station-addr">Avenida Democracia, 15 · 28031 Madrid (Madrid)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,379</strong></span>
-      <span>Diésel: <strong class="mono">1,619</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,379 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,100 €/L · Ahorras 5,00 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.388028,-3.623250" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.379" data-gasoleo="1.629" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">SUPECO</div>
-    <div class="station-addr">Calle Bruno Abundez, 56 · 28031 Madrid (Madrid)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,379</strong></span>
-      <span>Diésel: <strong class="mono">1,629</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,379 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,100 €/L · Ahorras 5,00 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.382611,-3.628056" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.379" data-gasoleo="1.629" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">BALLENOIL</div>
-    <div class="station-addr">Camino Hormigueras, 153 · 28031 Madrid (Madrid)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,379</strong></span>
-      <span>Diésel: <strong class="mono">1,629</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,379 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,100 €/L · Ahorras 5,00 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.375861,-3.639083" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.379" data-gasoleo="1.629" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">BALLENOIL</div>
-    <div class="station-addr">Calle Cerro Del Murmullo, 1 · 28031 Madrid (Madrid)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,379</strong></span>
-      <span>Diésel: <strong class="mono">1,629</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,379 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,100 €/L · Ahorras 5,00 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.365250,-3.584556" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.379" data-gasoleo="1.629" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">BALLENOIL</div>
-    <div class="station-addr">Calle G, 2 · 28031 Madrid (Madrid)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,379</strong></span>
-      <span>Diésel: <strong class="mono">1,629</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,379 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,100 €/L · Ahorras 5,00 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.383444,-3.629750" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.379" data-gasoleo="1.629" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">BALLENOIL</div>
-    <div class="station-addr">Camino Pozo Del Tio Raimundo, 6 · 28031 Madrid (Madrid)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,379</strong></span>
-      <span>Diésel: <strong class="mono">1,629</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,379 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,100 €/L · Ahorras 5,00 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.373306,-3.649611" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.379" data-gasoleo="1.629" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">PLENERGY</div>
-    <div class="station-addr">Carretera Villaverde A Vallecas Km. 267 · 28031 Madrid (Madrid)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,379</strong></span>
-      <span>Diésel: <strong class="mono">1,629</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,379 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,100 €/L · Ahorras 5,00 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.371417,-3.642306" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.379" data-gasoleo="1.619" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">SIMON GRUP</div>
-    <div class="station-addr">Carretera Villaverde A Vallecas Km. 283 · 28000 Madrid (Madrid)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,379</strong></span>
-      <span>Diésel: <strong class="mono">1,619</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,379 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,100 €/L · Ahorras 5,00 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.373139,-3.638250" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.379" data-gasoleo="1.629" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">BALLENOIL</div>
-    <div class="station-addr">Calle Francisca Torres Catalan, 24 · 28032 Madrid (Madrid)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,379</strong></span>
-      <span>Diésel: <strong class="mono">1,629</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,379 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,100 €/L · Ahorras 5,00 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.406056,-3.590722" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.379" data-gasoleo="1.629" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">BALLENOIL</div>
-    <div class="station-addr">Avda. De La Democracia 62 · 28032 Madrid (Madrid)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,379</strong></span>
-      <span>Diésel: <strong class="mono">1,629</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,379 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,100 €/L · Ahorras 5,00 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.400500,-3.615333" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.379" data-gasoleo="1.629" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">BALLENOIL</div>
-    <div class="station-addr">Avda. Democracia, 41 · 28032 Madrid (Madrid)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,379</strong></span>
-      <span>Diésel: <strong class="mono">1,629</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,379 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,100 €/L · Ahorras 5,00 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.400500,-3.615833" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.379" data-gasoleo="1.629" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">BALLENOIL</div>
-    <div class="station-addr">Carretera Vicalvaro A Estacion De O`Donnell Km. 22 · 28032 Madrid (Madrid)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,379</strong></span>
-      <span>Diésel: <strong class="mono">1,629</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,379 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,100 €/L · Ahorras 5,00 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.405167,-3.590750" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.379" data-gasoleo="1.629" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">PLENERGY</div>
-    <div class="station-addr">Calle Calle De Ladera De Los Almendros, 34 · 28032 Madrid (Madrid)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,379</strong></span>
-      <span>Diésel: <strong class="mono">1,629</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,379 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,100 €/L · Ahorras 5,00 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.397778,-3.625500" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.379" data-gasoleo="1.629" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">PETROPRIX</div>
-    <div class="station-addr">Calle Herce, 41 · 28032 Madrid (Madrid)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,379</strong></span>
-      <span>Diésel: <strong class="mono">1,629</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,379 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,100 €/L · Ahorras 5,00 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=40.403472,-3.615639" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,349 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,122 €/L · Ahorras 6,10 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=40.385278,-3.745806" data-apple-href="https://maps.apple.com/?daddr=40.385278,-3.745806&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
 </article></div>
+    <div id="no-24h-msg" class="empty-filter-msg" hidden>No hay estaciones abiertas 24 horas con este carburante en Madrid. Pulsa de nuevo <strong>Solo 24h</strong> para ver todas las estaciones.</div>
   </section>
-  <section style="margin-top:32px;"><h2>Municipios cercanos en Madrid</h2><div class="search-results"><a class="muni-link" href="alcala-de-henares.html"><span>Alcalá De Henares</span><span class="mono" style="color:var(--cheap);">31 est.</span></a><a class="muni-link" href="alcorcon.html"><span>Alcorcón</span><span class="mono" style="color:var(--cheap);">30 est.</span></a><a class="muni-link" href="leganes.html"><span>Leganés</span><span class="mono" style="color:var(--cheap);">30 est.</span></a><a class="muni-link" href="torrejon-de-ardoz.html"><span>Torrejón De Ardoz</span><span class="mono" style="color:var(--cheap);">28 est.</span></a><a class="muni-link" href="getafe.html"><span>Getafe</span><span class="mono" style="color:var(--cheap);">25 est.</span></a><a class="muni-link" href="fuenlabrada.html"><span>Fuenlabrada</span><span class="mono" style="color:var(--cheap);">24 est.</span></a><a class="muni-link" href="alcobendas.html"><span>Alcobendas</span><span class="mono" style="color:var(--cheap);">23 est.</span></a><a class="muni-link" href="mostoles.html"><span>Móstoles</span><span class="mono" style="color:var(--cheap);">23 est.</span></a><a class="muni-link" href="valdemoro.html"><span>Valdemoro</span><span class="mono" style="color:var(--cheap);">18 est.</span></a><a class="muni-link" href="san-sebastian-de-los-reyes.html"><span>San Sebastián De Los Reyes</span><span class="mono" style="color:var(--cheap);">17 est.</span></a><a class="muni-link" href="rivas-vaciamadrid.html"><span>Rivas-Vaciamadrid</span><span class="mono" style="color:var(--cheap);">16 est.</span></a><a class="muni-link" href="parla.html"><span>Parla</span><span class="mono" style="color:var(--cheap);">15 est.</span></a></div></section>
+  <section id="local-summary-block" class="info-section" data-stats="{&quot;g95&quot;: {&quot;min&quot;: 1.299, &quot;max&quot;: 1.648, &quot;avg&quot;: 1.507, &quot;nac&quot;: 1.464}, &quot;gasoleo&quot;: {&quot;min&quot;: 1.559, &quot;max&quot;: 1.848, &quot;avg&quot;: 1.728, &quot;nac&quot;: 1.693}, &quot;g98&quot;: {&quot;min&quot;: 1.349, &quot;max&quot;: 1.779, &quot;avg&quot;: 1.682, &quot;nac&quot;: 1.661}, &quot;glp&quot;: {&quot;min&quot;: 0.889, &quot;max&quot;: 1.269, &quot;avg&quot;: 1.134, &quot;nac&quot;: 1.132}}">
+  <h2>Comparativa y ahorro en Madrid</h2>
+  <div class="info-grid">
+    <div class="info-card">
+      <h3>Frente a la media nacional</h3>
+      <div class="info-highlight mono" id="local-comp-val" style="color:var(--high);">+0,043 €/L</div>
+      <p id="local-comp-detail">Media local (1,507 €/L) frente a la media nacional (1,464 €/L): un 2,9% más cara.</p>
+    </div>
+    <div class="info-card">
+      <h3>Ahorro con depósito de <span class="js-litros-txt">50</span> L</h3>
+      <div class="info-highlight mono" id="local-save-val" style="color:var(--cheap);">8,25 €</div>
+      <p id="local-save-detail">En la estación más económica (1,299 €/L) ahorras 8,25 € vs la media nacional y hasta 17,45 € frente a la más cara local (1,648 €/L).</p>
+    </div>
+    <div class="info-card">
+      <h3>Estaciones abiertas 24 horas</h3>
+      <div class="info-highlight mono">147 de 227</div>
+      <p>De 227 estaciones registradas en Madrid. Más barata 24h: ALCAMPO (1,299 €/L).</p>
+    </div>
+  </div>
+  <h2 style="margin-top:26px;">Preguntas frecuentes en Madrid</h2>
+  <div class="faq-grid">
+    <article class="faq-card"><h3>¿Cuál es la gasolinera más barata en Madrid hoy?</h3><p>Según el boletín oficial del MITERD (06/12/2026 7:37:29), la estación más barata de Madrid es ALCAMPO, ubicada en Calle Jose Paulete, (Madrid), con Gasolina 95 E5 a 1,299 €/L y horario L-D: 24H.</p></article>
+    <article class="faq-card"><h3>¿Cuánto se ahorra al llenar un depósito de 50 litros en Madrid frente a la media nacional?</h3><p>Repostando Gasolina 95 E5 en la estación más económica de Madrid (1,299 €/L frente a la media nacional de 1,464 €/L), ahorras 8,25 € en un depósito de 50 litros. Entre la estación más barata y la más cara de la zona (1,648 €/L) la diferencia alcanza 17,45 €.</p></article>
+    <article class="faq-card"><h3>¿Cuántas gasolineras 24 horas hay en Madrid?</h3><p>En Madrid hay 147 estaciones de servicio abiertas 24 horas de un total de 227 gasolineras activas. La opción 24h más económica es ALCAMPO (Calle Jose Paulete,) a 1,299 €/L en Gasolina 95 E5.</p></article>
+  </div>
+</section>
+  <section style="margin-top:32px;"><h2>Municipios cercanos en Madrid</h2><div class="search-results"><a class="muni-link" href="alcala-de-henares.html"><span>Alcalá De Henares</span><span class="mono" style="color:var(--cheap);">31 est.</span></a><a class="muni-link" href="alcorcon.html"><span>Alcorcón</span><span class="mono" style="color:var(--cheap);">30 est.</span></a><a class="muni-link" href="leganes.html"><span>Leganés</span><span class="mono" style="color:var(--cheap);">30 est.</span></a><a class="muni-link" href="torrejon-de-ardoz.html"><span>Torrejón De Ardoz</span><span class="mono" style="color:var(--cheap);">28 est.</span></a><a class="muni-link" href="getafe.html"><span>Getafe</span><span class="mono" style="color:var(--cheap);">26 est.</span></a><a class="muni-link" href="fuenlabrada.html"><span>Fuenlabrada</span><span class="mono" style="color:var(--cheap);">24 est.</span></a><a class="muni-link" href="alcobendas.html"><span>Alcobendas</span><span class="mono" style="color:var(--cheap);">23 est.</span></a><a class="muni-link" href="mostoles.html"><span>Móstoles</span><span class="mono" style="color:var(--cheap);">23 est.</span></a><a class="muni-link" href="valdemoro.html"><span>Valdemoro</span><span class="mono" style="color:var(--cheap);">18 est.</span></a><a class="muni-link" href="san-sebastian-de-los-reyes.html"><span>San Sebastián De Los Reyes</span><span class="mono" style="color:var(--cheap);">17 est.</span></a><a class="muni-link" href="rivas-vaciamadrid.html"><span>Rivas-Vaciamadrid</span><span class="mono" style="color:var(--cheap);">16 est.</span></a><a class="muni-link" href="parla.html"><span>Parla</span><span class="mono" style="color:var(--cheap);">15 est.</span></a></div></section>
 </main>
-<footer><div class="wrap">GasolineraHoy · Datos oficiales MITECO (02/12/2026 9:03:08). <a href="../index.html">Buscador nacional</a><div class="gh-footer-links" style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:10px;"><a href="../aviso-legal.html">Aviso Legal</a><a href="../privacidad.html">Privacidad</a><a href="../cookies.html">Cookies</a><a href="../contacto.html">Contacto</a></div></div></footer>
-<div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos cookies técnicas y de analítica/AdSense para mejorar tu experiencia. <a href="../cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
-<script src="../assets/app.js?v=20261203v3"></script>
+<footer><div class="wrap">GasolineraHoy España · Fuente oficial: Ministerio para la Transición Ecológica y el Reto Demográfico (MITERD, 06/12/2026 7:37:29).<div class="gh-footer-links"><a href="../sobre-nosotros.html">Sobre nosotros</a><a href="../contacto.html">Contacto</a><a href="../aviso-legal.html">Aviso Legal</a><a href="../privacidad.html">Privacidad</a><a href="../cookies.html">Cookies</a></div></div></footer>
+<div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos almacenamiento local técnico y cookies publicitarias de terceros (Google AdSense) si las aceptas. <a href="../cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
+<script src="../assets/app.js?v=20261206v1"></script>
 </body></html>

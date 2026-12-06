@@ -4,20 +4,20 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Gasolineras baratas en Barcelona (Barcelona) hoy</title>
-  <meta name="description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Barcelona. Direcciones, horarios, comparativa provincial y ruta en Google Maps.">
+  <meta name="description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Barcelona. Direcciones, horarios, comparativa provincial y ruta directa GPS.">
   <link rel="canonical" href="https://gasolinashoy.com/municipio/barcelona.html">
   <meta property="og:locale" content="es_ES">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Gasolineras baratas en Barcelona (Barcelona) hoy">
-  <meta property="og:description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Barcelona. Direcciones, horarios, comparativa provincial y ruta en Google Maps.">
+  <meta property="og:description" content="Encuentra la gasolina 95 y gasóleo A más baratos hoy en Barcelona. Direcciones, horarios, comparativa provincial y ruta directa GPS.">
   <meta property="og:url" content="https://gasolinashoy.com/municipio/barcelona.html">
   <meta property="og:site_name" content="GasolineraHoy España">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/style.css?v=20261203v3">
+  <link rel="stylesheet" href="../assets/style.css?v=20261206v1">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://gasolinashoy.com/"}, {"@type": "ListItem", "position": 2, "name": "Barcelona", "item": "https://gasolinashoy.com/provincia/barcelona.html"}, {"@type": "ListItem", "position": 3, "name": "Barcelona", "item": "https://gasolinashoy.com/municipio/barcelona.html"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuál es la gasolinera más barata en Barcelona hoy?", "acceptedAnswer": {"@type": "Answer", "text": "Según el último boletín oficial (02/12/2026 9:03:08), la estación más económica de Barcelona es GALP en Passeig Zona Franca, 81."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuál es la gasolinera más barata en Barcelona hoy?", "acceptedAnswer": {"@type": "Answer", "text": "Según el boletín oficial del MITERD (06/12/2026 7:37:29), la estación más barata de Barcelona es GALP, ubicada en Passeig Zona Franca, 81 (Barcelona), con Gasolina 95 E5 a 1,269 €/L y horario L-V: 06:00-21:00."}}, {"@type": "Question", "name": "¿Cuánto se ahorra al llenar un depósito de 50 litros en Barcelona frente a la media nacional?", "acceptedAnswer": {"@type": "Answer", "text": "Repostando Gasolina 95 E5 en la estación más económica de Barcelona (1,269 €/L frente a la media nacional de 1,464 €/L), ahorras 9,75 € en un depósito de 50 litros. Entre la estación más barata y la más cara de la zona (1,669 €/L) la diferencia alcanza 20,00 €."}}, {"@type": "Question", "name": "¿Cuántas gasolineras 24 horas hay en Barcelona?", "acceptedAnswer": {"@type": "Answer", "text": "En Barcelona hay 45 estaciones de servicio abiertas 24 horas de un total de 74 gasolineras activas. La opción 24h más económica es SHELL (Carrer Pere Iv, 544) a 1,294 €/L en Gasolina 95 E5."}}]}</script>
 
 </head>
 <body>
@@ -39,13 +39,14 @@
   <nav class="breadcrumbs"><a href="../index.html">España</a> / <a href="../provincia/barcelona.html">Barcelona</a> / <span>Barcelona</span></nav>
   <section class="hero" style="padding-top:12px;">
     <h1>Gasolineras más baratas en Barcelona</h1>
-    <p class="lead">Comparativa en tiempo real frente a la media de Barcelona (02/12/2026 9:03:08).</p>
-    <div id="media-ref" data-g95="1.447" data-gasoleo="1.661" data-g98="1.675" data-glp="1.147"></div>
+    <p class="lead">Comparativa en tiempo real frente a la media de Barcelona (06/12/2026 7:37:29).</p>
+    <div id="media-ref" data-g95="1.439" data-gasoleo="1.646" data-g98="1.667" data-glp="1.146"></div>
   <div class="fuel-tabs" role="tablist" aria-label="Seleccionar carburante">
     <button type="button" class="fuel-btn active" data-fuel="g95">Gasolina 95 E5</button>
     <button type="button" class="fuel-btn" data-fuel="gasoleo">Gasóleo A</button>
     <button type="button" class="fuel-btn" data-fuel="g98">Gasolina 98 E5</button>
     <button type="button" class="fuel-btn" data-fuel="glp">GLP (Autogás)</button>
+    <button type="button" id="filter-24h" class="filter-24h-btn" aria-pressed="false">🕒 Solo 24h</button>
   </div>
   <div class="controls-panel" style="grid-template-columns: 1fr; max-width:340px;">
     
@@ -55,15 +56,15 @@
     </div>
   </div>
     <div class="kpi-strip">
-      <div class="kpi"><div class="lbl">Media Barcelona</div><div class="val mono" id="kpi-media-val">1,447 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media Barcelona</div><div class="val mono" id="kpi-media-val">1,439 €/L</div></div>
       <div class="kpi"><div class="lbl">Estaciones en Barcelona</div><div class="val mono">74</div></div>
-      <div class="kpi"><div class="lbl">Media nacional 95</div><div class="val mono">1,475 €/L</div></div>
-      <div class="kpi"><div class="lbl">Media nacional Diésel</div><div class="val mono">1,707 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media nacional 95</div><div class="val mono">1,464 €/L</div></div>
+      <div class="kpi"><div class="lbl">Media nacional Diésel</div><div class="val mono">1,693 €/L</div></div>
     </div>
   </section>
   <section style="margin-top:20px;">
     <h2>Estaciones ordenadas por precio</h2>
-    <div class="stations-list"><article class="station-card" data-g95="1.269" data-gasoleo="1.539" data-g98="0.000" data-glp="0.000">
+    <div class="stations-list"><article class="station-card" data-ideess="2779" data-24h="0" data-g95="1.269" data-gasoleo="1.539" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">GALP</div>
     <div class="station-addr">Passeig Zona Franca, 81 · 08038 Barcelona (Barcelona)</div>
@@ -76,10 +77,90 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,269 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,178 €/L · Ahorras 8,90 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.355222,2.141861" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,170 €/L · Ahorras 8,50 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.355222,2.141861" data-apple-href="https://maps.apple.com/?daddr=41.355222,2.141861&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.299" data-gasoleo="1.549" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="13490" data-24h="1" data-g95="1.294" data-gasoleo="1.584" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">SHELL</div>
+    <div class="station-addr">Carrer Pere Iv, 544 · 08019 Barcelona (Barcelona)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,294</strong></span>
+      <span>Diésel: <strong class="mono">1,584</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,294 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,145 €/L · Ahorras 7,25 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.418083,2.209639" data-apple-href="https://maps.apple.com/?daddr=41.418083,2.209639&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="2455" data-24h="1" data-g95="1.297" data-gasoleo="1.587" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">BALLENOIL</div>
+    <div class="station-addr">Calle Clot, 2 · 08018 Barcelona (Barcelona)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,297</strong></span>
+      <span>Diésel: <strong class="mono">1,587</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,297 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,142 €/L · Ahorras 7,10 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.405833,2.187306" data-apple-href="https://maps.apple.com/?daddr=41.405833,2.187306&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="1783" data-24h="1" data-g95="1.297" data-gasoleo="1.587" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">BALLENOIL</div>
+    <div class="station-addr">Calle Lope De Vega, 125/139 · 08018 Barcelona (Barcelona)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,297</strong></span>
+      <span>Diésel: <strong class="mono">1,587</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,297 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,142 €/L · Ahorras 7,10 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.405917,2.201306" data-apple-href="https://maps.apple.com/?daddr=41.405917,2.201306&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="13775" data-24h="1" data-g95="1.297" data-gasoleo="1.587" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">PETROPRIX</div>
+    <div class="station-addr">Calle Badajoz, 108 · 08001 Barcelona (Barcelona)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,297</strong></span>
+      <span>Diésel: <strong class="mono">1,587</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,297 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,142 €/L · Ahorras 7,10 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.400083,2.193778" data-apple-href="https://maps.apple.com/?daddr=41.400083,2.193778&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="1633" data-24h="1" data-g95="1.298" data-gasoleo="1.587" data-g98="1.675" data-glp="0.000">
+  <div>
+    <div class="station-brand">EVOLUTION</div>
+    <div class="station-addr">Calle Pere Iv, 79 · 08018 Barcelona (Barcelona)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,298</strong></span>
+      <span>Diésel: <strong class="mono">1,587</strong></span>
+      <span>98: <strong class="mono">1,675</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,298 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,141 €/L · Ahorras 7,05 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.397389,2.193083" data-apple-href="https://maps.apple.com/?daddr=41.397389,2.193083&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="13016" data-24h="1" data-g95="1.299" data-gasoleo="1.549" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">TAMOIL</div>
     <div class="station-addr">Calle Tucuman, 2 · 08030 Barcelona (Barcelona)</div>
@@ -92,10 +173,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,299 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,148 €/L · Ahorras 7,40 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.445139,2.199694" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,140 €/L · Ahorras 7,00 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.445139,2.199694" data-apple-href="https://maps.apple.com/?daddr=41.445139,2.199694&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.309" data-gasoleo="1.549" data-g98="1.699" data-glp="0.969">
+</article><article class="station-card" data-ideess="2873" data-24h="1" data-g95="1.309" data-gasoleo="1.549" data-g98="1.699" data-glp="0.969">
   <div>
     <div class="station-brand">NUROIL</div>
     <div class="station-addr">Carretera C-17 Km. 0,500 · 08033 Barcelona (Barcelona)</div>
@@ -108,26 +189,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,309 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,138 €/L · Ahorras 6,90 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.458500,2.186944" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,130 €/L · Ahorras 6,50 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.458500,2.186944" data-apple-href="https://maps.apple.com/?daddr=41.458500,2.186944&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.319" data-gasoleo="1.588" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">SHELL</div>
-    <div class="station-addr">Carrer Pere Iv, 544 · 08019 Barcelona (Barcelona)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,319</strong></span>
-      <span>Diésel: <strong class="mono">1,588</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,319 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,128 €/L · Ahorras 6,40 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.418083,2.209639" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.328" data-gasoleo="1.618" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="1863" data-24h="1" data-g95="1.328" data-gasoleo="1.618" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">B-OIL</div>
     <div class="station-addr">Calle Bac De Roda, 130 · 08018 Barcelona (Barcelona)</div>
@@ -140,58 +205,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,328 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,119 €/L · Ahorras 5,95 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.409500,2.201694" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,111 €/L · Ahorras 5,55 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.409500,2.201694" data-apple-href="https://maps.apple.com/?daddr=41.409500,2.201694&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.329" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">BALLENOIL</div>
-    <div class="station-addr">Calle Lope De Vega, 125/139 · 08018 Barcelona (Barcelona)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,329</strong></span>
-      <span>Diésel: <strong class="mono">1,599</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,329 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,118 €/L · Ahorras 5,90 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.405917,2.201306" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.329" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">BALLENOIL</div>
-    <div class="station-addr">Calle Clot, 2 · 08018 Barcelona (Barcelona)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,329</strong></span>
-      <span>Diésel: <strong class="mono">1,599</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,329 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,118 €/L · Ahorras 5,90 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.405833,2.187306" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.329" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
-  <div>
-    <div class="station-brand">PETROPRIX</div>
-    <div class="station-addr">Calle Badajoz, 108 · 08001 Barcelona (Barcelona)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,329</strong></span>
-      <span>Diésel: <strong class="mono">1,599</strong></span>
-      <span>98: <strong class="mono">—</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,329 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,118 €/L · Ahorras 5,90 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.400083,2.193778" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.329" data-gasoleo="1.599" data-g98="1.499" data-glp="0.000">
+</article><article class="station-card" data-ideess="3006" data-24h="1" data-g95="1.329" data-gasoleo="1.599" data-g98="1.499" data-glp="0.000">
   <div>
     <div class="station-brand">TAMOIL</div>
     <div class="station-addr">Calle Pujades, 309 · 08019 Barcelona (Barcelona)</div>
@@ -204,58 +221,26 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,329 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,118 €/L · Ahorras 5,90 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.406694,2.207028" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,110 €/L · Ahorras 5,50 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.406694,2.207028" data-apple-href="https://maps.apple.com/?daddr=41.406694,2.207028&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.338" data-gasoleo="1.627" data-g98="1.735" data-glp="0.000">
+</article><article class="station-card" data-ideess="2848" data-24h="0" data-g95="1.369" data-gasoleo="1.769" data-g98="1.509" data-glp="0.999">
   <div>
-    <div class="station-brand">EVOLUTION</div>
-    <div class="station-addr">Calle Pere Iv, 79 · 08018 Barcelona (Barcelona)</div>
+    <div class="station-brand">SHELL</div>
+    <div class="station-addr">Calle A Zona Franca, 3 · 08004 Barcelona (Barcelona)</div>
     <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,338</strong></span>
-      <span>Diésel: <strong class="mono">1,627</strong></span>
-      <span>98: <strong class="mono">1,735</strong></span>
+      <span>Horario: L-S: 05:00-23:00</span>
+      <span>95: <strong class="mono">1,369</strong></span>
+      <span>Diésel: <strong class="mono">1,769</strong></span>
+      <span>98: <strong class="mono">1,509</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,338 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,109 €/L · Ahorras 5,45 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.397389,2.193083" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,369 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,070 €/L · Ahorras 3,50 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.323750,2.132611" data-apple-href="https://maps.apple.com/?daddr=41.323750,2.132611&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.354" data-gasoleo="1.588" data-g98="1.725" data-glp="0.998">
-  <div>
-    <div class="station-brand">MEROIL</div>
-    <div class="station-addr">Avenida Meridiana, 666 · 08033 Barcelona (Barcelona)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,354</strong></span>
-      <span>Diésel: <strong class="mono">1,588</strong></span>
-      <span>98: <strong class="mono">1,725</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,354 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,093 €/L · Ahorras 4,65 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.448000,2.188278" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.359" data-gasoleo="1.789" data-g98="1.529" data-glp="0.998">
-  <div>
-    <div class="station-brand">NIEVES</div>
-    <div class="station-addr">Calle Lletra B De La Zona Franca, 13 · 08040 Barcelona (Barcelona)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,359</strong></span>
-      <span>Diésel: <strong class="mono">1,789</strong></span>
-      <span>98: <strong class="mono">1,529</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,359 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,088 €/L · Ahorras 4,40 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.331472,2.135417" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.398" data-gasoleo="0.000" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="13029" data-24h="1" data-g95="1.398" data-gasoleo="0.000" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">PREMIUM ENERGY LA SAGRERA</div>
     <div class="station-addr">Calle Santander, 50 · 08020 Barcelona (Barcelona)</div>
@@ -268,58 +253,42 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,398 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,049 €/L · Ahorras 2,45 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.427806,2.202694" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,041 €/L · Ahorras 2,05 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.427806,2.202694" data-apple-href="https://maps.apple.com/?daddr=41.427806,2.202694&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.399" data-gasoleo="1.799" data-g98="1.539" data-glp="0.999">
-  <div>
-    <div class="station-brand">SHELL</div>
-    <div class="station-addr">Calle A Zona Franca, 3 · 08004 Barcelona (Barcelona)</div>
-    <div class="station-meta">
-      <span>Horario: L-S: 05:00-23:00</span>
-      <span>95: <strong class="mono">1,399</strong></span>
-      <span>Diésel: <strong class="mono">1,799</strong></span>
-      <span>98: <strong class="mono">1,539</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,399 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,048 €/L · Ahorras 2,40 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.323750,2.132611" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.399" data-gasoleo="1.599" data-g98="1.499" data-glp="0.000">
+</article><article class="station-card" data-ideess="14762" data-24h="1" data-g95="1.399" data-gasoleo="1.558" data-g98="1.499" data-glp="0.000">
   <div>
     <div class="station-brand">GM FUEL STATIONS</div>
     <div class="station-addr">Carrer 29 De La Zona Franca, 62 · 08040 Barcelona (Barcelona)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
       <span>95: <strong class="mono">1,399</strong></span>
-      <span>Diésel: <strong class="mono">1,599</strong></span>
+      <span>Diésel: <strong class="mono">1,558</strong></span>
       <span>98: <strong class="mono">1,499</strong></span>
     </div>
   </div>
   <div class="price-box">
     <div class="price-val mono">1,399 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,048 €/L · Ahorras 2,40 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.336194,2.130472" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,040 €/L · Ahorras 2,00 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.336194,2.130472" data-apple-href="https://maps.apple.com/?daddr=41.336194,2.130472&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.399" data-gasoleo="1.639" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="2881" data-24h="1" data-g95="1.399" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">BALLENOIL</div>
     <div class="station-addr">Calle Craywinkel, 1 · 08022 Barcelona (Barcelona)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
       <span>95: <strong class="mono">1,399</strong></span>
-      <span>Diésel: <strong class="mono">1,639</strong></span>
+      <span>Diésel: <strong class="mono">1,599</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
     <div class="price-val mono">1,399 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,048 €/L · Ahorras 2,40 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.412222,2.139861" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,040 €/L · Ahorras 2,00 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.412222,2.139861" data-apple-href="https://maps.apple.com/?daddr=41.412222,2.139861&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.399" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="13013" data-24h="1" data-g95="1.399" data-gasoleo="1.599" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">BALLENOIL</div>
     <div class="station-addr">Calle Ciudad De Asunción, 12 · 08030 Barcelona (Barcelona)</div>
@@ -332,10 +301,10 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,399 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,048 €/L · Ahorras 2,40 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.437361,2.200972" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,040 €/L · Ahorras 2,00 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.437361,2.200972" data-apple-href="https://maps.apple.com/?daddr=41.437361,2.200972&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.409" data-gasoleo="1.579" data-g98="1.619" data-glp="0.000">
+</article><article class="station-card" data-ideess="1993" data-24h="1" data-g95="1.409" data-gasoleo="1.579" data-g98="1.619" data-glp="0.000">
   <div>
     <div class="station-brand">PETROMIRALLES</div>
     <div class="station-addr">Calle Port De Haifa, S/N · 08039 Barcelona (Barcelona)</div>
@@ -348,10 +317,26 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,409 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,038 €/L · Ahorras 1,90 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.328472,2.155917" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,030 €/L · Ahorras 1,50 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.328472,2.155917" data-apple-href="https://maps.apple.com/?daddr=41.328472,2.155917&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.419" data-gasoleo="1.689" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="11988" data-24h="0" data-g95="1.409" data-gasoleo="1.629" data-g98="1.459" data-glp="0.000">
+  <div>
+    <div class="station-brand">PETROZAL</div>
+    <div class="station-addr">Passatge Moçambic, 2 · 08040 Barcelona (Barcelona)</div>
+    <div class="station-meta">
+      <span>Horario: L-V: 06:00-20:00</span>
+      <span>95: <strong class="mono">1,409</strong></span>
+      <span>Diésel: <strong class="mono">1,629</strong></span>
+      <span>98: <strong class="mono">1,459</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,409 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,030 €/L · Ahorras 1,50 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=0.000000,0.000000" data-apple-href="https://maps.apple.com/?daddr=0.000000,0.000000&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="1634" data-24h="1" data-g95="1.419" data-gasoleo="1.689" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">GALP</div>
     <div class="station-addr">Calle Bac De Roda, 66 · 08018 Barcelona (Barcelona)</div>
@@ -364,138 +349,186 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,419 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,028 €/L · Ahorras 1,40 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.406083,2.206167" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,020 €/L · Ahorras 1,00 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.406083,2.206167" data-apple-href="https://maps.apple.com/?daddr=41.406083,2.206167&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.427" data-gasoleo="1.584" data-g98="1.525" data-glp="0.000">
+</article><article class="station-card" data-ideess="14199" data-24h="1" data-g95="1.427" data-gasoleo="1.558" data-g98="1.505" data-glp="0.000">
   <div>
     <div class="station-brand">CONFORT AUTO</div>
     <div class="station-addr">Carrer Numero Tres, 50 · 08004 Barcelona (Barcelona)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
       <span>95: <strong class="mono">1,427</strong></span>
-      <span>Diésel: <strong class="mono">1,584</strong></span>
-      <span>98: <strong class="mono">1,525</strong></span>
+      <span>Diésel: <strong class="mono">1,558</strong></span>
+      <span>98: <strong class="mono">1,505</strong></span>
     </div>
   </div>
   <div class="price-box">
     <div class="price-val mono">1,427 €/L</div>
-    <div><span class="badge badge-cheap diff-badge">-0,020 €/L · Ahorras 1,00 €</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.337250,2.127861" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-cheap diff-badge">-0,012 €/L · Ahorras 0,60 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.337250,2.127861" data-apple-href="https://maps.apple.com/?daddr=41.337250,2.127861&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.459" data-gasoleo="1.649" data-g98="1.699" data-glp="0.998">
+</article><article class="station-card" data-ideess="12192" data-24h="1" data-g95="1.428" data-gasoleo="1.618" data-g98="1.714" data-glp="0.979">
+  <div>
+    <div class="station-brand">MEROIL</div>
+    <div class="station-addr">Avenida Meridiana, 666 · 08033 Barcelona (Barcelona)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,428</strong></span>
+      <span>Diésel: <strong class="mono">1,618</strong></span>
+      <span>98: <strong class="mono">1,714</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,428 €/L</div>
+    <div><span class="badge badge-cheap diff-badge">-0,011 €/L · Ahorras 0,55 €</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.448000,2.188278" data-apple-href="https://maps.apple.com/?daddr=41.448000,2.188278&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="3037" data-24h="1" data-g95="1.449" data-gasoleo="1.625" data-g98="1.649" data-glp="0.998">
   <div>
     <div class="station-brand">MEROIL</div>
     <div class="station-addr">Carretera L&#x27;Arrabassada Km. 5 · 08035 Barcelona (Barcelona)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,449</strong></span>
+      <span>Diésel: <strong class="mono">1,625</strong></span>
+      <span>98: <strong class="mono">1,649</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,449 €/L</div>
+    <div><span class="badge badge-mid diff-badge">+0,010 €/L vs media</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.430306,2.128889" data-apple-href="https://maps.apple.com/?daddr=41.430306,2.128889&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="12128" data-24h="1" data-g95="1.459" data-gasoleo="1.769" data-g98="1.529" data-glp="0.998">
+  <div>
+    <div class="station-brand">NIEVES</div>
+    <div class="station-addr">Calle Lletra B De La Zona Franca, 13 · 08040 Barcelona (Barcelona)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
       <span>95: <strong class="mono">1,459</strong></span>
-      <span>Diésel: <strong class="mono">1,649</strong></span>
-      <span>98: <strong class="mono">1,699</strong></span>
+      <span>Diésel: <strong class="mono">1,769</strong></span>
+      <span>98: <strong class="mono">1,529</strong></span>
     </div>
   </div>
   <div class="price-box">
     <div class="price-val mono">1,459 €/L</div>
-    <div><span class="badge badge-mid diff-badge">+0,012 €/L vs media</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.430306,2.128889" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-mid diff-badge">+0,020 €/L vs media</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.331472,2.135417" data-apple-href="https://maps.apple.com/?daddr=41.331472,2.135417&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.469" data-gasoleo="1.719" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="13728" data-24h="1" data-g95="1.459" data-gasoleo="1.699" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">GARDENOIL</div>
     <div class="station-addr">Calle Eduardo Conde, 11 · 08034 Barcelona (Barcelona)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,469</strong></span>
-      <span>Diésel: <strong class="mono">1,719</strong></span>
+      <span>95: <strong class="mono">1,459</strong></span>
+      <span>Diésel: <strong class="mono">1,699</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,469 €/L</div>
-    <div><span class="badge badge-mid diff-badge">+0,022 €/L vs media</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.392278,2.121611" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,459 €/L</div>
+    <div><span class="badge badge-mid diff-badge">+0,020 €/L vs media</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.392278,2.121611" data-apple-href="https://maps.apple.com/?daddr=41.392278,2.121611&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.499" data-gasoleo="1.659" data-g98="1.549" data-glp="0.000">
-  <div>
-    <div class="station-brand">PETROZAL</div>
-    <div class="station-addr">Passatge Moçambic, 2 · 08040 Barcelona (Barcelona)</div>
-    <div class="station-meta">
-      <span>Horario: L-V: 06:00-20:00</span>
-      <span>95: <strong class="mono">1,499</strong></span>
-      <span>Diésel: <strong class="mono">1,659</strong></span>
-      <span>98: <strong class="mono">1,549</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,499 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,052 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=0.000000,0.000000" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.529" data-gasoleo="1.689" data-g98="1.679" data-glp="0.000">
+</article><article class="station-card" data-ideess="3031" data-24h="0" data-g95="1.499" data-gasoleo="1.649" data-g98="1.649" data-glp="0.000">
   <div>
     <div class="station-brand">GALP</div>
     <div class="station-addr">Paseo Pº Valle De Hebrón, 72 · 08023 Barcelona (Barcelona)</div>
     <div class="station-meta">
       <span>Horario: L-D: 06:00-22:00</span>
-      <span>95: <strong class="mono">1,529</strong></span>
-      <span>Diésel: <strong class="mono">1,689</strong></span>
-      <span>98: <strong class="mono">1,679</strong></span>
+      <span>95: <strong class="mono">1,499</strong></span>
+      <span>Diésel: <strong class="mono">1,649</strong></span>
+      <span>98: <strong class="mono">1,649</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,529 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,082 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.419611,2.140083" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,499 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,060 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.419611,2.140083" data-apple-href="https://maps.apple.com/?daddr=41.419611,2.140083&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.539" data-gasoleo="1.704" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="2091" data-24h="0" data-g95="1.529" data-gasoleo="1.694" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">GALP</div>
     <div class="station-addr">Calle Calle Y Puerto Autonomo, S/N · 08004 Barcelona (Barcelona)</div>
     <div class="station-meta">
       <span>Horario: L-V: 06:00-22:00</span>
-      <span>95: <strong class="mono">1,539</strong></span>
-      <span>Diésel: <strong class="mono">1,704</strong></span>
+      <span>95: <strong class="mono">1,529</strong></span>
+      <span>Diésel: <strong class="mono">1,694</strong></span>
       <span>98: <strong class="mono">—</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,539 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,092 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.327806,2.142667" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,529 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,090 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.327806,2.142667" data-apple-href="https://maps.apple.com/?daddr=41.327806,2.142667&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.549" data-gasoleo="1.719" data-g98="1.669" data-glp="0.000">
+</article><article class="station-card" data-ideess="1840" data-24h="1" data-g95="1.539" data-gasoleo="1.719" data-g98="1.659" data-glp="0.000">
   <div>
     <div class="station-brand">GALP</div>
     <div class="station-addr">Avinguda Del Paralelo, 132 · 08015 Barcelona (Barcelona)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,549</strong></span>
+      <span>95: <strong class="mono">1,539</strong></span>
       <span>Diésel: <strong class="mono">1,719</strong></span>
-      <span>98: <strong class="mono">1,669</strong></span>
+      <span>98: <strong class="mono">1,659</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,549 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,102 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.375278,2.160556" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,539 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,100 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.375278,2.160556" data-apple-href="https://maps.apple.com/?daddr=41.375278,2.160556&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.579" data-gasoleo="1.744" data-g98="1.719" data-glp="1.129">
+</article><article class="station-card" data-ideess="8393" data-24h="1" data-g95="1.565" data-gasoleo="1.679" data-g98="1.705" data-glp="0.000">
+  <div>
+    <div class="station-brand">SHELL</div>
+    <div class="station-addr">Calle Iradier, S/N · 08017 Barcelona (Barcelona)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 24H</span>
+      <span>95: <strong class="mono">1,565</strong></span>
+      <span>Diésel: <strong class="mono">1,679</strong></span>
+      <span>98: <strong class="mono">1,705</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,565 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,126 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.407167,2.122361" data-apple-href="https://maps.apple.com/?daddr=41.407167,2.122361&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="3003" data-24h="1" data-g95="1.569" data-gasoleo="1.734" data-g98="1.709" data-glp="1.129">
   <div>
     <div class="station-brand">GALP</div>
     <div class="station-addr">Pº De La Zona Franca, 221-239 · 08004 Barcelona (Barcelona)</div>
     <div class="station-meta">
       <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,579</strong></span>
-      <span>Diésel: <strong class="mono">1,744</strong></span>
-      <span>98: <strong class="mono">1,719</strong></span>
+      <span>95: <strong class="mono">1,569</strong></span>
+      <span>Diésel: <strong class="mono">1,734</strong></span>
+      <span>98: <strong class="mono">1,709</strong></span>
     </div>
   </div>
   <div class="price-box">
-    <div class="price-val mono">1,579 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,132 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.362972,2.136454" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div class="price-val mono">1,569 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,130 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.362972,2.136454" data-apple-href="https://maps.apple.com/?daddr=41.362972,2.136454&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
-</article><article class="station-card" data-g95="1.588" data-gasoleo="1.698" data-g98="0.000" data-glp="0.000">
+</article><article class="station-card" data-ideess="3027" data-24h="0" data-g95="1.584" data-gasoleo="1.749" data-g98="0.000" data-glp="0.000">
+  <div>
+    <div class="station-brand">GALP</div>
+    <div class="station-addr">C/ Rambla Volart, 2 - Passeig Maragall · 08026 Barcelona (Barcelona)</div>
+    <div class="station-meta">
+      <span>Horario: L-D: 06:00-22:00</span>
+      <span>95: <strong class="mono">1,584</strong></span>
+      <span>Diésel: <strong class="mono">1,749</strong></span>
+      <span>98: <strong class="mono">—</strong></span>
+    </div>
+  </div>
+  <div class="price-box">
+    <div class="price-val mono">1,584 €/L</div>
+    <div><span class="badge badge-high diff-badge">+0,145 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.415833,2.180232" data-apple-href="https://maps.apple.com/?daddr=41.415833,2.180232&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+  </div>
+</article><article class="station-card" data-ideess="11215" data-24h="0" data-g95="1.588" data-gasoleo="1.698" data-g98="0.000" data-glp="0.000">
   <div>
     <div class="station-brand">GARATGE HORTA</div>
     <div class="station-addr">Plaza Eivissa, 12 · 08032 Barcelona (Barcelona)</div>
@@ -508,46 +541,41 @@
   </div>
   <div class="price-box">
     <div class="price-val mono">1,588 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,141 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.430861,2.160583" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.589" data-gasoleo="1.689" data-g98="1.729" data-glp="0.000">
-  <div>
-    <div class="station-brand">SHELL</div>
-    <div class="station-addr">Calle Iradier, S/N · 08017 Barcelona (Barcelona)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 24H</span>
-      <span>95: <strong class="mono">1,589</strong></span>
-      <span>Diésel: <strong class="mono">1,689</strong></span>
-      <span>98: <strong class="mono">1,729</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,589 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,142 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.407167,2.122361" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
-  </div>
-</article><article class="station-card" data-g95="1.589" data-gasoleo="1.765" data-g98="1.699" data-glp="0.000">
-  <div>
-    <div class="station-brand">REPSOL</div>
-    <div class="station-addr">Calle Legalitat, 59 · 08024 Barcelona (Barcelona)</div>
-    <div class="station-meta">
-      <span>Horario: L-D: 06:00-22:00</span>
-      <span>95: <strong class="mono">1,589</strong></span>
-      <span>Diésel: <strong class="mono">1,765</strong></span>
-      <span>98: <strong class="mono">1,699</strong></span>
-    </div>
-  </div>
-  <div class="price-box">
-    <div class="price-val mono">1,589 €/L</div>
-    <div><span class="badge badge-high diff-badge">+0,142 €/L</span></div>
-    <a class="btn-maps" href="https://www.google.com/maps/search/?api=1&query=41.408722,2.161778" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
+    <div><span class="badge badge-high diff-badge">+0,149 €/L</span></div>
+    <a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=41.430861,2.160583" data-apple-href="https://maps.apple.com/?daddr=41.430861,2.160583&dirflg=d" target="_blank" rel="noopener noreferrer">Cómo llegar (Maps)</a>
   </div>
 </article></div>
+    <div id="no-24h-msg" class="empty-filter-msg" hidden>No hay estaciones abiertas 24 horas con este carburante en Barcelona. Pulsa de nuevo <strong>Solo 24h</strong> para ver todas las estaciones.</div>
   </section>
-  <section style="margin-top:32px;"><h2>Municipios cercanos en Barcelona</h2><div class="search-results"><a class="muni-link" href="terrassa.html"><span>Terrassa</span><span class="mono" style="color:var(--cheap);">35 est.</span></a><a class="muni-link" href="hospitalet-de-llobregat-l.html"><span>Hospitalet De Llobregat (L&#x27;)</span><span class="mono" style="color:var(--cheap);">28 est.</span></a><a class="muni-link" href="sabadell.html"><span>Sabadell</span><span class="mono" style="color:var(--cheap);">23 est.</span></a><a class="muni-link" href="badalona.html"><span>Badalona</span><span class="mono" style="color:var(--cheap);">17 est.</span></a><a class="muni-link" href="manresa.html"><span>Manresa</span><span class="mono" style="color:var(--cheap);">16 est.</span></a><a class="muni-link" href="mataro.html"><span>Mataró</span><span class="mono" style="color:var(--cheap);">16 est.</span></a><a class="muni-link" href="granollers.html"><span>Granollers</span><span class="mono" style="color:var(--cheap);">14 est.</span></a><a class="muni-link" href="vic.html"><span>Vic</span><span class="mono" style="color:var(--cheap);">14 est.</span></a><a class="muni-link" href="rubi.html"><span>Rubí</span><span class="mono" style="color:var(--cheap);">13 est.</span></a><a class="muni-link" href="montcada-i-reixac.html"><span>Montcada I Reixac</span><span class="mono" style="color:var(--cheap);">12 est.</span></a><a class="muni-link" href="santa-perpetua-de-mogoda.html"><span>Santa Perpètua De Mogoda</span><span class="mono" style="color:var(--cheap);">12 est.</span></a><a class="muni-link" href="igualada.html"><span>Igualada</span><span class="mono" style="color:var(--cheap);">11 est.</span></a></div></section>
+  <section id="local-summary-block" class="info-section" data-stats="{&quot;g95&quot;: {&quot;min&quot;: 1.269, &quot;max&quot;: 1.669, &quot;avg&quot;: 1.53, &quot;nac&quot;: 1.464}, &quot;gasoleo&quot;: {&quot;min&quot;: 1.539, &quot;max&quot;: 1.809, &quot;avg&quot;: 1.714, &quot;nac&quot;: 1.693}, &quot;g98&quot;: {&quot;min&quot;: 1.459, &quot;max&quot;: 1.919, &quot;avg&quot;: 1.701, &quot;nac&quot;: 1.661}, &quot;glp&quot;: {&quot;min&quot;: 0.969, &quot;max&quot;: 1.265, &quot;avg&quot;: 1.139, &quot;nac&quot;: 1.132}}">
+  <h2>Comparativa y ahorro en Barcelona</h2>
+  <div class="info-grid">
+    <div class="info-card">
+      <h3>Frente a la media nacional</h3>
+      <div class="info-highlight mono" id="local-comp-val" style="color:var(--high);">+0,066 €/L</div>
+      <p id="local-comp-detail">Media local (1,530 €/L) frente a la media nacional (1,464 €/L): un 4,5% más cara.</p>
+    </div>
+    <div class="info-card">
+      <h3>Ahorro con depósito de <span class="js-litros-txt">50</span> L</h3>
+      <div class="info-highlight mono" id="local-save-val" style="color:var(--cheap);">9,75 €</div>
+      <p id="local-save-detail">En la estación más económica (1,269 €/L) ahorras 9,75 € vs la media nacional y hasta 20,00 € frente a la más cara local (1,669 €/L).</p>
+    </div>
+    <div class="info-card">
+      <h3>Estaciones abiertas 24 horas</h3>
+      <div class="info-highlight mono">45 de 74</div>
+      <p>De 74 estaciones registradas en Barcelona. Más barata 24h: SHELL (1,294 €/L).</p>
+    </div>
+  </div>
+  <h2 style="margin-top:26px;">Preguntas frecuentes en Barcelona</h2>
+  <div class="faq-grid">
+    <article class="faq-card"><h3>¿Cuál es la gasolinera más barata en Barcelona hoy?</h3><p>Según el boletín oficial del MITERD (06/12/2026 7:37:29), la estación más barata de Barcelona es GALP, ubicada en Passeig Zona Franca, 81 (Barcelona), con Gasolina 95 E5 a 1,269 €/L y horario L-V: 06:00-21:00.</p></article>
+    <article class="faq-card"><h3>¿Cuánto se ahorra al llenar un depósito de 50 litros en Barcelona frente a la media nacional?</h3><p>Repostando Gasolina 95 E5 en la estación más económica de Barcelona (1,269 €/L frente a la media nacional de 1,464 €/L), ahorras 9,75 € en un depósito de 50 litros. Entre la estación más barata y la más cara de la zona (1,669 €/L) la diferencia alcanza 20,00 €.</p></article>
+    <article class="faq-card"><h3>¿Cuántas gasolineras 24 horas hay en Barcelona?</h3><p>En Barcelona hay 45 estaciones de servicio abiertas 24 horas de un total de 74 gasolineras activas. La opción 24h más económica es SHELL (Carrer Pere Iv, 544) a 1,294 €/L en Gasolina 95 E5.</p></article>
+  </div>
+</section>
+  <section style="margin-top:32px;"><h2>Municipios cercanos en Barcelona</h2><div class="search-results"><a class="muni-link" href="terrassa.html"><span>Terrassa</span><span class="mono" style="color:var(--cheap);">32 est.</span></a><a class="muni-link" href="hospitalet-de-llobregat-l.html"><span>Hospitalet De Llobregat (L&#x27;)</span><span class="mono" style="color:var(--cheap);">28 est.</span></a><a class="muni-link" href="sabadell.html"><span>Sabadell</span><span class="mono" style="color:var(--cheap);">23 est.</span></a><a class="muni-link" href="badalona.html"><span>Badalona</span><span class="mono" style="color:var(--cheap);">17 est.</span></a><a class="muni-link" href="manresa.html"><span>Manresa</span><span class="mono" style="color:var(--cheap);">17 est.</span></a><a class="muni-link" href="mataro.html"><span>Mataró</span><span class="mono" style="color:var(--cheap);">16 est.</span></a><a class="muni-link" href="granollers.html"><span>Granollers</span><span class="mono" style="color:var(--cheap);">14 est.</span></a><a class="muni-link" href="vic.html"><span>Vic</span><span class="mono" style="color:var(--cheap);">14 est.</span></a><a class="muni-link" href="rubi.html"><span>Rubí</span><span class="mono" style="color:var(--cheap);">13 est.</span></a><a class="muni-link" href="montcada-i-reixac.html"><span>Montcada I Reixac</span><span class="mono" style="color:var(--cheap);">12 est.</span></a><a class="muni-link" href="santa-perpetua-de-mogoda.html"><span>Santa Perpètua De Mogoda</span><span class="mono" style="color:var(--cheap);">12 est.</span></a><a class="muni-link" href="igualada.html"><span>Igualada</span><span class="mono" style="color:var(--cheap);">11 est.</span></a></div></section>
 </main>
-<footer><div class="wrap">GasolineraHoy · Datos oficiales MITECO (02/12/2026 9:03:08). <a href="../index.html">Buscador nacional</a><div class="gh-footer-links" style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:10px;"><a href="../aviso-legal.html">Aviso Legal</a><a href="../privacidad.html">Privacidad</a><a href="../cookies.html">Cookies</a><a href="../contacto.html">Contacto</a></div></div></footer>
-<div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos cookies técnicas y de analítica/AdSense para mejorar tu experiencia. <a href="../cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
-<script src="../assets/app.js?v=20261203v3"></script>
+<footer><div class="wrap">GasolineraHoy España · Fuente oficial: Ministerio para la Transición Ecológica y el Reto Demográfico (MITERD, 06/12/2026 7:37:29).<div class="gh-footer-links"><a href="../sobre-nosotros.html">Sobre nosotros</a><a href="../contacto.html">Contacto</a><a href="../aviso-legal.html">Aviso Legal</a><a href="../privacidad.html">Privacidad</a><a href="../cookies.html">Cookies</a></div></div></footer>
+<div id="ghCookieBanner" class="gh-cookie-banner" hidden><span>Usamos almacenamiento local técnico y cookies publicitarias de terceros (Google AdSense) si las aceptas. <a href="../cookies.html">Política de Cookies</a></span><div style="display:flex;gap:8px;"><button type="button" class="fuel-btn active" onclick="setGhCookie('accepted')">Aceptar</button><button type="button" class="fuel-btn" onclick="setGhCookie('rejected')">Rechazar</button></div></div>
+<script src="../assets/app.js?v=20261206v1"></script>
 </body></html>
